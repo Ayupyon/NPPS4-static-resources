@@ -1,0 +1,66 @@
+"""Build enabled static resource modules and write the release manifest."""
+
+import argparse
+import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from songs import build_songs, common, validate_songs
+
+MODULES = {"songs": (validate_songs.validate, build_songs.build)}
+
+
+def main() -> int:
+    """Validate and build the configured modules."""
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo-dir", type=Path, default=common.ROOT)
+    build_songs.add_build_options(parser)
+    args = parser.parse_args()
+    try:
+        modules = common.read_repo(args.repo_dir)
+        report = validate_songs.Report()
+        catalogs = {}
+        for module in modules:
+            validate, _ = MODULES[module]
+            catalog = validate(common.contained_path(args.repo_dir, module), report)
+            if catalog is not None:
+                catalogs[module] = catalog
+        if report.emit("human", strict=False):
+            return 1
+
+        output = build_songs.prepare_output(
+            args.out_dir or args.repo_dir / "dist", args.repo_dir / "songs"
+        )
+        info = build_songs.BuildInfo.create(args.revision, args.commit_sha)
+        with TemporaryDirectory(prefix=".build-", dir=output) as temporary:
+            stage = Path(temporary)
+            entries = {}
+            names = []
+            for module in modules:
+                _, build = MODULES[module]
+                modules_info = build(
+                    stage, catalogs[module], info, args.verify_against_db
+                )
+                entries[module] = modules_info
+                names.extend((module, modules_info["bundle"]))
+            common.write_json(
+                stage / "manifest.json",
+                {
+                    "schema_version": common.SCHEMA_VERSION,
+                    "base_client_version": common.VERSION,
+                    "revision": info.revision,
+                    "commit_sha": info.commit_sha,
+                    "built_at": info.built_at,
+                    "modules": entries,
+                },
+            )
+            build_songs.publish(stage, output, [*names, "manifest.json"])
+    except validate_songs.INPUT_ERRORS as error:
+        print(f"Build failed: {error}", file=sys.stderr)
+        return 1
+    print(f"Built {output / 'manifest.json'}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

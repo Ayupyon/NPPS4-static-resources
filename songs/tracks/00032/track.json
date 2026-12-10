@@ -1,0 +1,1036 @@
+{
+  "_encryption_release_id": null,
+  "archived": false,
+  "asset_overrides": {},
+  "enabled": true,
+  "live_time": 119.05,
+  "live_track_id": 32,
+  "member_category": 1,
+  "member_tag_id": 4,
+  "name": "Wonder zone",
+  "name_en": "Wonder Zone",
+  "name_kana": "ワンタアソオン",
+  "name_kana_en": null,
+  "origin": "official",
+  "release_tag": null,
+  "settings": [
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 81,
+      "a_rank_score": 24380,
+      "ac_flag": 0,
+      "asset_background_id": 3,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 58,
+      "b_rank_score": 18285,
+      "c_rank_combo": 35,
+      "c_rank_score": 12190,
+      "difficulty": 1,
+      "entries": [
+        {
+          "a_rank_complete": 10,
+          "b_rank_complete": 5,
+          "c_rank_complete": 1,
+          "capital_type": 1,
+          "capital_value": 5,
+          "default_unlocked_flag": 0,
+          "enabled": true,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 949,
+              "overrides": {
+                "amount": 500
+              },
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 950,
+              "overrides": {
+                "amount": 900
+              },
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 951,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 952,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 2500,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 953,
+              "overrides": {
+                "amount": 250
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 954,
+              "overrides": {
+                "amount": 500
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 955,
+              "overrides": {
+                "amount": 750
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 956,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 1250,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 957,
+              "overrides": {
+                "amount": 25
+              },
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 958,
+              "overrides": {
+                "amount": 50
+              },
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 959,
+              "overrides": {
+                "amount": 75
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 960,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 100,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 80,
+          "live_setting_id": 80,
+          "mode": "normal",
+          "s_rank_complete": 20
+        },
+        {
+          "a_rank_complete": 10,
+          "b_rank_complete": 5,
+          "c_rank_complete": 1,
+          "capital_type": 1,
+          "capital_value": 5,
+          "enabled": true,
+          "exclude_clear_count_flag": 1,
+          "exclude_effort_point_flag": 0,
+          "exclude_live_bonus_flag": 0,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 26149,
+              "overrides": {
+                "amount": 500
+              },
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26150,
+              "overrides": {
+                "amount": 900
+              },
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26151,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26152,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 2500,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26153,
+              "overrides": {
+                "amount": 250
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26154,
+              "overrides": {
+                "amount": 500
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26155,
+              "overrides": {
+                "amount": 750
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26156,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 1250,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26157,
+              "overrides": {
+                "amount": 25
+              },
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26158,
+              "overrides": {
+                "amount": 50
+              },
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26159,
+              "overrides": {
+                "amount": 75
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26160,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 100,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 3118,
+          "live_setting_id": 80,
+          "mode": "special",
+          "s_rank_complete": 20
+        }
+      ],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 80,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_0080.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 115,
+      "s_rank_score": 30475,
+      "stage_level": 3,
+      "swing_flag": 0
+    },
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 126,
+      "a_rank_score": 64440,
+      "ac_flag": 0,
+      "asset_background_id": 5,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 90,
+      "b_rank_score": 51552,
+      "c_rank_combo": 54,
+      "c_rank_score": 25776,
+      "difficulty": 2,
+      "entries": [
+        {
+          "a_rank_complete": 20,
+          "b_rank_complete": 10,
+          "c_rank_complete": 5,
+          "capital_type": 1,
+          "capital_value": 10,
+          "default_unlocked_flag": 0,
+          "enabled": true,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 961,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 962,
+              "overrides": {
+                "amount": 2500
+              },
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 963,
+              "overrides": {
+                "amount": 5000
+              },
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 964,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 7500,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 965,
+              "overrides": {
+                "amount": 1000
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 966,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 967,
+              "overrides": {
+                "amount": 2000
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 968,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 3000,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 969,
+              "overrides": {
+                "amount": 100
+              },
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 970,
+              "overrides": {
+                "amount": 150
+              },
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 971,
+              "overrides": {
+                "amount": 200
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 972,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 300,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 81,
+          "live_setting_id": 81,
+          "mode": "normal",
+          "s_rank_complete": 40
+        },
+        {
+          "a_rank_complete": 20,
+          "b_rank_complete": 10,
+          "c_rank_complete": 5,
+          "capital_type": 1,
+          "capital_value": 10,
+          "enabled": true,
+          "exclude_clear_count_flag": 1,
+          "exclude_effort_point_flag": 0,
+          "exclude_live_bonus_flag": 0,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 26161,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26162,
+              "overrides": {
+                "amount": 2500
+              },
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26163,
+              "overrides": {
+                "amount": 5000
+              },
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26164,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 7500,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26165,
+              "overrides": {
+                "amount": 1000
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26166,
+              "overrides": {
+                "amount": 1500
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26167,
+              "overrides": {
+                "amount": 2000
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26168,
+              "overrides": {
+                "add_type": 3000,
+                "amount": 3000,
+                "item_category_id": 3,
+                "item_id": 3
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26169,
+              "overrides": {
+                "amount": 100
+              },
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26170,
+              "overrides": {
+                "amount": 150
+              },
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26171,
+              "overrides": {
+                "amount": 200
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26172,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 300,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 3119,
+          "live_setting_id": 81,
+          "mode": "special",
+          "s_rank_complete": 40
+        }
+      ],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 81,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_0081.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 179,
+      "s_rank_score": 77328,
+      "stage_level": 5,
+      "swing_flag": 0
+    },
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 210,
+      "a_rank_score": 166500,
+      "ac_flag": 0,
+      "asset_background_id": 7,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 150,
+      "b_rank_score": 138750,
+      "c_rank_combo": 90,
+      "c_rank_score": 55500,
+      "difficulty": 3,
+      "entries": [
+        {
+          "a_rank_complete": 40,
+          "b_rank_complete": 20,
+          "c_rank_complete": 10,
+          "capital_type": 1,
+          "capital_value": 15,
+          "default_unlocked_flag": 0,
+          "enabled": true,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 973,
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 974,
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 975,
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 976,
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 977,
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 978,
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 979,
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 980,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 1000,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 981,
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 982,
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 983,
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 984,
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 82,
+          "live_setting_id": 82,
+          "mode": "normal",
+          "s_rank_complete": 100
+        },
+        {
+          "a_rank_complete": 40,
+          "b_rank_complete": 20,
+          "c_rank_complete": 10,
+          "capital_type": 1,
+          "capital_value": 15,
+          "enabled": true,
+          "exclude_clear_count_flag": 1,
+          "exclude_effort_point_flag": 0,
+          "exclude_live_bonus_flag": 0,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 26173,
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26174,
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26175,
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26176,
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26177,
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26178,
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26179,
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26180,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 1000,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26181,
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26182,
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26183,
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26184,
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 3120,
+          "live_setting_id": 82,
+          "mode": "special",
+          "s_rank_complete": 100
+        }
+      ],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 82,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_0082.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 300,
+      "s_rank_score": 194250,
+      "stage_level": 7,
+      "swing_flag": 0
+    },
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 343,
+      "a_rank_score": 321930,
+      "ac_flag": 0,
+      "asset_background_id": 10,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 245,
+      "b_rank_score": 295103,
+      "c_rank_combo": 147,
+      "c_rank_score": 107310,
+      "difficulty": 4,
+      "entries": [
+        {
+          "a_rank_complete": 60,
+          "b_rank_complete": 30,
+          "c_rank_complete": 15,
+          "capital_type": 1,
+          "capital_value": 25,
+          "default_unlocked_flag": 0,
+          "enabled": true,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 1525,
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 1526,
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 1527,
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 1528,
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 1529,
+              "overrides": {
+                "amount": 7000
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 1530,
+              "overrides": {
+                "amount": 10000
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 1531,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 500,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 1532,
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 1533,
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 1534,
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 1535,
+              "overrides": {
+                "amount": 1000
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 1536,
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 128,
+          "live_setting_id": 113,
+          "mode": "normal",
+          "s_rank_complete": 120
+        },
+        {
+          "a_rank_complete": 60,
+          "b_rank_complete": 30,
+          "c_rank_complete": 15,
+          "capital_type": 1,
+          "capital_value": 25,
+          "enabled": true,
+          "exclude_clear_count_flag": 1,
+          "exclude_effort_point_flag": 0,
+          "exclude_live_bonus_flag": 0,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 26185,
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26186,
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26187,
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26188,
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26189,
+              "overrides": {
+                "amount": 7000
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26190,
+              "overrides": {
+                "amount": 10000
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26191,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 500,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26192,
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 26193,
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 26194,
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 26195,
+              "overrides": {
+                "amount": 1000
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 26196,
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 3121,
+          "live_setting_id": 113,
+          "mode": "special",
+          "s_rank_complete": 120
+        }
+      ],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 113,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_0128.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 490,
+      "s_rank_score": 348758,
+      "stage_level": 10,
+      "swing_flag": 0
+    },
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 343,
+      "a_rank_score": 321930,
+      "ac_flag": 0,
+      "asset_background_id": 10,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 245,
+      "b_rank_score": 295103,
+      "c_rank_combo": 147,
+      "c_rank_score": 107310,
+      "difficulty": 5,
+      "entries": [],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 367,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_0128.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 490,
+      "s_rank_score": 348758,
+      "stage_level": 10,
+      "swing_flag": 0
+    },
+    {
+      "_encryption_release_id": null,
+      "a_rank_combo": 458,
+      "a_rank_score": 413982,
+      "ac_flag": 0,
+      "asset_background_id": 32,
+      "asset_movie_id": null,
+      "attribute_icon_id": 2,
+      "b_rank_combo": 327,
+      "b_rank_score": 345312,
+      "c_rank_combo": 197,
+      "c_rank_score": 137994,
+      "difficulty": 6,
+      "entries": [
+        {
+          "a_rank_complete": 60,
+          "b_rank_complete": 30,
+          "c_rank_complete": 15,
+          "capital_type": 1,
+          "capital_value": 25,
+          "enabled": true,
+          "exclude_clear_count_flag": 0,
+          "exclude_effort_point_flag": 0,
+          "exclude_live_bonus_flag": 0,
+          "goal_rewards": [
+            {
+              "live_goal_reward_id": 10249,
+              "overrides": {
+                "amount": 10000
+              },
+              "template": "goal-1-rank-4"
+            },
+            {
+              "live_goal_reward_id": 10250,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 500,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-1-rank-3"
+            },
+            {
+              "live_goal_reward_id": 10251,
+              "overrides": {
+                "add_type": 3001,
+                "amount": 1,
+                "item_category_id": 4,
+                "item_id": 4
+              },
+              "template": "goal-1-rank-2"
+            },
+            {
+              "live_goal_reward_id": 10252,
+              "overrides": {
+                "add_type": 3001,
+                "amount": 1,
+                "item_category_id": 4,
+                "item_id": 4
+              },
+              "template": "goal-1-rank-1"
+            },
+            {
+              "live_goal_reward_id": 10253,
+              "overrides": {
+                "amount": 10000
+              },
+              "template": "goal-2-rank-4"
+            },
+            {
+              "live_goal_reward_id": 10254,
+              "overrides": {
+                "add_type": 3002,
+                "amount": 500,
+                "item_category_id": 2,
+                "item_id": 2
+              },
+              "template": "goal-2-rank-3"
+            },
+            {
+              "live_goal_reward_id": 10255,
+              "overrides": {
+                "add_type": 3001,
+                "amount": 1,
+                "item_category_id": 4,
+                "item_id": 4
+              },
+              "template": "goal-2-rank-2"
+            },
+            {
+              "live_goal_reward_id": 10256,
+              "template": "goal-2-rank-1"
+            },
+            {
+              "live_goal_reward_id": 10257,
+              "overrides": {
+                "amount": 500
+              },
+              "template": "goal-3-rank-4"
+            },
+            {
+              "live_goal_reward_id": 10258,
+              "overrides": {
+                "amount": 1000
+              },
+              "template": "goal-3-rank-3"
+            },
+            {
+              "live_goal_reward_id": 10259,
+              "overrides": {
+                "add_type": 3001,
+                "amount": 1,
+                "item_category_id": 4,
+                "item_id": 4
+              },
+              "template": "goal-3-rank-2"
+            },
+            {
+              "live_goal_reward_id": 10260,
+              "template": "goal-3-rank-1"
+            }
+          ],
+          "live_difficulty_id": 1460,
+          "live_setting_id": 641,
+          "mode": "special",
+          "s_rank_complete": 150
+        }
+      ],
+      "lane_count": 9,
+      "live_icon_asset": "assets/image/live/live_icon/l_jacket_034.png",
+      "live_icon_asset_en": null,
+      "live_setting_id": 641,
+      "live_track_id": 32,
+      "notes_setting_asset": "Live_s0641.json",
+      "notes_setting_asset_en": null,
+      "release_tag": null,
+      "s_rank_combo": 654,
+      "s_rank_score": 483306,
+      "stage_level": 11,
+      "swing_flag": 0
+    }
+  ],
+  "sound_asset": "assets/sound/music/m_031.mp3",
+  "title_asset": "assets/image/live/title/m_title_034.png",
+  "title_asset_en": "en/assets/image/live/title/m_title_034.png",
+  "unit_type_id": null
+}

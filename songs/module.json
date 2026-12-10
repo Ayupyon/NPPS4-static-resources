@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "module": "songs",
+  "base_client_version": "59.4",
+  "id_ranges": {
+    "custom_track_id_min": 10001,
+    "custom_setting_id_min": 50001,
+    "custom_difficulty_id_min": 50001,
+    "custom_difficulty_id_max": 89999,
+    "custom_goal_reward_id_min": 100001
+  }
+}
