@@ -133,6 +133,7 @@ def build(
     copy_assets(directory, catalog)
 
     stable_metadata = {
+        "archived_track_ids": sorted(catalog.archived_tracks),
         "disabled_track_ids": sorted(catalog.disabled_tracks),
         "disabled_difficulty_ids": sorted(catalog.disabled_difficulties),
         "track_origins": {

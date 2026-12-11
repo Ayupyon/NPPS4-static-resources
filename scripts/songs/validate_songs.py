@@ -67,6 +67,7 @@ class Catalog:
     assets: dict[str, Path] = field(default_factory=dict)
     track_assets: dict[int, dict[str, Path]] = field(default_factory=dict)
     track_origins: dict[int, str] = field(default_factory=dict)
+    archived_tracks: set[int] = field(default_factory=set)
     disabled_tracks: set[int] = field(default_factory=set)
     disabled_difficulties: set[int] = field(default_factory=set)
 
@@ -397,6 +398,8 @@ class Validator:
             common.TIME_TABLE, {"live_track_id": track_id, "live_time": live_time}
         )
         self.catalog.track_origins[track_id] = origin
+        if track["archived"]:
+            self.catalog.archived_tracks.add(track_id)
         disabled = not track["enabled"] or track["archived"]
         if disabled:
             self.catalog.disabled_tracks.add(track_id)
