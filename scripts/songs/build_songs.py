@@ -131,6 +131,10 @@ def build(
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
     copy_assets(directory, catalog)
+    if catalog.official_audio_index is not None:
+        shutil.copyfile(
+            catalog.official_audio_index, directory / "official_audio_index.json"
+        )
 
     stable_metadata = {
         "archived_track_ids": sorted(catalog.archived_tracks),
@@ -179,14 +183,14 @@ def build(
     }
 
 
-def prepare_output(output: Path, input_directory: Path) -> Path:
+def prepare_output(output: Path, input_directory: Path, module: str = "songs") -> Path:
     """Resolve the build destination and protect the source module from replacement."""
     output, input_directory = output.resolve(), input_directory.resolve()
-    published_songs = output / "songs"
+    published_module = output / module
     common.require(
         not output.is_relative_to(input_directory)
-        and not input_directory.is_relative_to(published_songs),
-        "Build output would overlap the source songs directory",
+        and not input_directory.is_relative_to(published_module),
+        f"Build output would overlap the source module directory: {input_directory}",
     )
     output.mkdir(parents=True, exist_ok=True)
     return output

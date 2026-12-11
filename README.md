@@ -1,6 +1,6 @@
 # NPPS4 Static Resources
 
-Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It currently manages the `songs` module and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
+Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It manages the `songs` and `previews` modules and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
 
 ## Directory Structure
 
@@ -13,21 +13,32 @@ Unified, multi-module static resource repository for NPPS4, built on base client
 │   │   ├── schema.sql                # Captured live.db_ SQLite DDL
 │   │   ├── rotations.json            # special_live_rotation_m rows
 │   │   ├── reward_templates.json     # Common live_goal_reward_m templates
-│   │   └── static_tables.json        # Remaining master tables + orphaned goal rewards
+│   │   ├── static_tables.json        # Remaining master tables + orphaned goal rewards
+│   │   └── official_audio_index.json # Optional ZIP byte-range index for official audio previews
 │   ├── tracks/<05d>/
 │   │   ├── track.json                # Track, live_time, settings, entries, goal_rewards, asset_overrides
 │   │   ├── charts/                   # Note chart JSON files for the track
 │   │   └── assets/                   # Optional per-track audio/image overrides
 │   └── extra_beatmaps/               # Unreferenced official beatmap JSON files
+├── previews/
+│   ├── module.json                   # Previews module config (base client version 59.4)
+│   ├── manifest.json                 # Virtual client asset path -> WebP preview file index
+│   └── images/*.webp                 # Content-addressed official cover/title WebP previews
 ├── scripts/
-│   ├── validate.py                   # Multi-module validation CLI
-│   ├── build.py                      # Multi-module build & manifest CLI
+│   ├── validate.py                   # Multi-module validation CLI (stdlib-only)
+│   ├── build.py                      # Multi-module build & manifest CLI (stdlib-only)
+│   ├── previews/
+│   │   ├── extract_official_previews.py  # Offline n4dlapi preview/audio-index extractor
+│   │   ├── klab_images.py                # HonokaMiku + KLab LINK/IMAG/TEXB decoder
+│   │   ├── validate_previews.py          # Previews module validator
+│   │   └── build_previews.py             # Previews bundle compiler
 │   └── songs/
 │       ├── extract_from_server.py    # One-time extractor from overlaid server data
 │       ├── validate_songs.py         # Songs validator and SQLite catalog loader
 │       ├── build_songs.py            # Songs bundle & client package compiler
 │       └── common.py                 # Shared JSON/SQLite/verification helpers
 └── tests/
+    ├── test_previews.py              # KLab image decoding, audio index, and previews build tests
     └── test_songs.py                 # Unit and round-trip tests
 ```
 
@@ -58,9 +69,13 @@ python3 -B scripts/build.py --out-dir dist --revision local --verify-against-db 
 
 # 4. Run unit tests
 python3 -B -m unittest discover -s tests -v
+
+# 5. Extract/refresh official cover/title WebPs and official_audio_index.json offline
+#    (requires honkypy + Pillow with WebP support; CI validate.py/build.py remain stdlib-only)
+python3 -B scripts/previews/extract_official_previews.py --dlapi-url https://ll.sif.moe/npps4_dlapi --workers 16
 ```
 
-Standalone songs module entry points are also available at `scripts/songs/validate_songs.py` and `scripts/songs/build_songs.py`.
+Standalone module entry points are also available at `scripts/songs/validate_songs.py`, `scripts/songs/build_songs.py`, and `scripts/previews/validate_previews.py`.
 
 ## Marathon Compatibility Notes
 
@@ -83,3 +98,5 @@ The GitHub Actions workflow runs `unittest` and `scripts/validate.py` on pull re
   - `catalog_meta.json`: Track/difficulty counts, `track_origins`, `disabled_track_ids`, `disabled_difficulty_ids`, `revision`, and `built_at`.
   - `client/update/live_db_<sha8>.zip`: Client update package containing `db/live/live.db_`.
   - `client/live_packages/<track_id>.zip`: Per-track client asset override archives (when `asset_overrides` are defined).
+  - `official_audio_index.json` (when present): Verified ZIP byte-range index for official song audio.
+- `previews-bundle.zip`: Deterministic ZIP archive containing `module.json`, `manifest.json`, and content-addressed `images/*.webp` files for official song covers and titles.

@@ -5,9 +5,10 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from previews import build_previews, validate_previews
 from songs import build_songs, common, validate_songs
 
-MODULES = {"songs": (validate_songs.validate, build_songs.build)}
+MODULES = {"songs": validate_songs.validate, "previews": validate_previews.validate}
 
 
 def main() -> int:
@@ -21,26 +22,30 @@ def main() -> int:
         report = validate_songs.Report()
         catalogs = {}
         for module in modules:
-            validate, _ = MODULES[module]
-            catalog = validate(common.contained_path(args.repo_dir, module), report)
+            catalog = MODULES[module](
+                common.contained_path(args.repo_dir, module), report
+            )
             if catalog is not None:
                 catalogs[module] = catalog
         if report.emit("human", strict=False):
             return 1
 
-        output = build_songs.prepare_output(
-            args.out_dir or args.repo_dir / "dist", args.repo_dir / "songs"
-        )
+        output = args.out_dir or args.repo_dir / "dist"
+        for module in modules:
+            output = build_songs.prepare_output(output, args.repo_dir / module, module)
         info = build_songs.BuildInfo.create(args.revision, args.commit_sha)
         with TemporaryDirectory(prefix=".build-", dir=output) as temporary:
             stage = Path(temporary)
             entries = {}
             names = []
             for module in modules:
-                _, build = MODULES[module]
-                modules_info = build(
-                    stage, catalogs[module], info, args.verify_against_db
-                )
+                catalog = catalogs[module]
+                if isinstance(catalog, validate_songs.Catalog):
+                    modules_info = build_songs.build(
+                        stage, catalog, info, args.verify_against_db
+                    )
+                else:
+                    modules_info = build_previews.build(stage, catalog)
                 entries[module] = modules_info
                 names.extend((module, modules_info["bundle"]))
             common.write_json(

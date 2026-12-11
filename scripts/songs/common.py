@@ -135,7 +135,7 @@ def read_repo(root: Path) -> list[str]:
     validate_version(config, str(path))
     modules = as_array(config.get("modules"), "modules")
     require(
-        modules and all(module == "songs" for module in modules),
+        modules and all(module in ("songs", "previews") for module in modules),
         "Unknown or empty modules",
     )
     require(len(modules) == len(set(modules)), "Duplicate modules in repo.json")

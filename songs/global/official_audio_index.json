@@ -1,0 +1,3606 @@
+{
+  "base_url": "https://ll.sif.moe/npps4_dlapi",
+  "entries": {
+    "assets/sound/music/m_002.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1451061,
+      "crc32": 1970050334,
+      "local_header_offset": 8962466,
+      "member": "assets/sound/music/m_002.mp3",
+      "uncompressed_size": 1451061,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/49_b017ca9891751716af30121449bb80e190d250c71ccae0631908f55138e28ef3.zip"
+    },
+    "assets/sound/music/m_003.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1429893,
+      "crc32": 1710757812,
+      "local_header_offset": 3158216,
+      "member": "assets/sound/music/m_003.mp3",
+      "uncompressed_size": 1429893,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/17_4e7e09604c100d4b7ff189cd84a4318b105f0bc2417c65f4c1382cfd31b71d2a.zip"
+    },
+    "assets/sound/music/m_004.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465749,
+      "crc32": 1243424055,
+      "local_header_offset": 18452,
+      "member": "assets/sound/music/m_004.mp3",
+      "uncompressed_size": 1465749,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/40_a46b78ac3b3ba801891042435339a2b5afb3cf2e69404138b6c720aebfe657a4.zip"
+    },
+    "assets/sound/music/m_005.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1463589,
+      "crc32": 3705917512,
+      "local_header_offset": 7429102,
+      "member": "assets/sound/music/m_005.mp3",
+      "uncompressed_size": 1463589,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/3_d4be73e0b569f90287453f20aa84e558f5ae3be8b9782eca18375d9299607d51.zip"
+    },
+    "assets/sound/music/m_006.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1406133,
+      "crc32": 4059797013,
+      "local_header_offset": 8949006,
+      "member": "assets/sound/music/m_006.mp3",
+      "uncompressed_size": 1406133,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/10_ddf5416a328f0893d2c322364ea47778297c2e13a20925c97aea7e8ac64babe9.zip"
+    },
+    "assets/sound/music/m_007.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466613,
+      "crc32": 72214082,
+      "local_header_offset": 39169,
+      "member": "assets/sound/music/m_007.mp3",
+      "uncompressed_size": 1466613,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/43_063395b6438c6f4dd0fd0c6509989eb187a7971ccb210ea3c4683ae8306ebb1b.zip"
+    },
+    "assets/sound/music/m_008.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1308933,
+      "crc32": 1358951460,
+      "local_header_offset": 3759227,
+      "member": "assets/sound/music/m_008.mp3",
+      "uncompressed_size": 1308933,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_009.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1306341,
+      "crc32": 2210788149,
+      "local_header_offset": 10100925,
+      "member": "assets/sound/music/m_009.mp3",
+      "uncompressed_size": 1306341,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_010.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1464453,
+      "crc32": 3493373049,
+      "local_header_offset": 1595199,
+      "member": "assets/sound/music/m_010.mp3",
+      "uncompressed_size": 1464453,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/43_063395b6438c6f4dd0fd0c6509989eb187a7971ccb210ea3c4683ae8306ebb1b.zip"
+    },
+    "assets/sound/music/m_011.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1383263,
+      "crc32": 2168983143,
+      "local_header_offset": 5605499,
+      "member": "assets/sound/music/m_011.mp3",
+      "uncompressed_size": 1383263,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/27_260b9a9b4ec6a161add9c42a71ffb498ac01cb8b5589e7dd9ac697e281e262ca.zip"
+    },
+    "assets/sound/music/m_012.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1449365,
+      "crc32": 2077301382,
+      "local_header_offset": 630,
+      "member": "assets/sound/music/m_012.mp3",
+      "uncompressed_size": 1449365,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/58_c9043c7d77b787b752f9763c086273f6f316de1e66ee19ff3eb74c3ed6549e8c.zip"
+    },
+    "assets/sound/music/m_013.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1423463,
+      "crc32": 1239785849,
+      "local_header_offset": 6400923,
+      "member": "assets/sound/music/m_013.mp3",
+      "uncompressed_size": 1423463,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/26_2eb2cc062cc8d80306f1bf12a30cff7e7430d2342d478f851d343f34268f3962.zip"
+    },
+    "assets/sound/music/m_014.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466636,
+      "crc32": 444332279,
+      "local_header_offset": 9278574,
+      "member": "assets/sound/music/m_014.mp3",
+      "uncompressed_size": 1466636,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/34_4af7277d466d52019232863a1c44211a0bf6dbfa0474cb298f80178faecda218.zip"
+    },
+    "assets/sound/music/m_015.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1463655,
+      "crc32": 655141148,
+      "local_header_offset": 5198826,
+      "member": "assets/sound/music/m_015.mp3",
+      "uncompressed_size": 1463655,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_016.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1425239,
+      "crc32": 1648046524,
+      "local_header_offset": 351104,
+      "member": "assets/sound/music/m_016.mp3",
+      "uncompressed_size": 1425239,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/4_e8b8d1c0145ad47c5fc565e1899a532b279c8f1fa402d317220ca92cd5a2c1c1.zip"
+    },
+    "assets/sound/music/m_017.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1243331,
+      "crc32": 232940329,
+      "local_header_offset": 944274,
+      "member": "assets/sound/music/m_017.mp3",
+      "uncompressed_size": 1243331,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/38_f07436d1afda22a11dac82e9e328b631351b6b68282d1a2474f89f1dfeceabc9.zip"
+    },
+    "assets/sound/music/m_018.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1216095,
+      "crc32": 4240355307,
+      "local_header_offset": 3816465,
+      "member": "assets/sound/music/m_018.mp3",
+      "uncompressed_size": 1216095,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/31_36f91b2e707eaf783405503ac84088e8cf1739459482a6dda945eee0f1f3fb1b.zip"
+    },
+    "assets/sound/music/m_019.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1169854,
+      "crc32": 562849282,
+      "local_header_offset": 9330970,
+      "member": "assets/sound/music/m_019.mp3",
+      "uncompressed_size": 1169854,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/24_668f83bc78ce6f9b97b38bb4f38da0f17aa7fec4d7d7032c36266c39f6017695.zip"
+    },
+    "assets/sound/music/m_020.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1331883,
+      "crc32": 719523923,
+      "local_header_offset": 4231716,
+      "member": "assets/sound/music/m_020.mp3",
+      "uncompressed_size": 1331883,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/37_06f3a4eda80c505149a99b86f9d0481a0b70fc6010ec3b87e69dad8ca87ab5cc.zip"
+    },
+    "assets/sound/music/m_021.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466665,
+      "crc32": 352834669,
+      "local_header_offset": 9989919,
+      "member": "assets/sound/music/m_021.mp3",
+      "uncompressed_size": 1466665,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/52_93f9802fc9be62e9b33a9cafcf554a79bea3de2e342b0e3b3a2bf404e1f9e9be.zip"
+    },
+    "assets/sound/music/m_022.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1251091,
+      "crc32": 1522470718,
+      "local_header_offset": 2257925,
+      "member": "assets/sound/music/m_022.mp3",
+      "uncompressed_size": 1251091,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/8_e92881044c673efe8dc36210c9d77e29729b2f323ed3cb2760c728544972e87f.zip"
+    },
+    "assets/sound/music/m_023.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1462758,
+      "crc32": 2310152703,
+      "local_header_offset": 8597453,
+      "member": "assets/sound/music/m_023.mp3",
+      "uncompressed_size": 1462758,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_024.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1239025,
+      "crc32": 230006573,
+      "local_header_offset": 31481,
+      "member": "assets/sound/music/m_024.mp3",
+      "uncompressed_size": 1239025,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/35_3e2d3b56658cd1f2f4f54ca0ce31f0a3a695409021336af134a2bc293dc02565.zip"
+    },
+    "assets/sound/music/m_025.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1396271,
+      "crc32": 1616815625,
+      "local_header_offset": 4460774,
+      "member": "assets/sound/music/m_025.mp3",
+      "uncompressed_size": 1396271,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/12_701382421638f4f2d946244c385831c636590f6611fa3a1116eca8a55214fdf1.zip"
+    },
+    "assets/sound/music/m_026.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467081,
+      "crc32": 615980647,
+      "local_header_offset": 658513,
+      "member": "assets/sound/music/m_026.mp3",
+      "uncompressed_size": 1467081,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/10_ddf5416a328f0893d2c322364ea47778297c2e13a20925c97aea7e8ac64babe9.zip"
+    },
+    "assets/sound/music/m_027.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1488311,
+      "crc32": 3159162997,
+      "local_header_offset": 8669640,
+      "member": "assets/sound/music/m_027.mp3",
+      "uncompressed_size": 1488311,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/30_731f03792dac38bf1766b17cc0c852e1896884523c7c40ff8454de67920447fc.zip"
+    },
+    "assets/sound/music/m_028.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1263635,
+      "crc32": 3528169767,
+      "local_header_offset": 7943629,
+      "member": "assets/sound/music/m_028.mp3",
+      "uncompressed_size": 1263635,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/43_063395b6438c6f4dd0fd0c6509989eb187a7971ccb210ea3c4683ae8306ebb1b.zip"
+    },
+    "assets/sound/music/m_029.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1495201,
+      "crc32": 2367465849,
+      "local_header_offset": 5959799,
+      "member": "assets/sound/music/m_029.mp3",
+      "uncompressed_size": 1495201,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_030.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1226009,
+      "crc32": 590555381,
+      "local_header_offset": 5745004,
+      "member": "assets/sound/music/m_030.mp3",
+      "uncompressed_size": 1226009,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/54_6bee2bfdc3abf1ca6d92c3c3c318718457a0d38ea60ddff3d66bf6b0bd2358b6.zip"
+    },
+    "assets/sound/music/m_031.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1430774,
+      "crc32": 2974307344,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_031.mp3",
+      "uncompressed_size": 1430774,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/27_260b9a9b4ec6a161add9c42a71ffb498ac01cb8b5589e7dd9ac697e281e262ca.zip"
+    },
+    "assets/sound/music/m_032.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1156931,
+      "crc32": 2927904112,
+      "local_header_offset": 8639790,
+      "member": "assets/sound/music/m_032.mp3",
+      "uncompressed_size": 1156931,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/29_4c2e12d8856ea42a01857168d568ba2ea2d979aef99bd5f7b57790040c9f63fe.zip"
+    },
+    "assets/sound/music/m_033.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1142649,
+      "crc32": 1058033510,
+      "local_header_offset": 5913804,
+      "member": "assets/sound/music/m_033.mp3",
+      "uncompressed_size": 1142649,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/37_06f3a4eda80c505149a99b86f9d0481a0b70fc6010ec3b87e69dad8ca87ab5cc.zip"
+    },
+    "assets/sound/music/m_034.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1342315,
+      "crc32": 1169431355,
+      "local_header_offset": 2165247,
+      "member": "assets/sound/music/m_034.mp3",
+      "uncompressed_size": 1342315,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/26_2eb2cc062cc8d80306f1bf12a30cff7e7430d2342d478f851d343f34268f3962.zip"
+    },
+    "assets/sound/music/m_035.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1339253,
+      "crc32": 1079299463,
+      "local_header_offset": 9879114,
+      "member": "assets/sound/music/m_035.mp3",
+      "uncompressed_size": 1339253,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/22_2663eb797f51f5f6cd85624bf3abb6e7aa21fd15f3fe360a8d94a54a9bc7a73f.zip"
+    },
+    "assets/sound/music/m_036.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1363463,
+      "crc32": 1610903908,
+      "local_header_offset": 1780277,
+      "member": "assets/sound/music/m_036.mp3",
+      "uncompressed_size": 1363463,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/55_50710ec9bc5a7fab9f15e175de9b7f2eb33988eed25507772b9430cca928e674.zip"
+    },
+    "assets/sound/music/m_037.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455469,
+      "crc32": 2009086217,
+      "local_header_offset": 3572930,
+      "member": "assets/sound/music/m_037.mp3",
+      "uncompressed_size": 1455469,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/30_731f03792dac38bf1766b17cc0c852e1896884523c7c40ff8454de67920447fc.zip"
+    },
+    "assets/sound/music/m_038.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1292609,
+      "crc32": 3290373870,
+      "local_header_offset": 4257747,
+      "member": "assets/sound/music/m_038.mp3",
+      "uncompressed_size": 1292609,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/11_68ca061b7b8e3647f16fb97289ff51671fab9864412ce850db0645db9c66584e.zip"
+    },
+    "assets/sound/music/m_039.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455418,
+      "crc32": 1659654740,
+      "local_header_offset": 4867697,
+      "member": "assets/sound/music/m_039.mp3",
+      "uncompressed_size": 1455418,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/55_50710ec9bc5a7fab9f15e175de9b7f2eb33988eed25507772b9430cca928e674.zip"
+    },
+    "assets/sound/music/m_040.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461541,
+      "crc32": 1887007090,
+      "local_header_offset": 8099535,
+      "member": "assets/sound/music/m_040.mp3",
+      "uncompressed_size": 1461541,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/9_cbaf018cd236f4a099725f19e8271d5a186aaf7bd1c6e6b7169fc53c5bbab3c7.zip"
+    },
+    "assets/sound/music/m_041.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455415,
+      "crc32": 2617484787,
+      "local_header_offset": 408049,
+      "member": "assets/sound/music/m_041.mp3",
+      "uncompressed_size": 1455415,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/5_33f81fc93ed0ae6e13eb06b9d9a887a851c2c05bf8a7758906db4febc1a75c16.zip"
+    },
+    "assets/sound/music/m_042.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458943,
+      "crc32": 3501469337,
+      "local_header_offset": 9064574,
+      "member": "assets/sound/music/m_042.mp3",
+      "uncompressed_size": 1458943,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/59_d8a4df7571f9821c4350286424ede4210a8c04b64bc9e4de474ab725575e339f.zip"
+    },
+    "assets/sound/music/m_043.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465767,
+      "crc32": 1176624733,
+      "local_header_offset": 54604,
+      "member": "assets/sound/music/m_043.mp3",
+      "uncompressed_size": 1465767,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/42_be0fb4de34c8e10d3fe41e7f443a4f112b755a0b9d091a486b0c52b2dea2acdd.zip"
+    },
+    "assets/sound/music/m_044.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1339641,
+      "crc32": 242589183,
+      "local_header_offset": 2090392,
+      "member": "assets/sound/music/m_044.mp3",
+      "uncompressed_size": 1339641,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_045.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1251494,
+      "crc32": 3706151658,
+      "local_header_offset": 5696216,
+      "member": "assets/sound/music/m_045.mp3",
+      "uncompressed_size": 1251494,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/53_1655fb5b8dd309795a90e5e22ad2fb52e291d7c373efc1dbb34d20b9005e649e.zip"
+    },
+    "assets/sound/music/m_046.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1445065,
+      "crc32": 3326156250,
+      "local_header_offset": 6041328,
+      "member": "assets/sound/music/m_046.mp3",
+      "uncompressed_size": 1445065,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/40_a46b78ac3b3ba801891042435339a2b5afb3cf2e69404138b6c720aebfe657a4.zip"
+    },
+    "assets/sound/music/m_047.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466637,
+      "crc32": 40066485,
+      "local_header_offset": 10293931,
+      "member": "assets/sound/music/m_047.mp3",
+      "uncompressed_size": 1466637,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/30_731f03792dac38bf1766b17cc0c852e1896884523c7c40ff8454de67920447fc.zip"
+    },
+    "assets/sound/music/m_048.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1131459,
+      "crc32": 4037049204,
+      "local_header_offset": 3871511,
+      "member": "assets/sound/music/m_048.mp3",
+      "uncompressed_size": 1131459,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/9_cbaf018cd236f4a099725f19e8271d5a186aaf7bd1c6e6b7169fc53c5bbab3c7.zip"
+    },
+    "assets/sound/music/m_049.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1294694,
+      "crc32": 565206294,
+      "local_header_offset": 3683683,
+      "member": "assets/sound/music/m_049.mp3",
+      "uncompressed_size": 1294694,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/18_bca75d79451f53aef9bfdd376ecd9900a17b78d649bfd2b4c26673ecfe75806e.zip"
+    },
+    "assets/sound/music/m_050.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1464931,
+      "crc32": 184196965,
+      "local_header_offset": 7885143,
+      "member": "assets/sound/music/m_050.mp3",
+      "uncompressed_size": 1464931,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/47_11597c5d25b6935bf5a9346591820f71ac777483cfede82c306097b241c98b55.zip"
+    },
+    "assets/sound/music/m_051.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1410479,
+      "crc32": 3847816398,
+      "local_header_offset": 9915242,
+      "member": "assets/sound/music/m_051.mp3",
+      "uncompressed_size": 1410479,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/35_3e2d3b56658cd1f2f4f54ca0ce31f0a3a695409021336af134a2bc293dc02565.zip"
+    },
+    "assets/sound/music/m_052.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1349140,
+      "crc32": 3315622929,
+      "local_header_offset": 10305241,
+      "member": "assets/sound/music/m_052.mp3",
+      "uncompressed_size": 1349140,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/15_b9e3e35d709c123841aa9348b5a9679ee781daf0797867d8f15399ff739ddda7.zip"
+    },
+    "assets/sound/music/m_053.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1131447,
+      "crc32": 2723739288,
+      "local_header_offset": 6459400,
+      "member": "assets/sound/music/m_053.mp3",
+      "uncompressed_size": 1131447,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/60_713bb2d2e69f7d49234f230fb4a7f50c6134499b31c2bd2bb0b597c6362b60cb.zip"
+    },
+    "assets/sound/music/m_054.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1170749,
+      "crc32": 2420250809,
+      "local_header_offset": 9194447,
+      "member": "assets/sound/music/m_054.mp3",
+      "uncompressed_size": 1170749,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/42_be0fb4de34c8e10d3fe41e7f443a4f112b755a0b9d091a486b0c52b2dea2acdd.zip"
+    },
+    "assets/sound/music/m_055.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467117,
+      "crc32": 1657167010,
+      "local_header_offset": 2401605,
+      "member": "assets/sound/music/m_055.mp3",
+      "uncompressed_size": 1467117,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_056.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1239003,
+      "crc32": 2001559374,
+      "local_header_offset": 1749113,
+      "member": "assets/sound/music/m_056.mp3",
+      "uncompressed_size": 1239003,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/19_b5d01520a8e2083562ceb9123d8375f1771e0f701249bde28e54b2de6127c84f.zip"
+    },
+    "assets/sound/music/m_057.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1250699,
+      "crc32": 1574691065,
+      "local_header_offset": 5451242,
+      "member": "assets/sound/music/m_057.mp3",
+      "uncompressed_size": 1250699,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_058.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1151274,
+      "crc32": 2270286226,
+      "local_header_offset": 509023,
+      "member": "assets/sound/music/m_058.mp3",
+      "uncompressed_size": 1151274,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_059.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1179419,
+      "crc32": 1703781526,
+      "local_header_offset": 325552,
+      "member": "assets/sound/music/m_059.mp3",
+      "uncompressed_size": 1179419,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/57_16701135a0f8b3d2f11d750bedef58afdc1da6af41433ec5b75ad2813ab806cd.zip"
+    },
+    "assets/sound/music/m_060.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1293911,
+      "crc32": 3551976518,
+      "local_header_offset": 9679179,
+      "member": "assets/sound/music/m_060.mp3",
+      "uncompressed_size": 1293911,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/23_1fc3fa1990125f5bc40c4fb6ad3f769450ac4a07f95577f6b5a0f905ae441b55.zip"
+    },
+    "assets/sound/music/m_061.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1173769,
+      "crc32": 2122057601,
+      "local_header_offset": 4138274,
+      "member": "assets/sound/music/m_061.mp3",
+      "uncompressed_size": 1173769,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_062.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1375145,
+      "crc32": 3819371556,
+      "local_header_offset": 5184237,
+      "member": "assets/sound/music/m_062.mp3",
+      "uncompressed_size": 1375145,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/52_93f9802fc9be62e9b33a9cafcf554a79bea3de2e342b0e3b3a2bf404e1f9e9be.zip"
+    },
+    "assets/sound/music/m_063.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1494329,
+      "crc32": 4285254506,
+      "local_header_offset": 8090835,
+      "member": "assets/sound/music/m_063.mp3",
+      "uncompressed_size": 1494329,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/22_2663eb797f51f5f6cd85624bf3abb6e7aa21fd15f3fe360a8d94a54a9bc7a73f.zip"
+    },
+    "assets/sound/music/m_064.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461039,
+      "crc32": 3277606945,
+      "local_header_offset": 153774,
+      "member": "assets/sound/music/m_064.mp3",
+      "uncompressed_size": 1461039,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/37_06f3a4eda80c505149a99b86f9d0481a0b70fc6010ec3b87e69dad8ca87ab5cc.zip"
+    },
+    "assets/sound/music/m_065.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467113,
+      "crc32": 595396702,
+      "local_header_offset": 274377,
+      "member": "assets/sound/music/m_065.mp3",
+      "uncompressed_size": 1467113,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/33_bcd52417890153c2f8240e79fe6d57cc2861ed29d7ee1d3924fdd56076ec0c30.zip"
+    },
+    "assets/sound/music/m_066.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467129,
+      "crc32": 654174051,
+      "local_header_offset": 2052373,
+      "member": "assets/sound/music/m_066.mp3",
+      "uncompressed_size": 1467129,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/60_713bb2d2e69f7d49234f230fb4a7f50c6134499b31c2bd2bb0b597c6362b60cb.zip"
+    },
+    "assets/sound/music/m_067.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1153489,
+      "crc32": 2348943286,
+      "local_header_offset": 3474035,
+      "member": "assets/sound/music/m_067.mp3",
+      "uncompressed_size": 1153489,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/40_a46b78ac3b3ba801891042435339a2b5afb3cf2e69404138b6c720aebfe657a4.zip"
+    },
+    "assets/sound/music/m_068.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1473567,
+      "crc32": 1460428466,
+      "local_header_offset": 1931377,
+      "member": "assets/sound/music/m_068.mp3",
+      "uncompressed_size": 1473567,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_069.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458463,
+      "crc32": 550708961,
+      "local_header_offset": 8665,
+      "member": "assets/sound/music/m_069.mp3",
+      "uncompressed_size": 1458463,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/16_10aa8f3ceb056becb903fdcf494639e7bd1b02475a70452662bd7a95a07a7ffa.zip"
+    },
+    "assets/sound/music/m_070.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467125,
+      "crc32": 4039937112,
+      "local_header_offset": 9595587,
+      "member": "assets/sound/music/m_070.mp3",
+      "uncompressed_size": 1467125,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_071.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1474485,
+      "crc32": 2502989861,
+      "local_header_offset": 3996946,
+      "member": "assets/sound/music/m_071.mp3",
+      "uncompressed_size": 1474485,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/62_31d430602727e67ea01687be43afb2f5bbddf15053ac708e3b8269768cc136fc.zip"
+    },
+    "assets/sound/music/m_072.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1432942,
+      "crc32": 3821472383,
+      "local_header_offset": 5397048,
+      "member": "assets/sound/music/m_072.mp3",
+      "uncompressed_size": 1432942,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/56_f118763d85ff9d0cbbb7781d85e4e365d9c91895936fddf59a28c58b4c872f19.zip"
+    },
+    "assets/sound/music/m_073.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1297345,
+      "crc32": 996059693,
+      "local_header_offset": 4971719,
+      "member": "assets/sound/music/m_073.mp3",
+      "uncompressed_size": 1297345,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/33_bcd52417890153c2f8240e79fe6d57cc2861ed29d7ee1d3924fdd56076ec0c30.zip"
+    },
+    "assets/sound/music/m_074.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1436033,
+      "crc32": 933539573,
+      "local_header_offset": 6531436,
+      "member": "assets/sound/music/m_074.mp3",
+      "uncompressed_size": 1436033,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/33_bcd52417890153c2f8240e79fe6d57cc2861ed29d7ee1d3924fdd56076ec0c30.zip"
+    },
+    "assets/sound/music/m_075.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467143,
+      "crc32": 1605811294,
+      "local_header_offset": 4340105,
+      "member": "assets/sound/music/m_075.mp3",
+      "uncompressed_size": 1467143,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/60_713bb2d2e69f7d49234f230fb4a7f50c6134499b31c2bd2bb0b597c6362b60cb.zip"
+    },
+    "assets/sound/music/m_076.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1451099,
+      "crc32": 1588215318,
+      "local_header_offset": 7458897,
+      "member": "assets/sound/music/m_076.mp3",
+      "uncompressed_size": 1451099,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/39_5ffca23100d43989096c0f689316053d30b513a9f83833b3d9e7ff0e0618af27.zip"
+    },
+    "assets/sound/music/m_077.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1464487,
+      "crc32": 1745462421,
+      "local_header_offset": 10022985,
+      "member": "assets/sound/music/m_077.mp3",
+      "uncompressed_size": 1464487,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/5_33f81fc93ed0ae6e13eb06b9d9a887a851c2c05bf8a7758906db4febc1a75c16.zip"
+    },
+    "assets/sound/music/m_078.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1444613,
+      "crc32": 3957040958,
+      "local_header_offset": 3522077,
+      "member": "assets/sound/music/m_078.mp3",
+      "uncompressed_size": 1444613,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/48_c622fa1605bfbcf88b41350249bb1438b260c8cc9f5ffcfdc61b32a30d28db8f.zip"
+    },
+    "assets/sound/music/m_079.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1035925,
+      "crc32": 3073028282,
+      "local_header_offset": 7065333,
+      "member": "assets/sound/music/m_079.mp3",
+      "uncompressed_size": 1035925,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/31_36f91b2e707eaf783405503ac84088e8cf1739459482a6dda945eee0f1f3fb1b.zip"
+    },
+    "assets/sound/music/m_080.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1504707,
+      "crc32": 2772065534,
+      "local_header_offset": 1254200,
+      "member": "assets/sound/music/m_080.mp3",
+      "uncompressed_size": 1504707,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/1_5a73da3788a6326ee01a5e13e884fdb54ec3a731b6cd12990e545889b146783b.zip"
+    },
+    "assets/sound/music/m_081.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1165589,
+      "crc32": 565370347,
+      "local_header_offset": 7952444,
+      "member": "assets/sound/music/m_081.mp3",
+      "uncompressed_size": 1165589,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/42_be0fb4de34c8e10d3fe41e7f443a4f112b755a0b9d091a486b0c52b2dea2acdd.zip"
+    },
+    "assets/sound/music/m_082.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1475269,
+      "crc32": 1505750785,
+      "local_header_offset": 6844705,
+      "member": "assets/sound/music/m_082.mp3",
+      "uncompressed_size": 1475269,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_083.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1380213,
+      "crc32": 985285812,
+      "local_header_offset": 238070,
+      "member": "assets/sound/music/m_083.mp3",
+      "uncompressed_size": 1380213,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/50_5d1e9e780b94256d71de9bd095bde1b7c181e5f4a58328cd574e4e8c072d5765.zip"
+    },
+    "assets/sound/music/m_084.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466649,
+      "crc32": 3795083667,
+      "local_header_offset": 4976397,
+      "member": "assets/sound/music/m_084.mp3",
+      "uncompressed_size": 1466649,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/38_f07436d1afda22a11dac82e9e328b631351b6b68282d1a2474f89f1dfeceabc9.zip"
+    },
+    "assets/sound/music/m_085.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465839,
+      "crc32": 3821983594,
+      "local_header_offset": 3945108,
+      "member": "assets/sound/music/m_085.mp3",
+      "uncompressed_size": 1465839,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/36_073511d16238512b451a816fc9287042c4d5a70fc14895ab55fa5a3cf1162e2d.zip"
+    },
+    "assets/sound/music/m_086.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1482165,
+      "crc32": 2223446892,
+      "local_header_offset": 4166285,
+      "member": "assets/sound/music/m_086.mp3",
+      "uncompressed_size": 1482165,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/3_d4be73e0b569f90287453f20aa84e558f5ae3be8b9782eca18375d9299607d51.zip"
+    },
+    "assets/sound/music/m_087.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467123,
+      "crc32": 3499243731,
+      "local_header_offset": 100607,
+      "member": "assets/sound/music/m_087.mp3",
+      "uncompressed_size": 1467123,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/59_d8a4df7571f9821c4350286424ede4210a8c04b64bc9e4de474ab725575e339f.zip"
+    },
+    "assets/sound/music/m_088.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1476981,
+      "crc32": 340282726,
+      "local_header_offset": 3203173,
+      "member": "assets/sound/music/m_088.mp3",
+      "uncompressed_size": 1476981,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/54_6bee2bfdc3abf1ca6d92c3c3c318718457a0d38ea60ddff3d66bf6b0bd2358b6.zip"
+    },
+    "assets/sound/music/m_089.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1400619,
+      "crc32": 1971393009,
+      "local_header_offset": 7656287,
+      "member": "assets/sound/music/m_089.mp3",
+      "uncompressed_size": 1400619,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/5_33f81fc93ed0ae6e13eb06b9d9a887a851c2c05bf8a7758906db4febc1a75c16.zip"
+    },
+    "assets/sound/music/m_090.mp3": {
+      "compress_type": 0,
+      "compressed_size": 900805,
+      "crc32": 2701783975,
+      "local_header_offset": 2514526,
+      "member": "assets/sound/music/m_090.mp3",
+      "uncompressed_size": 900805,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_091.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1436459,
+      "crc32": 3373137474,
+      "local_header_offset": 5693564,
+      "member": "assets/sound/music/m_091.mp3",
+      "uncompressed_size": 1436459,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/42_be0fb4de34c8e10d3fe41e7f443a4f112b755a0b9d091a486b0c52b2dea2acdd.zip"
+    },
+    "assets/sound/music/m_092.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1470583,
+      "crc32": 2947077827,
+      "local_header_offset": 296997,
+      "member": "assets/sound/music/m_092.mp3",
+      "uncompressed_size": 1470583,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/26_2eb2cc062cc8d80306f1bf12a30cff7e7430d2342d478f851d343f34268f3962.zip"
+    },
+    "assets/sound/music/m_093.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1383741,
+      "crc32": 3301858467,
+      "local_header_offset": 9874494,
+      "member": "assets/sound/music/m_093.mp3",
+      "uncompressed_size": 1383741,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/26_2eb2cc062cc8d80306f1bf12a30cff7e7430d2342d478f851d343f34268f3962.zip"
+    },
+    "assets/sound/music/m_094.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1459413,
+      "crc32": 1461279020,
+      "local_header_offset": 6594434,
+      "member": "assets/sound/music/m_094.mp3",
+      "uncompressed_size": 1459413,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/12_701382421638f4f2d946244c385831c636590f6611fa3a1116eca8a55214fdf1.zip"
+    },
+    "assets/sound/music/m_095.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1307205,
+      "crc32": 3218741943,
+      "local_header_offset": 8556160,
+      "member": "assets/sound/music/m_095.mp3",
+      "uncompressed_size": 1307205,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_096.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1345731,
+      "crc32": 3274095990,
+      "local_header_offset": 3003313,
+      "member": "assets/sound/music/m_096.mp3",
+      "uncompressed_size": 1345731,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/58_c9043c7d77b787b752f9763c086273f6f316de1e66ee19ff3eb74c3ed6549e8c.zip"
+    },
+    "assets/sound/music/m_097.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1498667,
+      "crc32": 1370596533,
+      "local_header_offset": 3393726,
+      "member": "assets/sound/music/m_097.mp3",
+      "uncompressed_size": 1498667,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/52_93f9802fc9be62e9b33a9cafcf554a79bea3de2e342b0e3b3a2bf404e1f9e9be.zip"
+    },
+    "assets/sound/music/m_098.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467121,
+      "crc32": 1742691585,
+      "local_header_offset": 9541130,
+      "member": "assets/sound/music/m_098.mp3",
+      "uncompressed_size": 1467121,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/2_02b0d233a3690f569637f3f8290c28de001ef356050e0bdefa39e709f7a4ccad.zip"
+    },
+    "assets/sound/music/m_099.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1414005,
+      "crc32": 2017914755,
+      "local_header_offset": 1717527,
+      "member": "assets/sound/music/m_099.mp3",
+      "uncompressed_size": 1414005,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/54_6bee2bfdc3abf1ca6d92c3c3c318718457a0d38ea60ddff3d66bf6b0bd2358b6.zip"
+    },
+    "assets/sound/music/m_100.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1480768,
+      "crc32": 4143868825,
+      "local_header_offset": 2267327,
+      "member": "assets/sound/music/m_100.mp3",
+      "uncompressed_size": 1480768,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/9_cbaf018cd236f4a099725f19e8271d5a186aaf7bd1c6e6b7169fc53c5bbab3c7.zip"
+    },
+    "assets/sound/music/m_101.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1456373,
+      "crc32": 3843832328,
+      "local_header_offset": 3260227,
+      "member": "assets/sound/music/m_101.mp3",
+      "uncompressed_size": 1456373,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/55_50710ec9bc5a7fab9f15e175de9b7f2eb33988eed25507772b9430cca928e674.zip"
+    },
+    "assets/sound/music/m_102.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1388752,
+      "crc32": 2571086298,
+      "local_header_offset": 9709226,
+      "member": "assets/sound/music/m_102.mp3",
+      "uncompressed_size": 1388752,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/9_cbaf018cd236f4a099725f19e8271d5a186aaf7bd1c6e6b7169fc53c5bbab3c7.zip"
+    },
+    "assets/sound/music/m_103.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1421771,
+      "crc32": 2960624315,
+      "local_header_offset": 2809370,
+      "member": "assets/sound/music/m_103.mp3",
+      "uncompressed_size": 1421771,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/27_260b9a9b4ec6a161add9c42a71ffb498ac01cb8b5589e7dd9ac697e281e262ca.zip"
+    },
+    "assets/sound/music/m_104.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1488544,
+      "crc32": 3446136847,
+      "local_header_offset": 462,
+      "member": "assets/sound/music/m_104.mp3",
+      "uncompressed_size": 1488544,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/39_5ffca23100d43989096c0f689316053d30b513a9f83833b3d9e7ff0e0618af27.zip"
+    },
+    "assets/sound/music/m_105.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1475152,
+      "crc32": 1005818614,
+      "local_header_offset": 181368,
+      "member": "assets/sound/music/m_105.mp3",
+      "uncompressed_size": 1475152,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/21_98c19ca3593c1c1d7a1971647824b6a758590ec0f0b4cb7da8aa17ff1857cedb.zip"
+    },
+    "assets/sound/music/m_106.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1498912,
+      "crc32": 4108212933,
+      "local_header_offset": 7938039,
+      "member": "assets/sound/music/m_106.mp3",
+      "uncompressed_size": 1498912,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/18_bca75d79451f53aef9bfdd376ecd9900a17b78d649bfd2b4c26673ecfe75806e.zip"
+    },
+    "assets/sound/music/m_107.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1460896,
+      "crc32": 2955881086,
+      "local_header_offset": 2392,
+      "member": "assets/sound/music/m_107.mp3",
+      "uncompressed_size": 1460896,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/54_6bee2bfdc3abf1ca6d92c3c3c318718457a0d38ea60ddff3d66bf6b0bd2358b6.zip"
+    },
+    "assets/sound/music/m_108.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1472992,
+      "crc32": 2466527348,
+      "local_header_offset": 8562177,
+      "member": "assets/sound/music/m_108.mp3",
+      "uncompressed_size": 1472992,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_109.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458736,
+      "crc32": 37319472,
+      "local_header_offset": 9601507,
+      "member": "assets/sound/music/m_109.mp3",
+      "uncompressed_size": 1458736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/3_d4be73e0b569f90287453f20aa84e558f5ae3be8b9782eca18375d9299607d51.zip"
+    },
+    "assets/sound/music/m_110.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1488976,
+      "crc32": 2995623809,
+      "local_header_offset": 3494970,
+      "member": "assets/sound/music/m_110.mp3",
+      "uncompressed_size": 1488976,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/35_3e2d3b56658cd1f2f4f54ca0ce31f0a3a695409021336af134a2bc293dc02565.zip"
+    },
+    "assets/sound/music/m_111.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1434544,
+      "crc32": 1649735872,
+      "local_header_offset": 4952639,
+      "member": "assets/sound/music/m_111.mp3",
+      "uncompressed_size": 1434544,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/15_b9e3e35d709c123841aa9348b5a9679ee781daf0797867d8f15399ff739ddda7.zip"
+    },
+    "assets/sound/music/m_112.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1480336,
+      "crc32": 129010894,
+      "local_header_offset": 9022791,
+      "member": "assets/sound/music/m_112.mp3",
+      "uncompressed_size": 1480336,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/11_68ca061b7b8e3647f16fb97289ff51671fab9864412ce850db0645db9c66584e.zip"
+    },
+    "assets/sound/music/m_113.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466080,
+      "crc32": 1921733604,
+      "local_header_offset": 7306038,
+      "member": "assets/sound/music/m_113.mp3",
+      "uncompressed_size": 1466080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/11_68ca061b7b8e3647f16fb97289ff51671fab9864412ce850db0645db9c66584e.zip"
+    },
+    "assets/sound/music/m_114.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1208176,
+      "crc32": 1382763873,
+      "local_header_offset": 71598,
+      "member": "assets/sound/music/m_114.mp3",
+      "uncompressed_size": 1208176,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_115.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1427632,
+      "crc32": 1019842743,
+      "local_header_offset": 128642,
+      "member": "assets/sound/music/m_115.mp3",
+      "uncompressed_size": 1427632,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_116.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1159792,
+      "crc32": 567648409,
+      "local_header_offset": 6412548,
+      "member": "assets/sound/music/m_116.mp3",
+      "uncompressed_size": 1159792,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/47_11597c5d25b6935bf5a9346591820f71ac777483cfede82c306097b241c98b55.zip"
+    },
+    "assets/sound/music/m_117.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1190896,
+      "crc32": 2038106797,
+      "local_header_offset": 3159040,
+      "member": "assets/sound/music/m_117.mp3",
+      "uncompressed_size": 1190896,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/6_108890d12dad5c12db9c593937b5ef504323431af77b0a4d2e0944a9495a3901.zip"
+    },
+    "assets/sound/music/m_118.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1274272,
+      "crc32": 12157046,
+      "local_header_offset": 4322677,
+      "member": "assets/sound/music/m_118.mp3",
+      "uncompressed_size": 1274272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/26_2eb2cc062cc8d80306f1bf12a30cff7e7430d2342d478f851d343f34268f3962.zip"
+    },
+    "assets/sound/music/m_119.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1131280,
+      "crc32": 2297938606,
+      "local_header_offset": 6467591,
+      "member": "assets/sound/music/m_119.mp3",
+      "uncompressed_size": 1131280,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/38_f07436d1afda22a11dac82e9e328b631351b6b68282d1a2474f89f1dfeceabc9.zip"
+    },
+    "assets/sound/music/m_120.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1182688,
+      "crc32": 3310952446,
+      "local_header_offset": 8009895,
+      "member": "assets/sound/music/m_120.mp3",
+      "uncompressed_size": 1182688,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/2_02b0d233a3690f569637f3f8290c28de001ef356050e0bdefa39e709f7a4ccad.zip"
+    },
+    "assets/sound/music/m_121.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1235392,
+      "crc32": 684042300,
+      "local_header_offset": 7299660,
+      "member": "assets/sound/music/m_121.mp3",
+      "uncompressed_size": 1235392,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/29_4c2e12d8856ea42a01857168d568ba2ea2d979aef99bd5f7b57790040c9f63fe.zip"
+    },
+    "assets/sound/music/m_122.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1462624,
+      "crc32": 1895061668,
+      "local_header_offset": 1768238,
+      "member": "assets/sound/music/m_122.mp3",
+      "uncompressed_size": 1462624,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/33_bcd52417890153c2f8240e79fe6d57cc2861ed29d7ee1d3924fdd56076ec0c30.zip"
+    },
+    "assets/sound/music/m_123.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1166352,
+      "crc32": 1678634623,
+      "local_header_offset": 5713484,
+      "member": "assets/sound/music/m_123.mp3",
+      "uncompressed_size": 1166352,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/21_98c19ca3593c1c1d7a1971647824b6a758590ec0f0b4cb7da8aa17ff1857cedb.zip"
+    },
+    "assets/sound/music/m_124.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1399120,
+      "crc32": 3122540612,
+      "local_header_offset": 7322357,
+      "member": "assets/sound/music/m_124.mp3",
+      "uncompressed_size": 1399120,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/1_5a73da3788a6326ee01a5e13e884fdb54ec3a731b6cd12990e545889b146783b.zip"
+    },
+    "assets/sound/music/m_125.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455280,
+      "crc32": 2837358245,
+      "local_header_offset": 2958805,
+      "member": "assets/sound/music/m_125.mp3",
+      "uncompressed_size": 1455280,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/20_fefcb9abfb664d955089d608b3ab8772a4a4e09cf90fc97d131f7069b9f4fc5c.zip"
+    },
+    "assets/sound/music/m_126.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1047568,
+      "crc32": 1105588371,
+      "local_header_offset": 2503578,
+      "member": "assets/sound/music/m_126.mp3",
+      "uncompressed_size": 1047568,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/30_731f03792dac38bf1766b17cc0c852e1896884523c7c40ff8454de67920447fc.zip"
+    },
+    "assets/sound/music/m_127.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1419424,
+      "crc32": 3786475710,
+      "local_header_offset": 6372214,
+      "member": "assets/sound/music/m_127.mp3",
+      "uncompressed_size": 1419424,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/9_cbaf018cd236f4a099725f19e8271d5a186aaf7bd1c6e6b7169fc53c5bbab3c7.zip"
+    },
+    "assets/sound/music/m_128.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1402144,
+      "crc32": 902991217,
+      "local_header_offset": 9452375,
+      "member": "assets/sound/music/m_128.mp3",
+      "uncompressed_size": 1402144,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/27_260b9a9b4ec6a161add9c42a71ffb498ac01cb8b5589e7dd9ac697e281e262ca.zip"
+    },
+    "assets/sound/music/m_129.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1444912,
+      "crc32": 2310266915,
+      "local_header_offset": 7115529,
+      "member": "assets/sound/music/m_129.mp3",
+      "uncompressed_size": 1444912,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_130.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1145536,
+      "crc32": 3709048770,
+      "local_header_offset": 3231358,
+      "member": "assets/sound/music/m_130.mp3",
+      "uncompressed_size": 1145536,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/33_bcd52417890153c2f8240e79fe6d57cc2861ed29d7ee1d3924fdd56076ec0c30.zip"
+    },
+    "assets/sound/music/m_131.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1292848,
+      "crc32": 2776685004,
+      "local_header_offset": 2352419,
+      "member": "assets/sound/music/m_131.mp3",
+      "uncompressed_size": 1292848,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/5_33f81fc93ed0ae6e13eb06b9d9a887a851c2c05bf8a7758906db4febc1a75c16.zip"
+    },
+    "assets/sound/music/m_132.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465216,
+      "crc32": 644323795,
+      "local_header_offset": 4647491,
+      "member": "assets/sound/music/m_132.mp3",
+      "uncompressed_size": 1465216,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/28_ce247916f12c3660c14000fa0dc88ebfe4ec690d0e75357262cfda3d52dc4b51.zip"
+    },
+    "assets/sound/music/m_133.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1205152,
+      "crc32": 3747912509,
+      "local_header_offset": 3926770,
+      "member": "assets/sound/music/m_133.mp3",
+      "uncompressed_size": 1205152,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/5_33f81fc93ed0ae6e13eb06b9d9a887a851c2c05bf8a7758906db4febc1a75c16.zip"
+    },
+    "assets/sound/music/m_134.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1457008,
+      "crc32": 2363660892,
+      "local_header_offset": 8561860,
+      "member": "assets/sound/music/m_134.mp3",
+      "uncompressed_size": 1457008,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_135.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1295872,
+      "crc32": 1048092192,
+      "local_header_offset": 1067448,
+      "member": "assets/sound/music/m_135.mp3",
+      "uncompressed_size": 1295872,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_136.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1426448,
+      "crc32": 1924745465,
+      "local_header_offset": 4741632,
+      "member": "assets/sound/music/m_136.mp3",
+      "uncompressed_size": 1426448,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_137.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1442832,
+      "crc32": 2956772176,
+      "local_header_offset": 5763166,
+      "member": "assets/sound/music/m_137.mp3",
+      "uncompressed_size": 1442832,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/57_16701135a0f8b3d2f11d750bedef58afdc1da6af41433ec5b75ad2813ab806cd.zip"
+    },
+    "assets/sound/music/m_138.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458192,
+      "crc32": 3257100611,
+      "local_header_offset": 6019798,
+      "member": "assets/sound/music/m_138.mp3",
+      "uncompressed_size": 1458192,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/19_b5d01520a8e2083562ceb9123d8375f1771e0f701249bde28e54b2de6127c84f.zip"
+    },
+    "assets/sound/music/m_139.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1517584,
+      "crc32": 3401744313,
+      "local_header_offset": 4107870,
+      "member": "assets/sound/music/m_139.mp3",
+      "uncompressed_size": 1517584,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/53_1655fb5b8dd309795a90e5e22ad2fb52e291d7c373efc1dbb34d20b9005e649e.zip"
+    },
+    "assets/sound/music/m_140.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1475600,
+      "crc32": 3437537942,
+      "local_header_offset": 4738848,
+      "member": "assets/sound/music/m_140.mp3",
+      "uncompressed_size": 1475600,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/58_c9043c7d77b787b752f9763c086273f6f316de1e66ee19ff3eb74c3ed6549e8c.zip"
+    },
+    "assets/sound/music/m_141.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1446928,
+      "crc32": 2814427934,
+      "local_header_offset": 10121953,
+      "member": "assets/sound/music/m_141.mp3",
+      "uncompressed_size": 1446928,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/14_46a86754113d3d7f023cb2b6bba6570b4fefbcd215db3fbaf9a14a9f20cbebfe.zip"
+    },
+    "assets/sound/music/m_142.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1424400,
+      "crc32": 838942172,
+      "local_header_offset": 1944129,
+      "member": "assets/sound/music/m_142.mp3",
+      "uncompressed_size": 1424400,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/29_4c2e12d8856ea42a01857168d568ba2ea2d979aef99bd5f7b57790040c9f63fe.zip"
+    },
+    "assets/sound/music/m_143.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1333264,
+      "crc32": 4041602515,
+      "local_header_offset": 7471052,
+      "member": "assets/sound/music/m_143.mp3",
+      "uncompressed_size": 1333264,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/53_1655fb5b8dd309795a90e5e22ad2fb52e291d7c373efc1dbb34d20b9005e649e.zip"
+    },
+    "assets/sound/music/m_144.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1333264,
+      "crc32": 1178950655,
+      "local_header_offset": 7478978,
+      "member": "assets/sound/music/m_144.mp3",
+      "uncompressed_size": 1333264,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/19_b5d01520a8e2083562ceb9123d8375f1771e0f701249bde28e54b2de6127c84f.zip"
+    },
+    "assets/sound/music/m_145.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1429520,
+      "crc32": 877276512,
+      "local_header_offset": 6999804,
+      "member": "assets/sound/music/m_145.mp3",
+      "uncompressed_size": 1429520,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/50_5d1e9e780b94256d71de9bd095bde1b7c181e5f4a58328cd574e4e8c072d5765.zip"
+    },
+    "assets/sound/music/m_146.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1454096,
+      "crc32": 2551075438,
+      "local_header_offset": 8158352,
+      "member": "assets/sound/music/m_146.mp3",
+      "uncompressed_size": 1454096,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/32_9b15cff4cbb4bca6e2e8aa13992a47c42101046ab71d1f0e02a266118898dfff.zip"
+    },
+    "assets/sound/music/m_147.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1390608,
+      "crc32": 1820914442,
+      "local_header_offset": 7982800,
+      "member": "assets/sound/music/m_147.mp3",
+      "uncompressed_size": 1390608,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/8_e92881044c673efe8dc36210c9d77e29729b2f323ed3cb2760c728544972e87f.zip"
+    },
+    "assets/sound/music/m_148.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1429520,
+      "crc32": 2416653922,
+      "local_header_offset": 3675010,
+      "member": "assets/sound/music/m_148.mp3",
+      "uncompressed_size": 1429520,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_149.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1456144,
+      "crc32": 2250805431,
+      "local_header_offset": 10231158,
+      "member": "assets/sound/music/m_149.mp3",
+      "uncompressed_size": 1456144,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/28_ce247916f12c3660c14000fa0dc88ebfe4ec690d0e75357262cfda3d52dc4b51.zip"
+    },
+    "assets/sound/music/m_150.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1229840,
+      "crc32": 2264847646,
+      "local_header_offset": 851871,
+      "member": "assets/sound/music/m_150.mp3",
+      "uncompressed_size": 1229840,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/11_68ca061b7b8e3647f16fb97289ff51671fab9864412ce850db0645db9c66584e.zip"
+    },
+    "assets/sound/music/m_151.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1388560,
+      "crc32": 3218274559,
+      "local_header_offset": 3053959,
+      "member": "assets/sound/music/m_151.mp3",
+      "uncompressed_size": 1388560,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/1_5a73da3788a6326ee01a5e13e884fdb54ec3a731b6cd12990e545889b146783b.zip"
+    },
+    "assets/sound/music/m_152.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1406032,
+      "crc32": 2722155272,
+      "local_header_offset": 7149706,
+      "member": "assets/sound/music/m_152.mp3",
+      "uncompressed_size": 1406032,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/36_073511d16238512b451a816fc9287042c4d5a70fc14895ab55fa5a3cf1162e2d.zip"
+    },
+    "assets/sound/music/m_153.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1457168,
+      "crc32": 122441267,
+      "local_header_offset": 8031413,
+      "member": "assets/sound/music/m_153.mp3",
+      "uncompressed_size": 1457168,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/54_6bee2bfdc3abf1ca6d92c3c3c318718457a0d38ea60ddff3d66bf6b0bd2358b6.zip"
+    },
+    "assets/sound/music/m_154.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1276944,
+      "crc32": 3987167605,
+      "local_header_offset": 5137643,
+      "member": "assets/sound/music/m_154.mp3",
+      "uncompressed_size": 1276944,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_155.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1311856,
+      "crc32": 2928884251,
+      "local_header_offset": 6704615,
+      "member": "assets/sound/music/m_155.mp3",
+      "uncompressed_size": 1311856,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/61_b2f457f9557711464e1bf0d9c3e902741c2d1a41a7f54c70aa0e9928f4c32c5a.zip"
+    },
+    "assets/sound/music/m_156.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1258512,
+      "crc32": 489452556,
+      "local_header_offset": 3415886,
+      "member": "assets/sound/music/m_156.mp3",
+      "uncompressed_size": 1258512,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/7_84388b1b805b6f15748f2d8ac24ab45182b4a63205423a82ed06052adf2541cd.zip"
+    },
+    "assets/sound/music/m_157.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1452048,
+      "crc32": 3034649279,
+      "local_header_offset": 2560265,
+      "member": "assets/sound/music/m_157.mp3",
+      "uncompressed_size": 1452048,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/11_68ca061b7b8e3647f16fb97289ff51671fab9864412ce850db0645db9c66584e.zip"
+    },
+    "assets/sound/music/m_158.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1469456,
+      "crc32": 1549600582,
+      "local_header_offset": 2985662,
+      "member": "assets/sound/music/m_158.mp3",
+      "uncompressed_size": 1469456,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/14_46a86754113d3d7f023cb2b6bba6570b4fefbcd215db3fbaf9a14a9f20cbebfe.zip"
+    },
+    "assets/sound/music/m_159.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1414160,
+      "crc32": 1202767076,
+      "local_header_offset": 4537693,
+      "member": "assets/sound/music/m_159.mp3",
+      "uncompressed_size": 1414160,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/32_9b15cff4cbb4bca6e2e8aa13992a47c42101046ab71d1f0e02a266118898dfff.zip"
+    },
+    "assets/sound/music/m_160.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1374496,
+      "crc32": 3451372685,
+      "local_header_offset": 7338561,
+      "member": "assets/sound/music/m_160.mp3",
+      "uncompressed_size": 1374496,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/37_06f3a4eda80c505149a99b86f9d0481a0b70fc6010ec3b87e69dad8ca87ab5cc.zip"
+    },
+    "assets/sound/music/m_161.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1391344,
+      "crc32": 4294578631,
+      "local_header_offset": 4052654,
+      "member": "assets/sound/music/m_161.mp3",
+      "uncompressed_size": 1391344,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/47_11597c5d25b6935bf5a9346591820f71ac777483cfede82c306097b241c98b55.zip"
+    },
+    "assets/sound/music/m_162.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1306240,
+      "crc32": 3460985471,
+      "local_header_offset": 2856939,
+      "member": "assets/sound/music/m_162.mp3",
+      "uncompressed_size": 1306240,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/3_d4be73e0b569f90287453f20aa84e558f5ae3be8b9782eca18375d9299607d51.zip"
+    },
+    "assets/sound/music/m_163.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1145872,
+      "crc32": 168717243,
+      "local_header_offset": 5474898,
+      "member": "assets/sound/music/m_163.mp3",
+      "uncompressed_size": 1145872,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/39_5ffca23100d43989096c0f689316053d30b513a9f83833b3d9e7ff0e0618af27.zip"
+    },
+    "assets/sound/music/m_164.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1243152,
+      "crc32": 2274494603,
+      "local_header_offset": 3082744,
+      "member": "assets/sound/music/m_164.mp3",
+      "uncompressed_size": 1243152,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/57_16701135a0f8b3d2f11d750bedef58afdc1da6af41433ec5b75ad2813ab806cd.zip"
+    },
+    "assets/sound/music/m_165.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1285136,
+      "crc32": 78594135,
+      "local_header_offset": 3600760,
+      "member": "assets/sound/music/m_165.mp3",
+      "uncompressed_size": 1285136,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/50_5d1e9e780b94256d71de9bd095bde1b7c181e5f4a58328cd574e4e8c072d5765.zip"
+    },
+    "assets/sound/music/m_166.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1106960,
+      "crc32": 204905012,
+      "local_header_offset": 9981973,
+      "member": "assets/sound/music/m_166.mp3",
+      "uncompressed_size": 1106960,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/56_f118763d85ff9d0cbbb7781d85e4e365d9c91895936fddf59a28c58b4c872f19.zip"
+    },
+    "assets/sound/music/m_167.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1222672,
+      "crc32": 1282653609,
+      "local_header_offset": 8139014,
+      "member": "assets/sound/music/m_167.mp3",
+      "uncompressed_size": 1222672,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/31_36f91b2e707eaf783405503ac84088e8cf1739459482a6dda945eee0f1f3fb1b.zip"
+    },
+    "assets/sound/music/m_168.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1221648,
+      "crc32": 571596870,
+      "local_header_offset": 1522022,
+      "member": "assets/sound/music/m_168.mp3",
+      "uncompressed_size": 1221648,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/20_fefcb9abfb664d955089d608b3ab8772a4a4e09cf90fc97d131f7069b9f4fc5c.zip"
+    },
+    "assets/sound/music/m_169.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1243152,
+      "crc32": 2936005936,
+      "local_header_offset": 3531393,
+      "member": "assets/sound/music/m_169.mp3",
+      "uncompressed_size": 1243152,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_170.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1273872,
+      "crc32": 2845694140,
+      "local_header_offset": 7845159,
+      "member": "assets/sound/music/m_170.mp3",
+      "uncompressed_size": 1273872,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/52_93f9802fc9be62e9b33a9cafcf554a79bea3de2e342b0e3b3a2bf404e1f9e9be.zip"
+    },
+    "assets/sound/music/m_171.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1311760,
+      "crc32": 110790992,
+      "local_header_offset": 601627,
+      "member": "assets/sound/music/m_171.mp3",
+      "uncompressed_size": 1311760,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/29_4c2e12d8856ea42a01857168d568ba2ea2d979aef99bd5f7b57790040c9f63fe.zip"
+    },
+    "assets/sound/music/m_172.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1220624,
+      "crc32": 611715240,
+      "local_header_offset": 1112,
+      "member": "assets/sound/music/m_172.mp3",
+      "uncompressed_size": 1220624,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/32_9b15cff4cbb4bca6e2e8aa13992a47c42101046ab71d1f0e02a266118898dfff.zip"
+    },
+    "assets/sound/music/m_173.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1358864,
+      "crc32": 3662811194,
+      "local_header_offset": 79711,
+      "member": "assets/sound/music/m_173.mp3",
+      "uncompressed_size": 1358864,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/48_c622fa1605bfbcf88b41350249bb1438b260c8cc9f5ffcfdc61b32a30d28db8f.zip"
+    },
+    "assets/sound/music/m_174.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1308688,
+      "crc32": 3392928123,
+      "local_header_offset": 3672727,
+      "member": "assets/sound/music/m_174.mp3",
+      "uncompressed_size": 1308688,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/13_7a3cf1abefbe35023e4b45deb8a7367dd592630c3551a1c80d6fb832884c4184.zip"
+    },
+    "assets/sound/music/m_175.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1310736,
+      "crc32": 561216388,
+      "local_header_offset": 5708608,
+      "member": "assets/sound/music/m_175.mp3",
+      "uncompressed_size": 1310736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/51_4d0ace4502f6d020884c0b8e8f97a2c041261335d3a192128f5ef257f9c477b3.zip"
+    },
+    "assets/sound/music/m_176.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1482768,
+      "crc32": 1818827487,
+      "local_header_offset": 343254,
+      "member": "assets/sound/music/m_176.mp3",
+      "uncompressed_size": 1482768,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/18_bca75d79451f53aef9bfdd376ecd9900a17b78d649bfd2b4c26673ecfe75806e.zip"
+    },
+    "assets/sound/music/m_177.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1478672,
+      "crc32": 429484818,
+      "local_header_offset": 6013021,
+      "member": "assets/sound/music/m_177.mp3",
+      "uncompressed_size": 1478672,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/48_c622fa1605bfbcf88b41350249bb1438b260c8cc9f5ffcfdc61b32a30d28db8f.zip"
+    },
+    "assets/sound/music/m_178.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458736,
+      "crc32": 1533754314,
+      "local_header_offset": 9903613,
+      "member": "assets/sound/music/m_178.mp3",
+      "uncompressed_size": 1458736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/43_063395b6438c6f4dd0fd0c6509989eb187a7971ccb210ea3c4683ae8306ebb1b.zip"
+    },
+    "assets/sound/music/m_179.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1471264,
+      "crc32": 712163162,
+      "local_header_offset": 2032193,
+      "member": "assets/sound/music/m_179.mp3",
+      "uncompressed_size": 1471264,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/53_1655fb5b8dd309795a90e5e22ad2fb52e291d7c373efc1dbb34d20b9005e649e.zip"
+    },
+    "assets/sound/music/m_180.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1399824,
+      "crc32": 1593523875,
+      "local_header_offset": 4508947,
+      "member": "assets/sound/music/m_180.mp3",
+      "uncompressed_size": 1399824,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/20_fefcb9abfb664d955089d608b3ab8772a4a4e09cf90fc97d131f7069b9f4fc5c.zip"
+    },
+    "assets/sound/music/m_181.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1428496,
+      "crc32": 1195723472,
+      "local_header_offset": 3612650,
+      "member": "assets/sound/music/m_181.mp3",
+      "uncompressed_size": 1428496,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_182.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1459216,
+      "crc32": 3338219386,
+      "local_header_offset": 523275,
+      "member": "assets/sound/music/m_182.mp3",
+      "uncompressed_size": 1459216,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/14_46a86754113d3d7f023cb2b6bba6570b4fefbcd215db3fbaf9a14a9f20cbebfe.zip"
+    },
+    "assets/sound/music/m_183.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466080,
+      "crc32": 2710072126,
+      "local_header_offset": 1880450,
+      "member": "assets/sound/music/m_183.mp3",
+      "uncompressed_size": 1466080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_184.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1448800,
+      "crc32": 4251257317,
+      "local_header_offset": 7063543,
+      "member": "assets/sound/music/m_184.mp3",
+      "uncompressed_size": 1448800,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/24_668f83bc78ce6f9b97b38bb4f38da0f17aa7fec4d7d7032c36266c39f6017695.zip"
+    },
+    "assets/sound/music/m_185.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1132144,
+      "crc32": 816081440,
+      "local_header_offset": 7067056,
+      "member": "assets/sound/music/m_185.mp3",
+      "uncompressed_size": 1132144,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/15_b9e3e35d709c123841aa9348b5a9679ee781daf0797867d8f15399ff739ddda7.zip"
+    },
+    "assets/sound/music/m_186.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1420720,
+      "crc32": 2494866298,
+      "local_header_offset": 9457270,
+      "member": "assets/sound/music/m_186.mp3",
+      "uncompressed_size": 1420720,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/47_11597c5d25b6935bf5a9346591820f71ac777483cfede82c306097b241c98b55.zip"
+    },
+    "assets/sound/music/m_187.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1367584,
+      "crc32": 1259806180,
+      "local_header_offset": 5001872,
+      "member": "assets/sound/music/m_187.mp3",
+      "uncompressed_size": 1367584,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/16_10aa8f3ceb056becb903fdcf494639e7bd1b02475a70452662bd7a95a07a7ffa.zip"
+    },
+    "assets/sound/music/m_188.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1064752,
+      "crc32": 3350691327,
+      "local_header_offset": 1836171,
+      "member": "assets/sound/music/m_188.mp3",
+      "uncompressed_size": 1064752,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/45_da258bfebe05149f3fd1f59da180f701a4347a5a881f38dc811dfb325db7ff73.zip"
+    },
+    "assets/sound/music/m_189.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1473424,
+      "crc32": 2898681017,
+      "local_header_offset": 7290685,
+      "member": "assets/sound/music/m_189.mp3",
+      "uncompressed_size": 1473424,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/27_260b9a9b4ec6a161add9c42a71ffb498ac01cb8b5589e7dd9ac697e281e262ca.zip"
+    },
+    "assets/sound/music/m_190.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1490272,
+      "crc32": 3004645058,
+      "local_header_offset": 245202,
+      "member": "assets/sound/music/m_190.mp3",
+      "uncompressed_size": 1490272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/49_b017ca9891751716af30121449bb80e190d250c71ccae0631908f55138e28ef3.zip"
+    },
+    "assets/sound/music/m_191.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1502368,
+      "crc32": 13242226,
+      "local_header_offset": 373124,
+      "member": "assets/sound/music/m_191.mp3",
+      "uncompressed_size": 1502368,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/36_073511d16238512b451a816fc9287042c4d5a70fc14895ab55fa5a3cf1162e2d.zip"
+    },
+    "assets/sound/music/m_192.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1285504,
+      "crc32": 3348830024,
+      "local_header_offset": 9725758,
+      "member": "assets/sound/music/m_192.mp3",
+      "uncompressed_size": 1285504,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/32_9b15cff4cbb4bca6e2e8aa13992a47c42101046ab71d1f0e02a266118898dfff.zip"
+    },
+    "assets/sound/music/m_193.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1498480,
+      "crc32": 2338662625,
+      "local_header_offset": 2658941,
+      "member": "assets/sound/music/m_193.mp3",
+      "uncompressed_size": 1498480,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/38_f07436d1afda22a11dac82e9e328b631351b6b68282d1a2474f89f1dfeceabc9.zip"
+    },
+    "assets/sound/music/m_194.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1157200,
+      "crc32": 2805969206,
+      "local_header_offset": 8929362,
+      "member": "assets/sound/music/m_194.mp3",
+      "uncompressed_size": 1157200,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/45_da258bfebe05149f3fd1f59da180f701a4347a5a881f38dc811dfb325db7ff73.zip"
+    },
+    "assets/sound/music/m_195.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1531744,
+      "crc32": 2868395120,
+      "local_header_offset": 1623007,
+      "member": "assets/sound/music/m_195.mp3",
+      "uncompressed_size": 1531744,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/6_108890d12dad5c12db9c593937b5ef504323431af77b0a4d2e0944a9495a3901.zip"
+    },
+    "assets/sound/music/m_196.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1354192,
+      "crc32": 1750690591,
+      "local_header_offset": 6177706,
+      "member": "assets/sound/music/m_196.mp3",
+      "uncompressed_size": 1354192,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/23_1fc3fa1990125f5bc40c4fb6ad3f769450ac4a07f95577f6b5a0f905ae441b55.zip"
+    },
+    "assets/sound/music/m_197.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1225024,
+      "crc32": 3984401773,
+      "local_header_offset": 7904496,
+      "member": "assets/sound/music/m_197.mp3",
+      "uncompressed_size": 1225024,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/40_a46b78ac3b3ba801891042435339a2b5afb3cf2e69404138b6c720aebfe657a4.zip"
+    },
+    "assets/sound/music/m_198.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1190464,
+      "crc32": 3220001669,
+      "local_header_offset": 9203174,
+      "member": "assets/sound/music/m_198.mp3",
+      "uncompressed_size": 1190464,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_199.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1183552,
+      "crc32": 384547097,
+      "local_header_offset": 3492026,
+      "member": "assets/sound/music/m_199.mp3",
+      "uncompressed_size": 1183552,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/4_e8b8d1c0145ad47c5fc565e1899a532b279c8f1fa402d317220ca92cd5a2c1c1.zip"
+    },
+    "assets/sound/music/m_200.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1454416,
+      "crc32": 558699406,
+      "local_header_offset": 6128871,
+      "member": "assets/sound/music/m_200.mp3",
+      "uncompressed_size": 1454416,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/8_e92881044c673efe8dc36210c9d77e29729b2f323ed3cb2760c728544972e87f.zip"
+    },
+    "assets/sound/music/m_201.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1460896,
+      "crc32": 108953853,
+      "local_header_offset": 1733779,
+      "member": "assets/sound/music/m_201.mp3",
+      "uncompressed_size": 1460896,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/51_4d0ace4502f6d020884c0b8e8f97a2c041261335d3a192128f5ef257f9c477b3.zip"
+    },
+    "assets/sound/music/m_202.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1159792,
+      "crc32": 3154479322,
+      "local_header_offset": 5637031,
+      "member": "assets/sound/music/m_202.mp3",
+      "uncompressed_size": 1159792,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/18_bca75d79451f53aef9bfdd376ecd9900a17b78d649bfd2b4c26673ecfe75806e.zip"
+    },
+    "assets/sound/music/m_203.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1462624,
+      "crc32": 3352069515,
+      "local_header_offset": 908005,
+      "member": "assets/sound/music/m_203.mp3",
+      "uncompressed_size": 1462624,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/13_7a3cf1abefbe35023e4b45deb8a7367dd592630c3551a1c80d6fb832884c4184.zip"
+    },
+    "assets/sound/music/m_204.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466080,
+      "crc32": 1525371229,
+      "local_header_offset": 6433943,
+      "member": "assets/sound/music/m_204.mp3",
+      "uncompressed_size": 1466080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/22_2663eb797f51f5f6cd85624bf3abb6e7aa21fd15f3fe360a8d94a54a9bc7a73f.zip"
+    },
+    "assets/sound/music/m_205.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1480768,
+      "crc32": 455762141,
+      "local_header_offset": 3750276,
+      "member": "assets/sound/music/m_205.mp3",
+      "uncompressed_size": 1480768,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/42_be0fb4de34c8e10d3fe41e7f443a4f112b755a0b9d091a486b0c52b2dea2acdd.zip"
+    },
+    "assets/sound/music/m_206.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1297600,
+      "crc32": 3656493929,
+      "local_header_offset": 4046334,
+      "member": "assets/sound/music/m_206.mp3",
+      "uncompressed_size": 1297600,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/49_b017ca9891751716af30121449bb80e190d250c71ccae0631908f55138e28ef3.zip"
+    },
+    "assets/sound/music/m_207.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1381840,
+      "crc32": 2579158774,
+      "local_header_offset": 8782077,
+      "member": "assets/sound/music/m_207.mp3",
+      "uncompressed_size": 1381840,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/1_5a73da3788a6326ee01a5e13e884fdb54ec3a731b6cd12990e545889b146783b.zip"
+    },
+    "assets/sound/music/m_208.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1451824,
+      "crc32": 2762613333,
+      "local_header_offset": 6755669,
+      "member": "assets/sound/music/m_208.mp3",
+      "uncompressed_size": 1451824,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/10_ddf5416a328f0893d2c322364ea47778297c2e13a20925c97aea7e8ac64babe9.zip"
+    },
+    "assets/sound/music/m_209.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1407328,
+      "crc32": 301029920,
+      "local_header_offset": 3421302,
+      "member": "assets/sound/music/m_209.mp3",
+      "uncompressed_size": 1407328,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/59_d8a4df7571f9821c4350286424ede4210a8c04b64bc9e4de474ab725575e339f.zip"
+    },
+    "assets/sound/music/m_210.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461328,
+      "crc32": 3094957502,
+      "local_header_offset": 4212754,
+      "member": "assets/sound/music/m_210.mp3",
+      "uncompressed_size": 1461328,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/24_668f83bc78ce6f9b97b38bb4f38da0f17aa7fec4d7d7032c36266c39f6017695.zip"
+    },
+    "assets/sound/music/m_211.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1406464,
+      "crc32": 1022445783,
+      "local_header_offset": 8374408,
+      "member": "assets/sound/music/m_211.mp3",
+      "uncompressed_size": 1406464,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/58_c9043c7d77b787b752f9763c086273f6f316de1e66ee19ff3eb74c3ed6549e8c.zip"
+    },
+    "assets/sound/music/m_212.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1492432,
+      "crc32": 69398158,
+      "local_header_offset": 49098,
+      "member": "assets/sound/music/m_212.mp3",
+      "uncompressed_size": 1492432,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_213.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1319632,
+      "crc32": 963871128,
+      "local_header_offset": 8572029,
+      "member": "assets/sound/music/m_213.mp3",
+      "uncompressed_size": 1319632,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/36_073511d16238512b451a816fc9287042c4d5a70fc14895ab55fa5a3cf1162e2d.zip"
+    },
+    "assets/sound/music/m_214.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1377520,
+      "crc32": 2814241815,
+      "local_header_offset": 4774906,
+      "member": "assets/sound/music/m_214.mp3",
+      "uncompressed_size": 1377520,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/14_46a86754113d3d7f023cb2b6bba6570b4fefbcd215db3fbaf9a14a9f20cbebfe.zip"
+    },
+    "assets/sound/music/m_215.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1389184,
+      "crc32": 3035143960,
+      "local_header_offset": 7760303,
+      "member": "assets/sound/music/m_215.mp3",
+      "uncompressed_size": 1389184,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/41_3b9a3c9de3d07f9f0ad1d591d32f34e0686f23ca205b95f6b9b06735b6b7a54a.zip"
+    },
+    "assets/sound/music/m_216.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1472128,
+      "crc32": 2765995840,
+      "local_header_offset": 35597,
+      "member": "assets/sound/music/m_216.mp3",
+      "uncompressed_size": 1472128,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/23_1fc3fa1990125f5bc40c4fb6ad3f769450ac4a07f95577f6b5a0f905ae441b55.zip"
+    },
+    "assets/sound/music/m_217.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1399984,
+      "crc32": 417781989,
+      "local_header_offset": 18559,
+      "member": "assets/sound/music/m_217.mp3",
+      "uncompressed_size": 1399984,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/31_36f91b2e707eaf783405503ac84088e8cf1739459482a6dda945eee0f1f3fb1b.zip"
+    },
+    "assets/sound/music/m_218.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1991392,
+      "crc32": 3178406223,
+      "local_header_offset": 1628601,
+      "member": "assets/sound/music/m_218.mp3",
+      "uncompressed_size": 1991392,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/16_10aa8f3ceb056becb903fdcf494639e7bd1b02475a70452662bd7a95a07a7ffa.zip"
+    },
+    "assets/sound/music/m_219.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1452688,
+      "crc32": 3860269168,
+      "local_header_offset": 5220706,
+      "member": "assets/sound/music/m_219.mp3",
+      "uncompressed_size": 1452688,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/10_ddf5416a328f0893d2c322364ea47778297c2e13a20925c97aea7e8ac64babe9.zip"
+    },
+    "assets/sound/music/m_220.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1450096,
+      "crc32": 2474490860,
+      "local_header_offset": 2976281,
+      "member": "assets/sound/music/m_220.mp3",
+      "uncompressed_size": 1450096,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/12_701382421638f4f2d946244c385831c636590f6611fa3a1116eca8a55214fdf1.zip"
+    },
+    "assets/sound/music/m_221.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1314016,
+      "crc32": 522886392,
+      "local_header_offset": 5525205,
+      "member": "assets/sound/music/m_221.mp3",
+      "uncompressed_size": 1314016,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/29_4c2e12d8856ea42a01857168d568ba2ea2d979aef99bd5f7b57790040c9f63fe.zip"
+    },
+    "assets/sound/music/m_222.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1502080,
+      "crc32": 3623934440,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_222.mp3",
+      "uncompressed_size": 1502080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/578/1_b3da69df48595ff0ad2ed2212c378cfabd66f74bdf12a90f728a4264b3abb21e.zip"
+    },
+    "assets/sound/music/m_223.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1292128,
+      "crc32": 656104148,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_223.mp3",
+      "uncompressed_size": 1292128,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/579/1_1fc504401e58741d992690a2f3a843ab0d3ff18d6af4b2695c62f7e042fbb420.zip"
+    },
+    "assets/sound/music/m_224.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1047040,
+      "crc32": 1275740743,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_224.mp3",
+      "uncompressed_size": 1047040,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/580/1_53a3d086b0e8f2fc6d9186a1d9a25e843b4ef0eaab66ca389628a28075f579c4.zip"
+    },
+    "assets/sound/music/m_225.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1250612,
+      "crc32": 3478439079,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_225.mp3",
+      "uncompressed_size": 1250612,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/583/1_6cf269b9e8e1fad85d536ef15011e6a4eeb9dd41eb3eff291435c0a661408f50.zip"
+    },
+    "assets/sound/music/m_226.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455380,
+      "crc32": 1446247812,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_226.mp3",
+      "uncompressed_size": 1455380,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/584/1_b5f038754bc413df0ec225c0a0f1a910540455a685aac91d1ec7e5f1609e441f.zip"
+    },
+    "assets/sound/music/m_227.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1476980,
+      "crc32": 2315836842,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_227.mp3",
+      "uncompressed_size": 1476980,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/585/1_7c1b7b0b67b1f720a50c0a99b4ab5e87efdc902e057ac931645d48645f15dad4.zip"
+    },
+    "assets/sound/music/m_228.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1131380,
+      "crc32": 4224078535,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_228.mp3",
+      "uncompressed_size": 1131380,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/587/1_c4b17f4f60ed8fc85cc6854f5ff85a4f7d982b4a569a548a8b1a3c6ce3239865.zip"
+    },
+    "assets/sound/music/m_229.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1131380,
+      "crc32": 2381928045,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_229.mp3",
+      "uncompressed_size": 1131380,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/588/1_3d3e13e64b5641a7665e49af4772558345c99ca563f53d9ef2fd2f96e80ed671.zip"
+    },
+    "assets/sound/music/m_230.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467044,
+      "crc32": 1459449169,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_230.mp3",
+      "uncompressed_size": 1467044,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/589/1_b3fa71cc423f78e7e320b87ceca75af9b928e8da497b1f92bc34aceb3ad1ee0f.zip"
+    },
+    "assets/sound/music/m_231.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1474388,
+      "crc32": 3058306476,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_231.mp3",
+      "uncompressed_size": 1474388,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/590/1_899ce8ea7053b5b7ef6a545a70c48e60d44f09aa33a8ed2b6f5a744cb7dd11c1.zip"
+    },
+    "assets/sound/music/m_232.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1473524,
+      "crc32": 715141484,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_232.mp3",
+      "uncompressed_size": 1473524,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/591/1_e34b2025d512daa662c1e339f612987b27b248cc53ba316b0fe1b99b48857cbb.zip"
+    },
+    "assets/sound/music/m_233.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1432916,
+      "crc32": 3017132605,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_233.mp3",
+      "uncompressed_size": 1432916,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/592/1_c01a72567b70a1b2db55eb0a2789d4747cfb0493dedd348e164c1393ecc80ac1.zip"
+    },
+    "assets/sound/music/m_234.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1165840,
+      "crc32": 1519812290,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_234.mp3",
+      "uncompressed_size": 1165840,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/593/1_af26addc7df8d243f9edb5eb842d754102912896fd9034e1a1193e4c0b0e4144.zip"
+    },
+    "assets/sound/music/m_235.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467044,
+      "crc32": 3417359260,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_235.mp3",
+      "uncompressed_size": 1467044,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/594/1_65a404bd0ca7308665d3ee24efa6dec6940cfc7fe867395dae22a53892c5f582.zip"
+    },
+    "assets/sound/music/m_236.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1342196,
+      "crc32": 3236092525,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_236.mp3",
+      "uncompressed_size": 1342196,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/595/1_346c01652a617c342433c58ba86739fdcd395d59ff4aab64f88b2cf0226f4dd0.zip"
+    },
+    "assets/sound/music/m_237.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1482164,
+      "crc32": 1325170709,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_237.mp3",
+      "uncompressed_size": 1482164,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/596/1_c60c61076f20b1b3b027828d8edf085d849a2715c0209a72a7adf9b81c0cec62.zip"
+    },
+    "assets/sound/music/m_238.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1306340,
+      "crc32": 3495955610,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_238.mp3",
+      "uncompressed_size": 1306340,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/597/1_594894294f4c85d28b66cb7e8ce64f581bacf6c5f376a517c569260809761c74.zip"
+    },
+    "assets/sound/music/m_239.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1455380,
+      "crc32": 506937152,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_239.mp3",
+      "uncompressed_size": 1455380,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/598/1_64c4ef4effac36955930092ebe244fef6a6618efabf04d66d910706159c7c17d.zip"
+    },
+    "assets/sound/music/m_240.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1488212,
+      "crc32": 220297586,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_240.mp3",
+      "uncompressed_size": 1488212,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/599/1_db4d43e07f95b0f0dd546035915fb479d79814c8c1d14d2fc33efa857948ea19.zip"
+    },
+    "assets/sound/music/m_241.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1488976,
+      "crc32": 2638113519,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_241.mp3",
+      "uncompressed_size": 1488976,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/600/1_e34954d555d98f29d0c77fe5e0592002dead46adb08ae8cb01201300373f2142.zip"
+    },
+    "assets/sound/music/m_242.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1421684,
+      "crc32": 2725307634,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_242.mp3",
+      "uncompressed_size": 1421684,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/601/1_952638826396ce669d64737a1bcb18173dc9c07df56a150035b2cbb946babf20.zip"
+    },
+    "assets/sound/music/m_243.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1339172,
+      "crc32": 562470239,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_243.mp3",
+      "uncompressed_size": 1339172,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/602/1_2ec218a19b1c454b71d7089b8ef40246fdcb2d21f23e27e492db9b32bd7056f0.zip"
+    },
+    "assets/sound/music/m_244.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1308932,
+      "crc32": 4152775871,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_244.mp3",
+      "uncompressed_size": 1308932,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/603/1_1361c31f01a0e77ff3a4ccd947a462bfd08bf64cee71a7d33b8df6e754e2e9f1.zip"
+    },
+    "assets/sound/music/m_245.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461428,
+      "crc32": 3752977782,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_245.mp3",
+      "uncompressed_size": 1461428,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/604/1_94c364e9aaad77515486997424035b7de8218057d2f6907809f2f8454852a29e.zip"
+    },
+    "assets/sound/music/m_246.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1467044,
+      "crc32": 1403135709,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_246.mp3",
+      "uncompressed_size": 1467044,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/605/1_c8cfa9d129ab63fc0ea9c5cc973abe4f35cefbd20506268750faec70f6e4936f.zip"
+    },
+    "assets/sound/music/m_247.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1430756,
+      "crc32": 3722857442,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_247.mp3",
+      "uncompressed_size": 1430756,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/606/1_ac1ad1e09c6f182850c3cc4eb859a960f3967bfccddd23e0e9eee7b793ecbae4.zip"
+    },
+    "assets/sound/music/m_248.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1458836,
+      "crc32": 3303084382,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_248.mp3",
+      "uncompressed_size": 1458836,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/607/1_a45d6e39216af2ff39d8c437ff19aa615be4cd3f116db5f9b0a8725f5a1c79bd.zip"
+    },
+    "assets/sound/music/m_249.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1457872,
+      "crc32": 1384838272,
+      "local_header_offset": 4105042,
+      "member": "assets/sound/music/m_249.mp3",
+      "uncompressed_size": 1457872,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/2_02b0d233a3690f569637f3f8290c28de001ef356050e0bdefa39e709f7a4ccad.zip"
+    },
+    "assets/sound/music/m_250.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1437568,
+      "crc32": 95461282,
+      "local_header_offset": 7383652,
+      "member": "assets/sound/music/m_250.mp3",
+      "uncompressed_size": 1437568,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/16_10aa8f3ceb056becb903fdcf494639e7bd1b02475a70452662bd7a95a07a7ffa.zip"
+    },
+    "assets/sound/music/m_251.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466080,
+      "crc32": 883917895,
+      "local_header_offset": 1758056,
+      "member": "assets/sound/music/m_251.mp3",
+      "uncompressed_size": 1466080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/37_06f3a4eda80c505149a99b86f9d0481a0b70fc6010ec3b87e69dad8ca87ab5cc.zip"
+    },
+    "assets/sound/music/m_252.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1189600,
+      "crc32": 747241712,
+      "local_header_offset": 4008578,
+      "member": "assets/sound/music/m_252.mp3",
+      "uncompressed_size": 1189600,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/39_5ffca23100d43989096c0f689316053d30b513a9f83833b3d9e7ff0e0618af27.zip"
+    },
+    "assets/sound/music/m_253.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1185280,
+      "crc32": 3889997565,
+      "local_header_offset": 8048060,
+      "member": "assets/sound/music/m_253.mp3",
+      "uncompressed_size": 1185280,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_254.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1125664,
+      "crc32": 2893718845,
+      "local_header_offset": 10059253,
+      "member": "assets/sound/music/m_254.mp3",
+      "uncompressed_size": 1125664,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/44_f188dafdc37ecb2eebaefe23b9acfb37658ba376e9605fe0664d834593dfb1d1.zip"
+    },
+    "assets/sound/music/m_255.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1312288,
+      "crc32": 63436331,
+      "local_header_offset": 5289064,
+      "member": "assets/sound/music/m_255.mp3",
+      "uncompressed_size": 1312288,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/45_da258bfebe05149f3fd1f59da180f701a4347a5a881f38dc811dfb325db7ff73.zip"
+    },
+    "assets/sound/music/m_256.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1501504,
+      "crc32": 3512643363,
+      "local_header_offset": 8520621,
+      "member": "assets/sound/music/m_256.mp3",
+      "uncompressed_size": 1501504,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/14_46a86754113d3d7f023cb2b6bba6570b4fefbcd215db3fbaf9a14a9f20cbebfe.zip"
+    },
+    "assets/sound/music/m_257.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1453120,
+      "crc32": 3785924896,
+      "local_header_offset": 2031856,
+      "member": "assets/sound/music/m_257.mp3",
+      "uncompressed_size": 1453120,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/25_10287d05a9b40f878c6fca81c90747d0111ae81385a89d8be76196dadcbb2d02.zip"
+    },
+    "assets/sound/music/m_258.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1395232,
+      "crc32": 909235034,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_258.mp3",
+      "uncompressed_size": 1395232,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/614/1_c3cc2e4670240ec609fae519c772f4cf1bcd27c0e0008f67cb30604a805c1443.zip"
+    },
+    "assets/sound/music/m_259.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1415536,
+      "crc32": 1014714509,
+      "local_header_offset": 10150266,
+      "member": "assets/sound/music/m_259.mp3",
+      "uncompressed_size": 1415536,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/45_da258bfebe05149f3fd1f59da180f701a4347a5a881f38dc811dfb325db7ff73.zip"
+    },
+    "assets/sound/music/m_260.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1415104,
+      "crc32": 1747448996,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_260.mp3",
+      "uncompressed_size": 1415104,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/622/1_79f5b8e20e78eb07955b8dbdb989c72d503b655523c6e4551f9c23d6037222fe.zip"
+    },
+    "assets/sound/music/m_261.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1130848,
+      "crc32": 1480468537,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_261.mp3",
+      "uncompressed_size": 1130848,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/623/1_241512d9dcb25705868c597c4a92aad24845affbfde74f1b995a34995e9c0e33.zip"
+    },
+    "assets/sound/music/m_262.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1389616,
+      "crc32": 3043833539,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_262.mp3",
+      "uncompressed_size": 1389616,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/624/1_61fc44ed665b0d609c92ba8833ccbffc20f096654fbd4335fe49e381e1cc46a7.zip"
+    },
+    "assets/sound/music/m_263.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1317040,
+      "crc32": 579242780,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_263.mp3",
+      "uncompressed_size": 1317040,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/625/1_439adc5d550b3dc53167ff7c93a2f16b4ad7920965fcbc93997ea8f28cf43818.zip"
+    },
+    "assets/sound/music/m_264.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1330432,
+      "crc32": 603977063,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_264.mp3",
+      "uncompressed_size": 1330432,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/626/1_719b3dcf3b6e429f1227bc6fdba41fe79275af92b0fe4c50111dab4781223ec5.zip"
+    },
+    "assets/sound/music/m_265.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1333024,
+      "crc32": 2483091568,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_265.mp3",
+      "uncompressed_size": 1333024,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/627/1_ed06385f6762340693c74ca5f3b1ea89db5d7b08a9d96885bcf69c671808a6a2.zip"
+    },
+    "assets/sound/music/m_266.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465648,
+      "crc32": 1890577798,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_266.mp3",
+      "uncompressed_size": 1465648,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/628/1_66e751e0d9abb4176b090b4f0fd25dc67b35987d599119117d86aef4f6a0e2c6.zip"
+    },
+    "assets/sound/music/m_267.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1466080,
+      "crc32": 3269319370,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_267.mp3",
+      "uncompressed_size": 1466080,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/629/1_ad817b1935c612d345cd05ef0b462a6e3fd5c2f8611164495d15d38cf72ce723.zip"
+    },
+    "assets/sound/music/m_268.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1371472,
+      "crc32": 3348985855,
+      "local_header_offset": 7626225,
+      "member": "assets/sound/music/m_268.mp3",
+      "uncompressed_size": 1371472,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/28_ce247916f12c3660c14000fa0dc88ebfe4ec690d0e75357262cfda3d52dc4b51.zip"
+    },
+    "assets/sound/music/m_270.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1465648,
+      "crc32": 3898700896,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_270.mp3",
+      "uncompressed_size": 1465648,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/643/1_1bdb2ab4ff11582475cb1155568ce78fe68b221351a12a29c9d5e5d13c3be8ad.zip"
+    },
+    "assets/sound/music/m_271.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1198240,
+      "crc32": 1801374353,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_271.mp3",
+      "uncompressed_size": 1198240,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/715/1_8a488992ff7ac7c67575593f8e763a04d71c0e90f3a443b7bc149104e02ed998.zip"
+    },
+    "assets/sound/music/m_272.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1456144,
+      "crc32": 1301900134,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_272.mp3",
+      "uncompressed_size": 1456144,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/716/1_0efc460365cc2eaa8f8c5a8c2a094ef30cd6c41c16e37df6b12d900af7204024.zip"
+    },
+    "assets/sound/music/m_273.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1459600,
+      "crc32": 2961806654,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_273.mp3",
+      "uncompressed_size": 1459600,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/720/1_52dfd8e6a5ae219ad84b619b3e994a2fc99a0ce0789f107cd81291c1ae447ca5.zip"
+    },
+    "assets/sound/music/m_274.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1409488,
+      "crc32": 33093577,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_274.mp3",
+      "uncompressed_size": 1409488,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/722/1_c85e3822cb6d2174fb878ed7664a9fa6002bf05cc7ef7bf42f80b45c9ce35a8f.zip"
+    },
+    "assets/sound/music/m_275.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1233232,
+      "crc32": 755132514,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_275.mp3",
+      "uncompressed_size": 1233232,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/721/1_339bd622e6de3e80a396028e40e80ea4d90a56ae5cae95fadfe4a3c09c49f1f4.zip"
+    },
+    "assets/sound/music/m_276.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1235824,
+      "crc32": 2240415034,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_276.mp3",
+      "uncompressed_size": 1235824,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/719/1_bf832196cd8a0d2330aadb17860c6d7406f41bc641b1950e3c4101acfde9f2b8.zip"
+    },
+    "assets/sound/music/m_277.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1441024,
+      "crc32": 3967241221,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_277.mp3",
+      "uncompressed_size": 1441024,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/717/1_0bc60ca759262919b44327da4a884003cc4875e8b4ceaef6212f004d2c769382.zip"
+    },
+    "assets/sound/music/m_278.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1126528,
+      "crc32": 3130963364,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_278.mp3",
+      "uncompressed_size": 1126528,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/723/1_b5eb6e970bdb2c21d60e75aea17744a2caa7aaec24a98a90e6083100c613372e.zip"
+    },
+    "assets/sound/music/m_279.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1346416,
+      "crc32": 2916394170,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_279.mp3",
+      "uncompressed_size": 1346416,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/718/1_bcd1bb6cf459bb68225bb9f8439cfb4128c68cc7eab1454979c6b1ec1f33b000.zip"
+    },
+    "assets/sound/music/m_280.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1110976,
+      "crc32": 4054132495,
+      "local_header_offset": 7082484,
+      "member": "assets/sound/music/m_280.mp3",
+      "uncompressed_size": 1110976,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/58_c9043c7d77b787b752f9763c086273f6f316de1e66ee19ff3eb74c3ed6549e8c.zip"
+    },
+    "assets/sound/music/m_281.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1439296,
+      "crc32": 775523603,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_281.mp3",
+      "uncompressed_size": 1439296,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/710/1_3bdd6e7f66ad16d8b9faa216a835650c2c70ccd4373616dbadebe432f1d517e3.zip"
+    },
+    "assets/sound/music/m_282.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1443184,
+      "crc32": 1315140060,
+      "local_header_offset": 10110129,
+      "member": "assets/sound/music/m_282.mp3",
+      "uncompressed_size": 1443184,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/46_eca2e0799f3b3a26cd6517cb5042cff823e8413d48f50b3946f9cd53e8fefa87.zip"
+    },
+    "assets/sound/music/m_283.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1457440,
+      "crc32": 3246464664,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_283.mp3",
+      "uncompressed_size": 1457440,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/712/1_d5d19b084e35c3caeb021bee2c4d1ae7c4cbc31941a80ab95876dafaf2f303a1.zip"
+    },
+    "assets/sound/music/m_284.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1147264,
+      "crc32": 714681074,
+      "local_header_offset": 1995539,
+      "member": "assets/sound/music/m_284.mp3",
+      "uncompressed_size": 1147264,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/18_bca75d79451f53aef9bfdd376ecd9900a17b78d649bfd2b4c26673ecfe75806e.zip"
+    },
+    "assets/sound/music/m_285.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1381840,
+      "crc32": 3670831220,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_285.mp3",
+      "uncompressed_size": 1381840,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/701/1_272349e00fb07ba8013aa679bde3548b735dffec52fef36483d4b78c347fb4df.zip"
+    },
+    "assets/sound/music/m_286.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1174480,
+      "crc32": 276138715,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_286.mp3",
+      "uncompressed_size": 1174480,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/630/1_28c7cea55a034d3a163fc4176ebabb8f4d854e9eacfe24c48a662bfab28ed49f.zip"
+    },
+    "assets/sound/music/m_287.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1431088,
+      "crc32": 266551167,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_287.mp3",
+      "uncompressed_size": 1431088,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/631/1_28d675eae9fb034af3a791d3e11207038bfe2d6f9d1a4f51606349c3f2206cd5.zip"
+    },
+    "assets/sound/music/m_288.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1460464,
+      "crc32": 1067752931,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_288.mp3",
+      "uncompressed_size": 1460464,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/655/1_a54204f024ccdb19687147e4b08a190fb0f14c585f11a3091c42924c82f01cdd.zip"
+    },
+    "assets/sound/music/m_289.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1140352,
+      "crc32": 3204847457,
+      "local_header_offset": 9220951,
+      "member": "assets/sound/music/m_289.mp3",
+      "uncompressed_size": 1140352,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/19_b5d01520a8e2083562ceb9123d8375f1771e0f701249bde28e54b2de6127c84f.zip"
+    },
+    "assets/sound/music/m_290.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1476016,
+      "crc32": 3566799854,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_290.mp3",
+      "uncompressed_size": 1476016,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/633/1_c9305bcbee811257eb9ea4344ce6c4b473c044195cf19f1d3bf9733168ef5968.zip"
+    },
+    "assets/sound/music/m_291.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1250944,
+      "crc32": 4134529364,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_291.mp3",
+      "uncompressed_size": 1250944,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/634/1_aebaddef322db18ef085a8bf455faabbd44a88b5c9f5bb29e313a79f94acdaf0.zip"
+    },
+    "assets/sound/music/m_292.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1132576,
+      "crc32": 3351130896,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_292.mp3",
+      "uncompressed_size": 1132576,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/636/1_e4d5515f26811c71fb21d6fb3fc37d466ced67b9492e1fbf4d1d5140a25e2848.zip"
+    },
+    "assets/sound/music/m_293.mp3": {
+      "compress_type": 0,
+      "compressed_size": 470320,
+      "crc32": 4132636600,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_293.mp3",
+      "uncompressed_size": 470320,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/635/1_ba3a0e8d149d30b7f6791e1cc76b31c7dac1ee66e19c3f3a301c67bd4bac3bf6.zip"
+    },
+    "assets/sound/music/m_294.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1434544,
+      "crc32": 1932320866,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_294.mp3",
+      "uncompressed_size": 1434544,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/639/1_c9731e9657b52a2ece0265b762b7f3609c7128cd3387d78f462eb713c13a9eef.zip"
+    },
+    "assets/sound/music/m_295.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1349872,
+      "crc32": 2546581106,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_295.mp3",
+      "uncompressed_size": 1349872,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/638/1_04733784c8ac471d0ad120998c7003ff4c1986222f959fdea9c80a827d9feb63.zip"
+    },
+    "assets/sound/music/m_296.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1342096,
+      "crc32": 1281203004,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_296.mp3",
+      "uncompressed_size": 1342096,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/637/1_7af889ddf7a780c1ccd80346c44b2356a71910d11abe30951766a17e20c2e654.zip"
+    },
+    "assets/sound/music/m_297.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1239280,
+      "crc32": 1614369326,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_297.mp3",
+      "uncompressed_size": 1239280,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/640/1_3a8a8651e8cf4b868bc0c753fe481cd5ff0a82c0de0638472391c8a158af4003.zip"
+    },
+    "assets/sound/music/m_298.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1142512,
+      "crc32": 1638230267,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_298.mp3",
+      "uncompressed_size": 1142512,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/641/1_de5ef625aef0f8324cccd48c6745fd336b786acbd72ec65cd113fe394dabe716.zip"
+    },
+    "assets/sound/music/m_299.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1203856,
+      "crc32": 2919297774,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_299.mp3",
+      "uncompressed_size": 1203856,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/642/1_7c0e465d9be15fd7312cd1fb3c9d79c8ec6b861b1f04a6c1302341066386c0d5.zip"
+    },
+    "assets/sound/music/m_300.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1188736,
+      "crc32": 2640014260,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_300.mp3",
+      "uncompressed_size": 1188736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/644/1_f08357f5899d0a96bd1540c4455452096e6ccf3eb6f2e89f53c192d9ae56568c.zip"
+    },
+    "assets/sound/music/m_301.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1470832,
+      "crc32": 2766816069,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_301.mp3",
+      "uncompressed_size": 1470832,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/646/1_438b05be4d671ee25020475988b61a663902638ffaf8a2a21261669456aa4302.zip"
+    },
+    "assets/sound/music/m_302.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1421584,
+      "crc32": 1329748826,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_302.mp3",
+      "uncompressed_size": 1421584,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/645/1_04080db5516d4620771d47cf2a5c376acc744a6857dd6f4df3d7f5d54d2cfea6.zip"
+    },
+    "assets/sound/music/m_303.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1218976,
+      "crc32": 1421429024,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_303.mp3",
+      "uncompressed_size": 1218976,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/647/1_5bed3fc4e92996f55b6ccf9e5e58fdb8953dc248913a326326821f6b7c04dd4f.zip"
+    },
+    "assets/sound/music/m_304.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1130416,
+      "crc32": 803252870,
+      "local_header_offset": 3357776,
+      "member": "assets/sound/music/m_304.mp3",
+      "uncompressed_size": 1130416,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/43_063395b6438c6f4dd0fd0c6509989eb187a7971ccb210ea3c4683ae8306ebb1b.zip"
+    },
+    "assets/sound/music/m_305.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1274272,
+      "crc32": 264571496,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_305.mp3",
+      "uncompressed_size": 1274272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/649/1_b167b1d07af82a4b0b23d487f25a10a682c5e862255f1d8872d6f0b86e4b75ae.zip"
+    },
+    "assets/sound/music/m_306.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1431088,
+      "crc32": 3379934348,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_306.mp3",
+      "uncompressed_size": 1431088,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/689/1_a3d351fda03112859987134bb0d8e7de8f10e81863aacefd036722e4012bfd52.zip"
+    },
+    "assets/sound/music/m_307.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1243168,
+      "crc32": 1330299293,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_307.mp3",
+      "uncompressed_size": 1243168,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/657/1_1a9dbf54ee9ffc867ba0a564f1ed0f6a96c1d3919f7326c6fe9721753da3d17a.zip"
+    },
+    "assets/sound/music/m_308.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1431520,
+      "crc32": 2456231888,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_308.mp3",
+      "uncompressed_size": 1431520,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/648/1_1add2abafef8ebe2256fe77603b4979c040e0be1b5d898a67e613437e36a92df.zip"
+    },
+    "assets/sound/music/m_309.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1145968,
+      "crc32": 548647985,
+      "local_header_offset": 8339907,
+      "member": "assets/sound/music/m_309.mp3",
+      "uncompressed_size": 1145968,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/0/0/15_b9e3e35d709c123841aa9348b5a9679ee781daf0797867d8f15399ff739ddda7.zip"
+    },
+    "assets/sound/music/m_310.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1305808,
+      "crc32": 3168623064,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_310.mp3",
+      "uncompressed_size": 1305808,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/652/1_b44538e167bc7831d985a0b2a6e2742272b0350e9af74994021dba99bab9947a.zip"
+    },
+    "assets/sound/music/m_311.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1396528,
+      "crc32": 2400371234,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_311.mp3",
+      "uncompressed_size": 1396528,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/654/1_cbef890fbbf22bfd77717db2122563b515c812f393fd27eac648bc7a59467440.zip"
+    },
+    "assets/sound/music/m_312.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1330864,
+      "crc32": 2415635137,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_312.mp3",
+      "uncompressed_size": 1330864,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/653/1_6bcbbb23464fb7b007518e9ccf9b2dfa566e685da9d95f17ccc2d467e2cd2961.zip"
+    },
+    "assets/sound/music/m_313.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1230208,
+      "crc32": 462010749,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_313.mp3",
+      "uncompressed_size": 1230208,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/656/1_4f862611fd0a55c329a54a21e3061bb2a7b4317328f378c9729718409001eaf7.zip"
+    },
+    "assets/sound/music/m_314.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1095424,
+      "crc32": 1668276514,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_314.mp3",
+      "uncompressed_size": 1095424,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/664/1_9cf33e0bf883fd14e0c1f112d23daadc939169d3e70c133a700a7af86cb18072.zip"
+    },
+    "assets/sound/music/m_315.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1434544,
+      "crc32": 483124079,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_315.mp3",
+      "uncompressed_size": 1434544,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/658/1_ab10f874d435c56bf2fd235380572519ae39f4e30dc5b499f5c72f87178e8762.zip"
+    },
+    "assets/sound/music/m_316.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1129552,
+      "crc32": 3411810881,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_316.mp3",
+      "uncompressed_size": 1129552,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/661/1_6e31290bbe106fa7e4841270cbaa3a489a9f2094681b041b526046f15653230e.zip"
+    },
+    "assets/sound/music/m_317.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1306240,
+      "crc32": 803395316,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_317.mp3",
+      "uncompressed_size": 1306240,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/659/1_8329278e52aea95803c715b6ba3b7a0f158c8ac53485318da56f996694ceeb32.zip"
+    },
+    "assets/sound/music/m_318.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1421584,
+      "crc32": 2741547480,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_318.mp3",
+      "uncompressed_size": 1421584,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/660/1_2e192e1f79c76ba18358e355331d5e146f26a35e9f27022b8e8e10f8f65d74f3.zip"
+    },
+    "assets/sound/music/m_319.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1057408,
+      "crc32": 3416897258,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_319.mp3",
+      "uncompressed_size": 1057408,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/662/1_527d2e3c62d90472741cf9633b93e8c2f55c8215f5b0d71b8f3a3eaf615a829e.zip"
+    },
+    "assets/sound/music/m_320.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1204288,
+      "crc32": 3889754832,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_320.mp3",
+      "uncompressed_size": 1204288,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/663/1_47e7a73d16e6e6bfb03665ed66555fa2e80091bcb836c51ec33825bb5fef950a.zip"
+    },
+    "assets/sound/music/m_321.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1133008,
+      "crc32": 3266278527,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_321.mp3",
+      "uncompressed_size": 1133008,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/666/1_a4e52559021113253dc10da417c975255fb9e5a58c1daf5077be36c12a733051.zip"
+    },
+    "assets/sound/music/m_322.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1051360,
+      "crc32": 2342578234,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_322.mp3",
+      "uncompressed_size": 1051360,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/668/1_b30ebc1afa89f60dfa27ac13557c6f48f80400b5ecaf0975eaf6769e625e4925.zip"
+    },
+    "assets/sound/music/m_323.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1163680,
+      "crc32": 2834291133,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_323.mp3",
+      "uncompressed_size": 1163680,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/670/1_577edc7753363e03b0974c3dd56bb78775d72bcf713671ff1c0ce6274de5ef9b.zip"
+    },
+    "assets/sound/music/m_324.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453040,
+      "crc32": 2521354094,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_324.mp3",
+      "uncompressed_size": 453040,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/667/1_2d4615ec7460718a662cf165ef6890253b7c19eed48aeb1f07720727cfd26dcf.zip"
+    },
+    "assets/sound/music/m_325.mp3": {
+      "compress_type": 0,
+      "compressed_size": 410272,
+      "crc32": 976618052,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_325.mp3",
+      "uncompressed_size": 410272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/669/1_7a46249e496df3e58b4abda4b8f79f1b647d12d336bc2fbd57ade53019507b54.zip"
+    },
+    "assets/sound/music/m_326.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453472,
+      "crc32": 541978335,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_326.mp3",
+      "uncompressed_size": 453472,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/671/1_cfa123387b1af162629704e0afc2e37a9f67b76c725831f0a9dd1a1cfe38c983.zip"
+    },
+    "assets/sound/music/m_327.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1469968,
+      "crc32": 3041613869,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_327.mp3",
+      "uncompressed_size": 1469968,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/665/1_ab6c5c0d0c0f62d10d0f1bc5c5341a737e31da794bab430fee561575b3b3c59f.zip"
+    },
+    "assets/sound/music/m_328.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1202992,
+      "crc32": 2216115908,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_328.mp3",
+      "uncompressed_size": 1202992,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/672/1_4ec031bb44b385fbd802ba2e84a194c5d162da048ffff545745907eab107bad8.zip"
+    },
+    "assets/sound/music/m_329.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461328,
+      "crc32": 345197333,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_329.mp3",
+      "uncompressed_size": 1461328,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/673/1_ef1f63ed914ab28faa5903ad015b4278250503aa48fd21c8d082ec853e6fa639.zip"
+    },
+    "assets/sound/music/m_330.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1261744,
+      "crc32": 3316785995,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_330.mp3",
+      "uncompressed_size": 1261744,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/686/1_ec4023794b186009cc662087d2a00b2a8aa82d208e080fc5e7f69fa49f0b76bf.zip"
+    },
+    "assets/sound/music/m_331.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1444048,
+      "crc32": 1259195081,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_331.mp3",
+      "uncompressed_size": 1444048,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/714/1_8aaea66206eb469aecea5cb98a9601bd9e127888dd4f0f2f2f6dd3ce64e82042.zip"
+    },
+    "assets/sound/music/m_332.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1043152,
+      "crc32": 183451684,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_332.mp3",
+      "uncompressed_size": 1043152,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/687/1_275293137e6d4cb257175dc0049c9cf29c1c236e9df18a2f921f2ccaaeef1f25.zip"
+    },
+    "assets/sound/music/m_333.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1226752,
+      "crc32": 1876487087,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_333.mp3",
+      "uncompressed_size": 1226752,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/688/1_bef0a46debb8f992278dfff5283c380eb586aea7783fb657502e083130efd702.zip"
+    },
+    "assets/sound/music/m_334.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1484656,
+      "crc32": 3927960569,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_334.mp3",
+      "uncompressed_size": 1484656,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/690/1_52919d1d76b1c196c84f3ba00796061f35c9b0538aeeb56f0c772a0fb9464312.zip"
+    },
+    "assets/sound/music/m_335.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1298032,
+      "crc32": 1066063024,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_335.mp3",
+      "uncompressed_size": 1298032,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/691/1_f8d4d21dc98b9c89b8a3b883b9769c98d879cc369e974c8fc653f2e2e0110353.zip"
+    },
+    "assets/sound/music/m_336.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1526992,
+      "crc32": 2388896935,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_336.mp3",
+      "uncompressed_size": 1526992,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/692/1_93050ee475606f5fa9bbb0511e78c30fb9c85ce66d29c8dc65068b6fcf03c990.zip"
+    },
+    "assets/sound/music/m_337.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1472560,
+      "crc32": 1581341486,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_337.mp3",
+      "uncompressed_size": 1472560,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/693/1_f51116d077b0fce9d55cb2a2e1fabbfa0018f2bdb3840b2f402924366e3795d1.zip"
+    },
+    "assets/sound/music/m_338.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1292848,
+      "crc32": 948872877,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_338.mp3",
+      "uncompressed_size": 1292848,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/696/1_f10e6b70a9d47fae24e1f09755f63fc32ced3ce8104372903b93a63c835a342b.zip"
+    },
+    "assets/sound/music/m_339.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1133008,
+      "crc32": 956024448,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_339.mp3",
+      "uncompressed_size": 1133008,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/674/1_2b659c0193faf8ca30713a96806323d6a3d0734c106317d80c3927dfe2f02f6f.zip"
+    },
+    "assets/sound/music/m_340.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1051360,
+      "crc32": 1864260396,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_340.mp3",
+      "uncompressed_size": 1051360,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/678/1_9f23fef9b37714200367d0f5d62b8d5721a4f0ebf226d05b22ffd9559ecfcf4c.zip"
+    },
+    "assets/sound/music/m_341.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1163680,
+      "crc32": 4187003079,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_341.mp3",
+      "uncompressed_size": 1163680,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/682/1_4f10a0cfd9ff6ed1a07f13983a13aa65fda94e8e86a82f675df70b1738b69b46.zip"
+    },
+    "assets/sound/music/m_342.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453040,
+      "crc32": 2570435655,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_342.mp3",
+      "uncompressed_size": 453040,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/676/1_a0da6c59175340e12d133a8042a02e239e5d5b43a1e24bf845b563325143d7a3.zip"
+    },
+    "assets/sound/music/m_343.mp3": {
+      "compress_type": 0,
+      "compressed_size": 410272,
+      "crc32": 3676287530,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_343.mp3",
+      "uncompressed_size": 410272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/680/1_36612ee9fb9a7d1370acd3c4daba2589f6b384dd3072a42ca3f913fd01a3413c.zip"
+    },
+    "assets/sound/music/m_344.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453472,
+      "crc32": 3022676331,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_344.mp3",
+      "uncompressed_size": 453472,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/684/1_a903265ec56f68faf780c3bbad993aa60a7922f5f37041dd9c798c4cc3aaef5e.zip"
+    },
+    "assets/sound/music/m_345.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1133008,
+      "crc32": 2982930366,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_345.mp3",
+      "uncompressed_size": 1133008,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/675/1_98fbd7e9e97f271987225af4caeb2d348135ac81bf66e9b7d91c272e32065010.zip"
+    },
+    "assets/sound/music/m_346.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1051360,
+      "crc32": 1341517415,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_346.mp3",
+      "uncompressed_size": 1051360,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/679/1_8e4dbee48209d1f8e7b5bc0eedfeaacf92592f071c974f1e0afe12cb591bd533.zip"
+    },
+    "assets/sound/music/m_347.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1163680,
+      "crc32": 1992455627,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_347.mp3",
+      "uncompressed_size": 1163680,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/683/1_1492ea060b5c8ffd55547658cc139cfddaa4c790d8c9eaf2b10bb6f8c29c239d.zip"
+    },
+    "assets/sound/music/m_348.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453040,
+      "crc32": 86773181,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_348.mp3",
+      "uncompressed_size": 453040,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/677/1_69b3e11a2b7114c003213c407e7cbcc33895696cad18d1f95202502a94497642.zip"
+    },
+    "assets/sound/music/m_349.mp3": {
+      "compress_type": 0,
+      "compressed_size": 410272,
+      "crc32": 2352347914,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_349.mp3",
+      "uncompressed_size": 410272,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/681/1_77240369e7d418bd79fd96d3c926dc28b8027795ca8ee929da968ea8165be142.zip"
+    },
+    "assets/sound/music/m_350.mp3": {
+      "compress_type": 0,
+      "compressed_size": 453472,
+      "crc32": 3903929986,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_350.mp3",
+      "uncompressed_size": 453472,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/685/1_207ff97adb2b3c9220e0c5fc99096cba0fbdd14e6a452e91aa35ae4a68c8daeb.zip"
+    },
+    "assets/sound/music/m_351.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1322224,
+      "crc32": 1927964511,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_351.mp3",
+      "uncompressed_size": 1322224,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/698/1_e9399f46ffdde392c6d2a3a3bef7aa4580841322262a45c72de0be26d26825b6.zip"
+    },
+    "assets/sound/music/m_352.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1350304,
+      "crc32": 1477821706,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_352.mp3",
+      "uncompressed_size": 1350304,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/699/1_00bd9ed9208e456e6046145d8cc513cff16e6b5700fb7d36cc5fbdc1c31f5b9c.zip"
+    },
+    "assets/sound/music/m_353.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1476016,
+      "crc32": 4043769681,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_353.mp3",
+      "uncompressed_size": 1476016,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/700/1_704907f31e5557f4e80209f50c6ec8366fa716ffef1e29cff9ca321c3e4409cd.zip"
+    },
+    "assets/sound/music/m_354.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1320064,
+      "crc32": 478824337,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_354.mp3",
+      "uncompressed_size": 1320064,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/697/1_8af57eb79c09c7c08f96ac15fa51b95e09be28cfa95e516f83d94bcb0cf80d45.zip"
+    },
+    "assets/sound/music/m_355.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1446640,
+      "crc32": 822450499,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_355.mp3",
+      "uncompressed_size": 1446640,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/703/1_535c97fd78676b754c3642c330199e0915f815d4b0b0408d7ad0cdb6b6946673.zip"
+    },
+    "assets/sound/music/m_356.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1472560,
+      "crc32": 2565101313,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_356.mp3",
+      "uncompressed_size": 1472560,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/694/1_71da8c98eead9201ec2717db38d570a9ee0d0bc94f6aee14adbcca4e81581ab3.zip"
+    },
+    "assets/sound/music/m_357.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1472560,
+      "crc32": 649962279,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_357.mp3",
+      "uncompressed_size": 1472560,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/695/1_04ef78ca39e6d7b151c84ff7799d2e570b4674d14a279880465c3d6c8ace2a05.zip"
+    },
+    "assets/sound/music/m_358.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1242736,
+      "crc32": 3455323182,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_358.mp3",
+      "uncompressed_size": 1242736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/702/1_8be6c1ebf1c36895082b24e9c2251420b8cc7d1d6ddfa0c8a03b200fb556da21.zip"
+    },
+    "assets/sound/music/m_359.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1135168,
+      "crc32": 3774087168,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_359.mp3",
+      "uncompressed_size": 1135168,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/704/1_a8dea08b83ac3ec9378f8939df0bf4eb92ba9e436cbe84fa4e5e8562c0fe2843.zip"
+    },
+    "assets/sound/music/m_360.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1142944,
+      "crc32": 416096123,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_360.mp3",
+      "uncompressed_size": 1142944,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/707/1_06288d8a5d81b437f970fe540b96695ff9acff8250a547bc7a270a68dbac2c36.zip"
+    },
+    "assets/sound/music/m_361.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1135168,
+      "crc32": 28096900,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_361.mp3",
+      "uncompressed_size": 1135168,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/705/1_8b4a7440fd4dd334a57bfb8fad79bf029074fd52bc3d759c48862c2f0520f435.zip"
+    },
+    "assets/sound/music/m_362.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1135168,
+      "crc32": 4030981016,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_362.mp3",
+      "uncompressed_size": 1135168,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/706/1_14f6fcb071c14215993c8af5132fbd6c0ca9b681c6ada606e6e4f6a420ff628a.zip"
+    },
+    "assets/sound/music/m_363.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1142944,
+      "crc32": 2372887279,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_363.mp3",
+      "uncompressed_size": 1142944,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/708/1_59ad169c936ac0f91fdb3fe0f9a98f84395655bd7754907859c521c61f28175b.zip"
+    },
+    "assets/sound/music/m_364.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1142944,
+      "crc32": 588804356,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_364.mp3",
+      "uncompressed_size": 1142944,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/709/1_9f123e6c2052605da6ba7c0797ae2fb0fe3dc4d8322a6236aec116481d2cb223.zip"
+    },
+    "assets/sound/music/m_366.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1463920,
+      "crc32": 2207989188,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_366.mp3",
+      "uncompressed_size": 1463920,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/724/1_e1cea1bb87808945d3c1663e86d52c930c8bc167dc2462053701a6b86981a4da.zip"
+    },
+    "assets/sound/music/m_367.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1469968,
+      "crc32": 1191828972,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_367.mp3",
+      "uncompressed_size": 1469968,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/725/1_4c3999dcc992562a081ae4f0b5d5218d6d9e0858df62763a78a06c45e2d6096a.zip"
+    },
+    "assets/sound/music/m_368.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1280752,
+      "crc32": 3575381904,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_368.mp3",
+      "uncompressed_size": 1280752,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/726/1_493221a7f03ed599ed612340cb5116f0450a146bed55b1a52c0e5ab03d95e07d.zip"
+    },
+    "assets/sound/music/m_369.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1461760,
+      "crc32": 425198870,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_369.mp3",
+      "uncompressed_size": 1461760,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/727/1_ad05e5bcc84d1a1a0c11a9b1efedc2a240f928e0f08fd2226111e5634e740f0e.zip"
+    },
+    "assets/sound/music/m_370.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1473424,
+      "crc32": 2032085489,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_370.mp3",
+      "uncompressed_size": 1473424,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/728/1_b9a15c1ce9c6853cad0bb3577a9466dca43a580818c10954f5f19cd21786ce59.zip"
+    },
+    "assets/sound/music/m_371.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1238416,
+      "crc32": 1885444284,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_371.mp3",
+      "uncompressed_size": 1238416,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/729/1_01d94a3be6db57e1961a0b9a3ecc6c19e9fe26b582462aaa45be4ab5668cdad5.zip"
+    },
+    "assets/sound/music/m_372.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1366720,
+      "crc32": 2579908788,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_372.mp3",
+      "uncompressed_size": 1366720,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/735/1_80d7c2ffb2653d8b960a7a7cb644ee88253c5322958b8c5423be891b403e9032.zip"
+    },
+    "assets/sound/music/m_373.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1476448,
+      "crc32": 2530587023,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_373.mp3",
+      "uncompressed_size": 1476448,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/733/1_cfcbf8df0657f11d3a4c7b94f7da4871a9eec5f264bd03540b6403bba75f4e6f.zip"
+    },
+    "assets/sound/music/m_374.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1130416,
+      "crc32": 2281324865,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_374.mp3",
+      "uncompressed_size": 1130416,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/730/1_32bbdf9bee367fbe23ed49a1209bd6cd00d3548a91810862052bb4d2611b0941.zip"
+    },
+    "assets/sound/music/m_375.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1228912,
+      "crc32": 2795756918,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_375.mp3",
+      "uncompressed_size": 1228912,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/731/1_9d03123170e9181e5d2a3889fc1d5f72214d2e884f0119818027947bc74ee54b.zip"
+    },
+    "assets/sound/music/m_376.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1437136,
+      "crc32": 3352491970,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_376.mp3",
+      "uncompressed_size": 1437136,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/737/1_30d769996b8a536d44c379e6e6df9536dbbf37d8c12cecd8c3104d3ad5e5202d.zip"
+    },
+    "assets/sound/music/m_377.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1188736,
+      "crc32": 1352142926,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_377.mp3",
+      "uncompressed_size": 1188736,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/732/1_eb9bf264a83f3aad6e79d5375747de457690545de710a256aca0d011deb7f921.zip"
+    },
+    "assets/sound/music/m_378.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1336048,
+      "crc32": 2369036464,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_378.mp3",
+      "uncompressed_size": 1336048,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/734/1_2453786c0fb75afe5b102518a0d8dcdeb35d461e3fec00f334e6fe9a6be8555e.zip"
+    },
+    "assets/sound/music/m_379.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1179232,
+      "crc32": 3284230425,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_379.mp3",
+      "uncompressed_size": 1179232,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/741/1_c28d91c7645c2957b14cd6aafd56c693eeb8e1c7bba72844b635179faac48bc8.zip"
+    },
+    "assets/sound/music/m_380.mp3": {
+      "compress_type": 0,
+      "compressed_size": 2131360,
+      "crc32": 3856122019,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_380.mp3",
+      "uncompressed_size": 2131360,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/747/1_5f600e20ff0d52703a1978337f299ea21b6c105afaace5971c56386e6241c2f2.zip"
+    },
+    "assets/sound/music/m_381.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1301056,
+      "crc32": 4131047261,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_381.mp3",
+      "uncompressed_size": 1301056,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/739/1_19cebbfeb9c1a81b63efc5542f4729e02b015967389110233e5099202064ac1e.zip"
+    },
+    "assets/sound/music/m_382.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1434976,
+      "crc32": 4039257826,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_382.mp3",
+      "uncompressed_size": 1434976,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/751/1_a98671ba624351c97cb31f771791eb7e0f17609e95e8d306e54342dba42beed1.zip"
+    },
+    "assets/sound/music/m_383.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1501072,
+      "crc32": 1629429509,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_383.mp3",
+      "uncompressed_size": 1501072,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/758/1_c7e98cb8312488ff8dccec28f5a84d0d8282a816f932c1cb4127464ab5f71da4.zip"
+    },
+    "assets/sound/music/m_384.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1404304,
+      "crc32": 156928868,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_384.mp3",
+      "uncompressed_size": 1404304,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/745/1_02717295b7707b528ecb27f96f9dc3ececfc51d1ba263538b6d5381c4fd9f7ad.zip"
+    },
+    "assets/sound/music/m_385.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1124800,
+      "crc32": 2068213457,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_385.mp3",
+      "uncompressed_size": 1124800,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/750/1_53d2498874ec03efcd4b7ab36f56acde2415e288eef587f8308fbf73e177d9f0.zip"
+    },
+    "assets/sound/music/m_386.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1133440,
+      "crc32": 3425673811,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_386.mp3",
+      "uncompressed_size": 1133440,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/757/1_116a645ee2451b81591e19d3e58f23a43577d0ae98065cd4630b5282a276e942.zip"
+    },
+    "assets/sound/music/m_387.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1360240,
+      "crc32": 3838111310,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_387.mp3",
+      "uncompressed_size": 1360240,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/744/1_85be2ce8955536748e8d891e177d9b67c35f778a5a7694d2da581c182ddea888.zip"
+    },
+    "assets/sound/music/m_388.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1127392,
+      "crc32": 2473671127,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_388.mp3",
+      "uncompressed_size": 1127392,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/736/1_d5bf4403bb6dc6c9bec475d798a19443b6795d705222b6fb58f3a93569720217.zip"
+    },
+    "assets/sound/music/m_389.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1247920,
+      "crc32": 2006271159,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_389.mp3",
+      "uncompressed_size": 1247920,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/738/1_b0a86086b05aa82478a161e5c41cedb86efd97ba7ccc49defa7e2e460bc24113.zip"
+    },
+    "assets/sound/music/m_390.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1068640,
+      "crc32": 2279914290,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_390.mp3",
+      "uncompressed_size": 1068640,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/740/1_1b811a1763db5e75e58d85b09d97f7c82e67b3b166bf260b334c64ec04a0728f.zip"
+    },
+    "assets/sound/music/m_391.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1519216,
+      "crc32": 1006599471,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_391.mp3",
+      "uncompressed_size": 1519216,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/742/1_68f8a0c8be66eabb2e6df4cc45968f4ddaee0a7b6761831587d6f60d703e4043.zip"
+    },
+    "assets/sound/music/m_392.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1481632,
+      "crc32": 2547148597,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_392.mp3",
+      "uncompressed_size": 1481632,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/743/1_755ad764982f98178c84ab230afe1967cce4e6862d8ec52d9429a69524e5b7a0.zip"
+    },
+    "assets/sound/music/m_393.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1401280,
+      "crc32": 3457357877,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_393.mp3",
+      "uncompressed_size": 1401280,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/746/1_054f5f459acbc0a3bbac1292b8266682245bb3846a4bf5c49047551b77781fa2.zip"
+    },
+    "assets/sound/music/m_394.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1485088,
+      "crc32": 2893914854,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_394.mp3",
+      "uncompressed_size": 1485088,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/748/1_e390e4c559d7389ad48414d09d8475eb919470f083dcc8ecda7fb698b8ee0378.zip"
+    },
+    "assets/sound/music/m_395.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1143376,
+      "crc32": 3651426672,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_395.mp3",
+      "uncompressed_size": 1143376,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/749/1_9f77957c9f9728131e2fc57d048e8582b9542f1f0693d07e40dc0555bac815fa.zip"
+    },
+    "assets/sound/music/m_396.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1212928,
+      "crc32": 824436695,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_396.mp3",
+      "uncompressed_size": 1212928,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/752/1_0f8039c7fbcff8c8beaa2d78e97317c0995bcbf9bb79a4ff79840824f2f7491f.zip"
+    },
+    "assets/sound/music/m_397.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1128688,
+      "crc32": 184802538,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_397.mp3",
+      "uncompressed_size": 1128688,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/753/1_ab0b82a6cb99e0e50c7100373ab2826ed46a26b480327ee6ed21484cd521bcb8.zip"
+    },
+    "assets/sound/music/m_398.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1352032,
+      "crc32": 371265171,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_398.mp3",
+      "uncompressed_size": 1352032,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/754/1_e37e5b4b35a82a66c234d7082ab2406ac7dd013b0e578970835500662327a049.zip"
+    },
+    "assets/sound/music/m_399.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1352464,
+      "crc32": 3639917604,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_399.mp3",
+      "uncompressed_size": 1352464,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/755/1_d80aa9fdc11fa6f4834f6509f504585f8c64ae1e8be9ddaa212d62066593fc8f.zip"
+    },
+    "assets/sound/music/m_400.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1484656,
+      "crc32": 3552298015,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_400.mp3",
+      "uncompressed_size": 1484656,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/756/1_292af55ea5ae3866e3407278db13b5f00376054af0e9e5c50e5f99f5c70ce160.zip"
+    },
+    "assets/sound/music/m_401.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1491568,
+      "crc32": 2658774119,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_401.mp3",
+      "uncompressed_size": 1491568,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/759/1_1ed2860630a27bad2491fd5922c12ec086fb42ba253e8c16447cc89d686cdb37.zip"
+    },
+    "assets/sound/music/m_402.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1327840,
+      "crc32": 4029063797,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_402.mp3",
+      "uncompressed_size": 1327840,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/760/1_b4d195b69783d3e5f9e8d38340957c5af4f6d46339a8250bfc3af5efdc487ffc.zip"
+    },
+    "assets/sound/music/m_403.mp3": {
+      "compress_type": 0,
+      "compressed_size": 1286368,
+      "crc32": 152971190,
+      "local_header_offset": 0,
+      "member": "assets/sound/music/m_403.mp3",
+      "uncompressed_size": 1286368,
+      "url": "https://ll.sif.moe/npps4_dlapi/archive-root/iOS/package/59.4/1/761/1_55d788dab037b8c78a8c05c05540bea3733590646e01cb309d6e702b0e277104.zip"
+    }
+  },
+  "schema_version": 1
+}

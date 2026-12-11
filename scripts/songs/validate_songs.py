@@ -10,6 +10,7 @@ from contextlib import closing
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -70,6 +71,7 @@ class Catalog:
     archived_tracks: set[int] = field(default_factory=set)
     disabled_tracks: set[int] = field(default_factory=set)
     disabled_difficulties: set[int] = field(default_factory=set)
+    official_audio_index: Path | None = None
 
     def populate(self, database: sqlite3.Connection) -> None:
         """Create the captured SQLite schema and insert the validated rows."""
@@ -78,6 +80,61 @@ class Catalog:
                 database.execute(statement)
             for table, columns in self.columns.items():
                 common.insert_rows(database, table, columns, self.rows[table])
+
+
+def validate_http_url(value: Any) -> None:
+    """Require an absolute HTTP(S) URL with a valid port and no credentials."""
+    common.require(
+        isinstance(value, str)
+        and all(ord(char) > 32 and char != "\\" for char in value),
+        f"Invalid HTTP URL: {value!r}",
+    )
+    url = urlsplit(value)
+    common.require(
+        url.scheme in ("http", "https")
+        and url.hostname
+        and url.username is None
+        and url.port != 0,
+        f"Invalid HTTP URL: {value!r}",
+    )
+
+
+def validate_audio_index(path: Path) -> None:
+    """Validate the optional ZIP entry metadata for official audio previews."""
+    index = common.as_object(common.read_json(path), str(path))
+    version = index.get("schema_version")
+    common.require(
+        type(version) is int and version == 1, f"{path}: invalid schema_version"
+    )
+    validate_http_url(index.get("base_url"))
+    for virtual, value in common.as_object(index.get("entries"), "entries").items():
+        common.require(
+            common.relative_path(virtual).startswith("assets/sound/"),
+            f"Invalid official audio path: {virtual}",
+        )
+        entry = common.as_object(value, virtual)
+        validate_http_url(entry.get("url"))
+        common.relative_path(entry.get("member"))
+        for field_name in (
+            "local_header_offset",
+            "compressed_size",
+            "uncompressed_size",
+            "compress_type",
+            "crc32",
+        ):
+            number = entry.get(field_name)
+            common.require(
+                type(number) is int and 0 <= number <= 2**64 - 1,
+                f"{virtual}: invalid {field_name}",
+            )
+        common.require(
+            entry["compress_type"] in (0, 8), f"{virtual}: unsupported compress_type"
+        )
+        common.require(entry["crc32"] <= 0xFFFFFFFF, f"{virtual}: invalid crc32")
+        common.require(
+            max(entry["uncompressed_size"], entry["compressed_size"]) <= 20 * 1024**2,
+            f"{virtual}: official audio exceeds the preview size limit",
+        )
 
 
 def read_ddl(path: Path) -> list[str]:
@@ -222,6 +279,10 @@ class Validator:
         self.ranges = ranges
 
         directory = common.contained_path(self.directory, "global")
+        audio_index = common.contained_path(directory, "official_audio_index.json")
+        if audio_index.exists():
+            validate_audio_index(audio_index)
+            self.catalog.official_audio_index = audio_index
         self.catalog.ddl = read_ddl(common.contained_path(directory, "schema.sql"))
         with closing(sqlite3.connect(":memory:")) as database:
             for statement in self.catalog.ddl:

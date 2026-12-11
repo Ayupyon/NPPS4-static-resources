@@ -13,9 +13,6 @@ concurrency:
 permissions:
   contents: read
 
-env:
-  ARCHIVE_NAME: songs-bundle.zip
-
 defaults:
   run:
     shell: bash
@@ -52,7 +49,7 @@ jobs:
           name: static-release
           path: |
             dist/manifest.json
-            dist/${{ env.ARCHIVE_NAME }}
+            dist/*-bundle.zip
           if-no-files-found: error
           compression-level: 0
           retention-days: 7
@@ -72,10 +69,13 @@ jobs:
 
       - name: Verify downloaded release files
         run: |
-          jq -er --arg revision "$GITHUB_SHA" --arg filename "$ARCHIVE_NAME" '
+          jq -er --arg revision "$GITHUB_SHA" '
             select(.revision == $revision and .commit_sha == $revision) |
-            .modules.songs | select(.bundle == $filename) |
-            "\(.sha256)  \($filename)"
+            .modules[] |
+            if (.bundle | test("^[a-z0-9-]+-bundle[.]zip$")) and (.sha256 | test("^[0-9a-f]{64}$"))
+            then "\(.sha256)  \(.bundle)"
+            else error("Invalid bundle metadata")
+            end
           ' manifest.json | sha256sum --check -
 
       - name: Update latest-main
@@ -112,8 +112,10 @@ jobs:
           tagged_revision=$(gh api "repos/$GH_REPO/git/matching-refs/tags/$RELEASE_TAG" |
             jq -r --arg ref "$tag_ref" '.[] | select(.ref == $ref) | .object.sha')
 
-          # Upload the manifest after the ZIP so it advertises the uploaded bundle.
-          gh release upload "$RELEASE_TAG" "$ARCHIVE_NAME" --clobber
+          # Upload all module bundles before the manifest advertises them.
+          bundles=$(jq -er '[.modules[].bundle] | join("\n")' manifest.json)
+          mapfile -t bundle_files <<< "$bundles"
+          gh release upload "$RELEASE_TAG" "${bundle_files[@]}" --clobber
           gh release upload "$RELEASE_TAG" manifest.json --clobber
 
           if [[ -z "$tagged_revision" ]]; then
