@@ -5,8 +5,13 @@ from pathlib import Path
 
 from previews import validate_previews
 from songs import common, validate_songs
+from units import validate_units
 
-VALIDATORS = {"songs": validate_songs.validate, "previews": validate_previews.validate}
+VALIDATORS = {
+    "songs": validate_songs.validate,
+    "previews": validate_previews.validate,
+    "units": validate_units.validate,
+}
 
 
 def main() -> int:

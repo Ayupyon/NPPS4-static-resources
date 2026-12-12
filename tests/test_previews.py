@@ -148,9 +148,9 @@ class PreviewsTest(unittest.TestCase):
         fixture.extract()
         self.fixture = fixture
         self.repo = fixture.repo
-        common.write_json(
-            self.repo / "repo.json", common.read_json(common.ROOT / "repo.json")
-        )
+        config = common.read_json(common.ROOT / "repo.json")
+        config["modules"] = ["songs", "previews"]
+        common.write_json(self.repo / "repo.json", config)
         self.previews = self.repo / "previews"
         self.previews.mkdir(exist_ok=True)
         common.write_json(

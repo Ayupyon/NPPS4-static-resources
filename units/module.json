@@ -1,0 +1,473 @@
+{
+  "base_client_version": "59.4",
+  "card_types": {
+    "1": "通常卡",
+    "2": "活动卡",
+    "3": "特典卡",
+    "4": "练习用卡",
+    "5": "BOX限定卡",
+    "6": "服装卡",
+    "7": "LIVE ARENA 对手"
+  },
+  "module": "units",
+  "schema_version": 1,
+  "sources": {
+    "Liella!": "https://www.lovelive-anime.jp/yuigaoka/live/live_detail.php?p=4thlive",
+    "R3BIRTH": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6564",
+    "checker": "https://card.ganbaru.by/",
+    "released_card": "https://card.ganbaru.by/cardApi/3881"
+  },
+  "subunits": {
+    "5yncri5e!": null,
+    "AZALEA": 10,
+    "A・ZU・NA": 1001,
+    "BiBi": 8,
+    "CYaRon！": 9,
+    "CatChu!": null,
+    "DiverDiva": 1000,
+    "Guilty Kiss": 11,
+    "KALEIDOSCORE": null,
+    "Printemps": 6,
+    "QU4RTZ": 1002,
+    "R3BIRTH": null,
+    "lily white": 7
+  },
+  "supplemental_members": {
+    "11": {
+      "name": "桜坂しずく",
+      "source": "transfer_identity",
+      "subunit": "A・ZU・NA"
+    },
+    "191": {
+      "name": "高海千歌",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "192": {
+      "name": "桜内梨子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "193": {
+      "name": "松浦果南",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "194": {
+      "name": "黒澤ダイヤ",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "195": {
+      "name": "渡辺曜",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "196": {
+      "name": "津島善子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "197": {
+      "name": "国木田花丸",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "198": {
+      "name": "小原鞠莉",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "199": {
+      "name": "黒澤ルビィ",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "212": {
+      "name": "三船栞子",
+      "source": "official",
+      "subunit": "R3BIRTH"
+    },
+    "213": {
+      "name": "ショウ・ランジュ",
+      "source": "official",
+      "subunit": "R3BIRTH"
+    },
+    "214": {
+      "name": "ミア・テイラー",
+      "source": "official",
+      "subunit": "R3BIRTH"
+    },
+    "28": {
+      "name": "近江彼方",
+      "source": "transfer_identity",
+      "subunit": "QU4RTZ"
+    },
+    "301": {
+      "name": "澁谷かのん",
+      "source": "official",
+      "subunit": "CatChu!"
+    },
+    "302": {
+      "name": "唐可可",
+      "source": "official",
+      "subunit": "KALEIDOSCORE"
+    },
+    "303": {
+      "name": "嵐千砂都",
+      "source": "official",
+      "subunit": "5yncri5e!"
+    },
+    "304": {
+      "name": "平安名すみれ",
+      "source": "official",
+      "subunit": "CatChu!"
+    },
+    "305": {
+      "name": "葉月恋",
+      "source": "official",
+      "subunit": "KALEIDOSCORE"
+    },
+    "306": {
+      "name": "桜小路きな子",
+      "source": "official",
+      "subunit": "5yncri5e!"
+    },
+    "307": {
+      "name": "米女メイ",
+      "source": "official",
+      "subunit": "CatChu!"
+    },
+    "308": {
+      "name": "若菜四季",
+      "source": "official",
+      "subunit": "5yncri5e!"
+    },
+    "309": {
+      "name": "鬼塚夏美",
+      "source": "official",
+      "subunit": "5yncri5e!"
+    },
+    "63": {
+      "name": "エマ・ヴェルデ",
+      "source": "transfer_identity",
+      "subunit": "QU4RTZ"
+    },
+    "901": {
+      "name": "高坂穂乃果",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "902": {
+      "name": "絢瀬絵里",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "903": {
+      "name": "南ことり",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "904": {
+      "name": "園田海未",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "905": {
+      "name": "星空凛",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "906": {
+      "name": "西木野真姫",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "907": {
+      "name": "東條希",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "908": {
+      "name": "小泉花陽",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "909": {
+      "name": "矢澤にこ",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "91": {
+      "name": "高坂穂乃果",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "911": {
+      "name": "高海千歌",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "912": {
+      "name": "桜内梨子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "913": {
+      "name": "松浦果南",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "914": {
+      "name": "黒澤ダイヤ",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "915": {
+      "name": "渡辺曜",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "916": {
+      "name": "津島善子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "917": {
+      "name": "国木田花丸",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "918": {
+      "name": "小原鞠莉",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "919": {
+      "name": "黒澤ルビィ",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "92": {
+      "name": "絢瀬絵里",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "921": {
+      "name": "高坂穂乃果",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "922": {
+      "name": "絢瀬絵里",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "923": {
+      "name": "南ことり",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "924": {
+      "name": "園田海未",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "925": {
+      "name": "星空凛",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "926": {
+      "name": "西木野真姫",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "927": {
+      "name": "東條希",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "928": {
+      "name": "小泉花陽",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "929": {
+      "name": "矢澤にこ",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "93": {
+      "name": "南ことり",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "931": {
+      "name": "高海千歌",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "932": {
+      "name": "桜内梨子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "933": {
+      "name": "松浦果南",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "934": {
+      "name": "黒澤ダイヤ",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "935": {
+      "name": "渡辺曜",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "936": {
+      "name": "津島善子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "937": {
+      "name": "国木田花丸",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "938": {
+      "name": "小原鞠莉",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "939": {
+      "name": "黒澤ルビィ",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "94": {
+      "name": "園田海未",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "940": {
+      "name": "高海千歌",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "941": {
+      "name": "桜内梨子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "942": {
+      "name": "松浦果南",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "943": {
+      "name": "黒澤ダイヤ",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "944": {
+      "name": "渡辺曜",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "945": {
+      "name": "津島善子",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "946": {
+      "name": "国木田花丸",
+      "source": "alternate",
+      "subunit": "AZALEA"
+    },
+    "947": {
+      "name": "小原鞠莉",
+      "source": "alternate",
+      "subunit": "Guilty Kiss"
+    },
+    "948": {
+      "name": "黒澤ルビィ",
+      "source": "alternate",
+      "subunit": "CYaRon！"
+    },
+    "949": {
+      "name": "高坂穂乃果",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "95": {
+      "name": "星空凛",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "950": {
+      "name": "絢瀬絵里",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "951": {
+      "name": "南ことり",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "952": {
+      "name": "園田海未",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "953": {
+      "name": "星空凛",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "954": {
+      "name": "西木野真姫",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "955": {
+      "name": "東條希",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "956": {
+      "name": "小泉花陽",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "957": {
+      "name": "矢澤にこ",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "96": {
+      "name": "西木野真姫",
+      "source": "alternate",
+      "subunit": "BiBi"
+    },
+    "97": {
+      "name": "東條希",
+      "source": "alternate",
+      "subunit": "lily white"
+    },
+    "98": {
+      "name": "小泉花陽",
+      "source": "alternate",
+      "subunit": "Printemps"
+    },
+    "99": {
+      "name": "矢澤にこ",
+      "source": "alternate",
+      "subunit": "BiBi"
+    }
+  },
+  "unit_db_sha256": "437b37a2a79af1ca874ca34b5a7195b87b874139555c9a9e8cbbd75ad5fd5d8b"
+}

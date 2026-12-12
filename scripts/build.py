@@ -5,10 +5,9 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from previews import build_previews, validate_previews
+import build_files
 from songs import build_songs, common, validate_songs
-
-MODULES = {"songs": validate_songs.validate, "previews": validate_previews.validate}
+from validate import VALIDATORS
 
 
 def main() -> int:
@@ -22,7 +21,7 @@ def main() -> int:
         report = validate_songs.Report()
         catalogs = {}
         for module in modules:
-            catalog = MODULES[module](
+            catalog = VALIDATORS[module](
                 common.contained_path(args.repo_dir, module), report
             )
             if catalog is not None:
@@ -45,7 +44,7 @@ def main() -> int:
                         stage, catalog, info, args.verify_against_db
                     )
                 else:
-                    modules_info = build_previews.build(stage, catalog)
+                    modules_info = build_files.build(stage, module, catalog)
                 entries[module] = modules_info
                 names.extend((module, modules_info["bundle"]))
             common.write_json(

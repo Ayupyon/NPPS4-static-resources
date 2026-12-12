@@ -1,0 +1,2 @@
+/units/*.csv text eol=lf
+/units/*.json text eol=lf
