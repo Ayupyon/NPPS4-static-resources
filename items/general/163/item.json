@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2020/05/31 15:00:00",
+    "item_id": 163
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "［重要］スクフェス7周年記念大抽選会の応募用アイテム\\n※2020/05/31 15時に削除",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_163_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_163_m.png",
+    "image_asset_en": null,
+    "item_category_id": 163,
+    "item_id": 163,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "スクフェス7周年記念大抽選会応募券",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2023/3/31 0:00:00",
+    "item_id": 100931
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 members from this scouting for new players.",
+    "description_en": "Scout 11 members from this scouting for new players.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_931_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_931_s.png",
+    "image_asset": "assets/image/item/item_931_m.png",
+    "image_asset_en": "en/assets/image/item/item_931_m.png",
+    "item_category_id": 931,
+    "item_id": 100931,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "New Player Scout 11 Scouting Ticket",
+    "name_en": "New Player Scout 11 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

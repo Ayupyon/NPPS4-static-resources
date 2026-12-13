@@ -1,0 +1,39 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "[占ってあげようか？]を覚醒することができます",
+    "description_en": "Idolize \"A Fortune for You\" with this item.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_181_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_181_s.png",
+    "image_asset": "assets/image/item/item_181_m.png",
+    "image_asset_en": "en/assets/image/item/item_181_m.png",
+    "item_category_id": 181,
+    "item_id": 181,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "[占ってあげようか？]専用覚醒シール",
+    "name_en": "Idolization Sticker: \"A Fortune for You\"",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_reinforce": {
+    "addition_value": 1,
+    "event_id": null,
+    "item_id": 181,
+    "reinforce_type": 5
+  },
+  "unit_reinforce_target_units": [
+    {
+      "item_id": 181,
+      "unit_id": 2505
+    }
+  ]
+}

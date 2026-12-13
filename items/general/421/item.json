@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【専用チケット】花陽ちゃん限定UR30%11連勧誘を1枚につき1回行えます",
+    "description_en": "Allows you to scout \"[Ticket Exclusive] Hanayo Limited UR 30% Scout 11 Scouting Ticket\" once per ticket.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_421_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_421_s.png",
+    "image_asset": "assets/image/item/item_421_m.png",
+    "image_asset_en": "en/assets/image/item/item_421_m.png",
+    "item_category_id": 421,
+    "item_id": 421,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 244,
+    "name": "花陽ちゃん限定UR30%11連勧誘チケット",
+    "name_en": "Hanayo Limited UR 30% Scout 11 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,36 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "buff": {
+    "buff_amount": 125,
+    "buff_logic": 1,
+    "buff_type": 3,
+    "event_id": null,
+    "item_id": 63,
+    "limit_amount": 3600,
+    "limit_logic": 2
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "使用してから【60分】の間だけ獲得絆Ptを25%アップさせる",
+    "description_en": "Gain 25% more Bond Pts for 60 minutes.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_63_s.png",
+    "icon_image_asset_en": "assets/image/item/item_63_s.png",
+    "image_asset": "assets/image/item/item_63_m.png",
+    "image_asset_en": "en/assets/image/item/item_63_m.png",
+    "item_category_id": 63,
+    "item_id": 63,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "絆Ptアップのお守り",
+    "name_en": "Bond Pt Charm",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

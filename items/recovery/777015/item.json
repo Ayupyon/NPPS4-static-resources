@@ -1,0 +1,22 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Recovers 100% LP.",
+    "description_en": "Recovers 100% LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_777015_m.png",
+    "middle_asset_en": "en/assets/image/recovery_item/recovery_777015_m.png",
+    "name": "Ruby's Birthday Cake [LP 100%]",
+    "name_en": "Ruby's Birthday Cake [LP 100%]",
+    "recovery_item_id": 777015,
+    "recovery_type": 1,
+    "recovery_value": 100,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_777015_s.png",
+    "small_asset_en": "en/assets/image/recovery_item/recovery_777015_s.png"
+  },
+  "origin": "official"
+}

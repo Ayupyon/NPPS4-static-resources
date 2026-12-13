@@ -1,0 +1,39 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "[ハッピーアンハッピー]を覚醒することができます",
+    "description_en": "Idolize \"Happy and Unhappy\" with this item.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_249_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_249_m.png",
+    "image_asset_en": null,
+    "item_category_id": 249,
+    "item_id": 249,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "[ハッピーアンハッピー]専用覚醒シール",
+    "name_en": "Idolization Sticker: \"Happy and Unhappy\" ",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_reinforce": {
+    "addition_value": 1,
+    "event_id": null,
+    "item_id": 249,
+    "reinforce_type": 5
+  },
+  "unit_reinforce_target_units": [
+    {
+      "item_id": 249,
+      "unit_id": 2659
+    }
+  ]
+}

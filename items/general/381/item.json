@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【専用チケット】UR確定3連勧誘〜ニジガク〜を行える",
+    "description_en": "Scouting ticket for [Ticket Exclusive] UR Scout 3 Scouting: Nijigasaki.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_381_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_381_s.png",
+    "image_asset": "assets/image/item/item_381_m.png",
+    "image_asset_en": "en/assets/image/item/item_381_m.png",
+    "item_category_id": 381,
+    "item_id": 381,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 207,
+    "name": "UR確定3連勧誘チケット〜ニジガク〜",
+    "name_en": "UR Scout 3 Scouting Ticket: Nijigasaki",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

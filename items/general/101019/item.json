@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Collect Cake Boxes through login bonuses and by completing Goals during the campaign period.",
+    "description_en": "Collect Cake Boxes through login bonuses and by completing Goals during the campaign period.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_1019_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_1019_s.png",
+    "image_asset": "assets/image/item/item_1019_m.png",
+    "image_asset_en": "en/assets/image/item/item_1019_m.png",
+    "item_category_id": 1019,
+    "item_id": 101019,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Mari Birthday Cake",
+    "name_en": "Mari Birthday Cake",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

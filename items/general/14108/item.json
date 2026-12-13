@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "change_delegate": {
+    "item_id": 14108,
+    "rarity": 4,
+    "unit_type_id": 108
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特定のパーティカードのメインを小原鞠莉に切替える",
+    "description_en": "Switch the main member of your Party Card to Mari.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_14108_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_14108_m.png",
+    "image_asset_en": null,
+    "item_category_id": 14108,
+    "item_id": 14108,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "URパーティメダル[小原鞠莉]",
+    "name_en": "Party UR Medal: Mari",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

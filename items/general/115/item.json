@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "3年生SR以上3連勧誘〜Aqours〜を行える",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_115_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_115_m.png",
+    "image_asset_en": null,
+    "item_category_id": 115,
+    "item_id": 115,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 76,
+    "name": "[3年生]SR以上3連勧誘チケット〜Aqours〜",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

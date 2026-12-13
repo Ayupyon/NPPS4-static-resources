@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2019/8/31 14:59:59",
+    "item_id": 9
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを1回復します\\n（2019/08/31 15:00以降に削除されます）",
+    "description_en": null,
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_09_m.png",
+    "middle_asset_en": null,
+    "name": "スクフェスブレード〜Aqours〜",
+    "name_en": null,
+    "recovery_item_id": 9,
+    "recovery_type": 2,
+    "recovery_value": 1,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_09_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

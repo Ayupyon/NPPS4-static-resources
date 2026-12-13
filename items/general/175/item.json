@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "わくわく！選べるメンバー！UR確定勧誘チケット勧誘〜μ's〜を行える",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_175_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_175_m.png",
+    "image_asset_en": null,
+    "item_category_id": 175,
+    "item_id": 175,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 124,
+    "name": "わくわく！選べるメンバー！UR確定勧誘チケット〜μ's〜",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

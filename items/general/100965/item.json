@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2023/3/31 0:00:00",
+    "item_id": 100965
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "The Jingle Bells Don't Stop event reward for a Scout 11 scouting.",
+    "description_en": "The Jingle Bells Don't Stop event reward for a Scout 11 scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_965_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_965_s.png",
+    "image_asset": "assets/image/item/item_965_m.png",
+    "image_asset_en": "en/assets/image/item/item_965_m.png",
+    "item_category_id": 965,
+    "item_id": 100965,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Jingle Bells Scout 11 Scouting Ticket",
+    "name_en": "Jingle Bells Scout 11 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

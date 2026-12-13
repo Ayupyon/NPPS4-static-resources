@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【果南ちゃん限定】UR1枚確定SR以上11連勧誘を行える",
+    "description_en": "A ticket for One UR Guaranteed SR+ Scout 11: Kanan",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_229_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_229_s.png",
+    "image_asset": "assets/image/item/item_229_m.png",
+    "image_asset_en": "en/assets/image/item/item_229_m.png",
+    "item_category_id": 229,
+    "item_id": 229,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 147,
+    "name": "【果南ちゃん限定】UR1枚確定SR以上11連勧誘チケット",
+    "name_en": "One UR Guaranteed SR+ Scout 11 Scouting Ticket: Kanan",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

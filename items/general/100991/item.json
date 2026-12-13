@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 SR or above members from Aqours.",
+    "description_en": "Scout 11 SR or above members from Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_991_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_991_s.png",
+    "image_asset": "assets/image/item/item_991_m.png",
+    "image_asset_en": "en/assets/image/item/item_991_m.png",
+    "item_category_id": 991,
+    "item_id": 100991,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 991,
+    "name": "Valentine's SR+ Scout 11 Scouting Ticket: Aqours",
+    "name_en": "Valentine's SR+ Scout 11 Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

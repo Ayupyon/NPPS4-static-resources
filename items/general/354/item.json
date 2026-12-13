@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2022/4/26 0:00:00",
+    "item_id": 354
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "コードギアスコラボ記念勧誘〜μ's〜を行える",
+    "description_en": "Scouting ticket for CODE GEASS Collab Scouting: μ's",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_354_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_354_m.png",
+    "image_asset_en": null,
+    "item_category_id": 354,
+    "item_id": 354,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "騎士章",
+    "name_en": "Knight Insignia",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

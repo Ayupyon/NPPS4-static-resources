@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "10枚で11連勧誘を1回行える",
+    "description_en": "Gather 10 to perform a Scout 11.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/ui/item/com_icon_53.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_07_m.png",
+    "image_asset_en": "en/assets/image/item/item_07_m.png",
+    "item_category_id": 7,
+    "item_id": 7,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 2,
+    "name": "11連勧誘補助チケット",
+    "name_en": "Scout 11 Scouting Coupon",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

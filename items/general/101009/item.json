@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 members of Aqours.",
+    "description_en": "Scout 11 members of Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_1009_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_1009_s.png",
+    "image_asset": "assets/image/item/item_1009_m.png",
+    "image_asset_en": "en/assets/image/item/item_1009_m.png",
+    "item_category_id": 1009,
+    "item_id": 101009,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 1009,
+    "name": "6th Anniv. Exclusive Scouting Ticket: Aqours",
+    "name_en": "6th Anniv. Exclusive Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,22 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを5回復します",
+    "description_en": "Recovers 5 LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_07_m.png",
+    "middle_asset_en": null,
+    "name": "シュガーシロップ[LP5]",
+    "name_en": "Sugar Syrup [LP 5]",
+    "recovery_item_id": 7,
+    "recovery_type": 2,
+    "recovery_value": 5,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_07_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

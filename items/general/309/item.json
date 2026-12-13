@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2021/10/16 0:00:00",
+    "item_id": 309
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "2021オータムレクリエーション第2回の投票用アイテム（2021/10/16 0:00以降に削除されます）",
+    "description_en": "Voting item for 2021 Autumn Recreation Round 2. (Disappears after 0:00 on 2021/10/16 JST)",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_309_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_309_s.png",
+    "image_asset": "assets/image/item/item_309_m.png",
+    "image_asset_en": "en/assets/image/item/item_309_m.png",
+    "item_category_id": 309,
+    "item_id": 309,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "レクリエーション投票券[第2回]",
+    "name_en": "Recreation Voting Ticket [Round 2]",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

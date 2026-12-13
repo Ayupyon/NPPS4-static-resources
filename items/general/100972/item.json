@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SR or above second-year member from μ's.",
+    "description_en": "Scout one SR or above second-year member from μ's.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_972_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_972_s.png",
+    "image_asset": "assets/image/item/item_972_m.png",
+    "image_asset_en": "en/assets/image/item/item_972_m.png",
+    "item_category_id": 972,
+    "item_id": 100972,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 972,
+    "name": "2nd Years SR+ Scouting Ticket μ's",
+    "name_en": "2nd Years SR+ Scouting Ticket μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "6周年!SR以上11連勧誘〜μ's〜を行える",
+    "description_en": "Scout one SR or above μ's member.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_53_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_53_s.png",
+    "image_asset": "assets/image/item/item_53_m.png",
+    "image_asset_en": "en/assets/image/item/item_53_m.png",
+    "item_category_id": 53,
+    "item_id": 53,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 41,
+    "name": "6周年!SR以上11連勧誘チケット〜μ's〜",
+    "name_en": "5th Anniv. SR+ Scout 11 Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2021/11/26 0:00:00",
+    "item_id": 332
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "「ペルソナ」シリーズコラボ特別チケット勧誘〜μ's〜を行える（2021/11/26 0:00以降に削除されます）",
+    "description_en": "Scouting ticket for Persona Series Collab Special Scouting Ticket: μ's(Disappears after 0:00 on 2021/11/26 JST)",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_332_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_332_m.png",
+    "image_asset_en": "en/assets/image/item/item_332_m.png",
+    "item_category_id": 332,
+    "item_id": 332,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "「ペルソナ」シリーズコラボ特別勧誘チケット〜μ's〜",
+    "name_en": "Persona Series Collab Special Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

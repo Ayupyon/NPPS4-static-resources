@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Hourglasses are used to randomly change the amount of event points given by a chosen Stamp.",
+    "description_en": "Hourglasses are used to randomly change the amount of event points given by a chosen Stamp.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_1039_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_1039_s.png",
+    "image_asset": "assets/image/item/item_1039_m.png",
+    "image_asset_en": "en/assets/image/item/item_1039_m.png",
+    "item_category_id": 1047,
+    "item_id": 101047,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Hourglass",
+    "name_en": "Hourglass",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

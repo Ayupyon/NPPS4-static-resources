@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "An SR+ Scout 11 Scouting Ticket for Hanamaru only that guarantees one UR.",
+    "description_en": "An SR+ Scout 11 Scouting Ticket for Hanamaru only that guarantees one UR.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_2008_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_2008_s.png",
+    "image_asset": "assets/image/item/item_2008_m.png",
+    "image_asset_en": "en/assets/image/item/item_2008_m.png",
+    "item_category_id": 2008,
+    "item_id": 102008,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 2008,
+    "name": "One UR Guaranteed SR+ Scout 11 Ticket: Hanamaru",
+    "name_en": "One UR Guaranteed SR+ Scout 11 Ticket: Hanamaru",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

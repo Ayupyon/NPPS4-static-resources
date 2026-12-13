@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "BiBi SR以上3連勧誘を行える",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_104_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_104_m.png",
+    "image_asset_en": null,
+    "item_category_id": 104,
+    "item_id": 104,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 65,
+    "name": "[BiBi]SR以上3連勧誘チケット",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

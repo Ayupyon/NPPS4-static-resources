@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "シーズン特待生！選べるメンバーUR確定勧誘チケット〜μ's〜を行える",
+    "description_en": "Scouting ticket for Seasonal Honor Student Choose a Member UR Ticket Scouting: μ's",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_328_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_328_m.png",
+    "image_asset_en": "en/assets/image/item/item_328_m.png",
+    "item_category_id": 328,
+    "item_id": 328,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 188,
+    "name": "シーズン特待生！選べるメンバーUR確定勧誘チケット〜μ's〜",
+    "name_en": "Seasonal Honor Student Choose a Member UR Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

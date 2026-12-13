@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【専用チケット】コラボ記念！選べる衣装UR1枚確定11連勧誘〜Aqours〜1年生を行える",
+    "description_en": "Scouting ticket for [Ticket Exclusive] Collab Special 1st Years Limited Choose a Costume 1 UR Scout 11 Scouting: Aqours",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_358_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_358_m.png",
+    "image_asset_en": "en/assets/image/item/item_358_m.png",
+    "item_category_id": 358,
+    "item_id": 358,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 197,
+    "name": "コラボ記念！選べる衣装UR1枚確定11連勧誘チケット〜Aqours〜1年生",
+    "name_en": "Collab Special 1st Years Limited Choose a Costume 1 UR Scout 11 Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

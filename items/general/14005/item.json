@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "change_delegate": {
+    "item_id": 14005,
+    "rarity": 4,
+    "unit_type_id": 5
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特定のパーティカードのメインを星空凛に切替える",
+    "description_en": "Switch the main member of your Party Card to Rin.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_14005_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_14005_m.png",
+    "image_asset_en": null,
+    "item_category_id": 14005,
+    "item_id": 14005,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "URパーティメダル[星空 凛]",
+    "name_en": "Party UR Medal: Rin",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

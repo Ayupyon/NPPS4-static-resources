@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2021/6/30 15:00:00",
+    "item_id": 20
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを1回復します\\n（2021/06/30 15:00以降に削除されます）",
+    "description_en": "Recovers 1 LP.\\n(Disappears after 3:00 pm on 6/30/2021 JST)",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_20_m.png",
+    "middle_asset_en": null,
+    "name": "夢と希望の鍵[LP1]",
+    "name_en": "Key of Dreams and Hopes[LP1]",
+    "recovery_item_id": 20,
+    "recovery_type": 2,
+    "recovery_value": 1,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_20_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

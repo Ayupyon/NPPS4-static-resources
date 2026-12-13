@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "勧誘を1回行える",
+    "description_en": "Scout one member from Honor Student Scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/ui/item/com_icon_33.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/icon/item_icon_12.png",
+    "image_asset_en": null,
+    "item_category_id": 1,
+    "item_id": 1,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "勧誘チケット",
+    "name_en": "Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

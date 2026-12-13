@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【曜ちゃん限定】UR1枚確定SR以上11連勧誘を行える",
+    "description_en": "A ticket for One UR Guaranteed SR+ Scout 11: You",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_231_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_231_m.png",
+    "image_asset_en": null,
+    "item_category_id": 231,
+    "item_id": 231,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 149,
+    "name": "【曜ちゃん限定】UR1枚確定SR以上11連勧誘チケット",
+    "name_en": "One UR Guaranteed SR+ Scout 11 Scouting Ticket: You",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

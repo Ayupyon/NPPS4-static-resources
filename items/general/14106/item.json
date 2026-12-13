@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "change_delegate": {
+    "item_id": 14106,
+    "rarity": 4,
+    "unit_type_id": 106
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特定のパーティカードのメインを津島善子に切替える",
+    "description_en": "Switch the main member of your Party Card to Yoshiko.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_14106_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_14106_m.png",
+    "image_asset_en": null,
+    "item_category_id": 14106,
+    "item_id": 14106,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "URパーティメダル[津島善子]",
+    "name_en": "Party UR Medal: Yoshiko",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2021/3/15 15:00:00",
+    "item_id": 19
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを1回復します\\n（2021/03/15 15:00以降に削除されます）",
+    "description_en": "Recovers 1 LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_19_m.png",
+    "middle_asset_en": null,
+    "name": "マカロン[LP1]",
+    "name_en": null,
+    "recovery_item_id": 19,
+    "recovery_type": 2,
+    "recovery_value": 1,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_19_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

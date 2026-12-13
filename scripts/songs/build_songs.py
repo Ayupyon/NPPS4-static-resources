@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from datetime import UTC, datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from typing import Protocol
 
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -66,9 +67,15 @@ def write_zip(target: Path, sources: dict[str, Path]) -> None:
                 shutil.copyfileobj(stream, member)
 
 
+class DatabaseCatalog(Protocol):
+    """A validated catalog that can populate a new SQLite connection."""
+
+    def populate(self, database: sqlite3.Connection) -> None: ...
+
+
 def compile_database(
     path: Path,
-    catalog: validate_songs.Catalog,
+    catalog: DatabaseCatalog,
     reference: Path | None,
 ) -> None:
     """Compile the catalog, check integrity and optionally compare the master."""

@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2022/6/22 0:00:00",
+    "item_id": 353
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "9周年記念メダル特別勧誘を行える",
+    "description_en": "An item for 9th Anniversary Medal Special Scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_353_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_353_m.png",
+    "image_asset_en": "en/assets/image/item/item_353_m.png",
+    "item_category_id": 353,
+    "item_id": 353,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "9周年記念メダル",
+    "name_en": "9th Anniversary Medal",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

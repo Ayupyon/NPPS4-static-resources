@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2022/02/05 15:00:00",
+    "item_id": 341
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "全世界5200万人突破記念チケット勧誘をμ's・Aqours問わず、1枚につき1回行える",
+    "description_en": "Scouting ticket for Over 52 Million Players Worldwide Celebration Ticket Scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_341_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_341_s.png",
+    "image_asset": "assets/image/item/item_341_m.png",
+    "image_asset_en": "en/assets/image/item/item_341_m.png",
+    "item_category_id": 341,
+    "item_id": 341,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "全世界5200万人突破記念勧誘チケット",
+    "name_en": "Over 52 Million Players Worldwide Celebration Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

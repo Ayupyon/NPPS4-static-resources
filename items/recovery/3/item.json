@@ -1,0 +1,22 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを100%回復します",
+    "description_en": "Recovers 100% LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_03_m.png",
+    "middle_asset_en": null,
+    "name": "シュガーポット[LP100%]",
+    "name_en": "Sugar Pot [LP100%]",
+    "recovery_item_id": 3,
+    "recovery_type": 1,
+    "recovery_value": 100,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_03_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

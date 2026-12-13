@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SR or above μ's member with increased SSR or above rates.",
+    "description_en": "Scout one SR or above μ's member with increased SSR or above rates.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/ui/common/com_icon_901.png",
+    "icon_image_asset_en": "en/assets/image/ui/common/com_icon_901.png",
+    "image_asset": "assets/image/ui/item/item_icon_901.png",
+    "image_asset_en": "en/assets/image/ui/item/item_icon_901.png",
+    "item_category_id": 901,
+    "item_id": 100901,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 901,
+    "name": "SR+ Scouting (SSR+ increased) Ticket μ's",
+    "name_en": "SR+ Scouting (SSR+ increased) Ticket μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

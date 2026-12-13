@@ -1,0 +1,39 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "[素敵なキメポーズ]を覚醒することができます",
+    "description_en": "Idolize \"Nail That Pose\" with this item.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_362_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_362_m.png",
+    "image_asset_en": "en/assets/image/item/item_362_m.png",
+    "item_category_id": 362,
+    "item_id": 362,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "[素敵なキメポーズ]専用覚醒シール",
+    "name_en": "Idolization Sticker: \"Nail That Pose\"",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_reinforce": {
+    "addition_value": 1,
+    "event_id": null,
+    "item_id": 362,
+    "reinforce_type": 5
+  },
+  "unit_reinforce_target_units": [
+    {
+      "item_id": 362,
+      "unit_id": 3627
+    }
+  ]
+}

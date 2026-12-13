@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2020/05/31 15:00:00",
+    "item_id": 157
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "スクフェス7周年記念のアイテム\r\n様々な場所で使用できます",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_157_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_157_m.png",
+    "image_asset_en": null,
+    "item_category_id": 157,
+    "item_id": 157,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "[7周年]花束",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

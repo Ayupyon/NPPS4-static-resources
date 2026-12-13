@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SSR or above of Ruby Kurosawa.",
+    "description_en": "Scout one SSR or above of Ruby Kurosawa.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_920_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_920_s.png",
+    "image_asset": "assets/image/item/item_920_m.png",
+    "image_asset_en": "en/assets/image/item/item_920_m.png",
+    "item_category_id": 920,
+    "item_id": 100920,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 920,
+    "name": "SSR+ Scouting Ticket: Ruby",
+    "name_en": "SSR+ Scouting Ticket: Ruby",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

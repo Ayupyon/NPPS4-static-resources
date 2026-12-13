@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 Aqours members.",
+    "description_en": "Scout 11 Aqours members.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_2015_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_2015_s.png",
+    "image_asset": "assets/image/item/item_2015_m.png",
+    "image_asset_en": "en/assets/image/item/item_2015_m.png",
+    "item_category_id": 2015,
+    "item_id": 102015,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 2015,
+    "name": "7th Anniv. Exclusive Scouting Ticket: Aqours",
+    "name_en": "7th Anniv. Exclusive Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

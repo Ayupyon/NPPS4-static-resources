@@ -1,0 +1,34 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特訓を行いUR部員のMAXレベル上限を1上げる",
+    "description_en": "Train a UR member to raise her max level by 1.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_168_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_168_m.png",
+    "image_asset_en": null,
+    "item_category_id": 168,
+    "item_id": 168,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "MAXアップジュエル",
+    "name_en": "Level Cap Jewel",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_enhance": {
+    "enhance_amount": 1,
+    "enhance_type": 1,
+    "item_id": 168,
+    "rarity": 4,
+    "unit_id": null
+  }
+}

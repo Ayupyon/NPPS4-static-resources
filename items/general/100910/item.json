@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one random UR of the Aqours member of your choice from SoLL! 2018 Selection UR Scouting Aqours.",
+    "description_en": "Scout one random UR of the Aqours member of your choice from SoLL! 2018 Selection UR Scouting Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_910_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_910_s.png",
+    "image_asset": "assets/image/item/item_910_m.png",
+    "image_asset_en": "en/assets/image/item/item_910_m.png",
+    "item_category_id": 910,
+    "item_id": 100910,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 910,
+    "name": "SoLL! 2018 Selection UR Scouting Ticket Aqours",
+    "name_en": "SoLL! 2018 Selection UR Scouting Ticket Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}
