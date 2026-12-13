@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout three SR or above second-year members from Aqours.",
+    "description_en": "Scout three SR or above second-year members from Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_985_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_985_s.png",
+    "image_asset": "assets/image/item/item_985_m.png",
+    "image_asset_en": "en/assets/image/item/item_985_m.png",
+    "item_category_id": 985,
+    "item_id": 100985,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 985,
+    "name": "Lunar New Year 2nd Years SR+ Scout 3 Ticket Aqours",
+    "name_en": "Lunar New Year 2nd Years SR+ Scout 3 Ticket Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

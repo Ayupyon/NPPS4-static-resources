@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2021/06/30 16:00:00",
+    "item_id": 256
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "未来∞チケット勧誘をμ's・Aqours問わず、シーズン問わず、1枚につき1回行えます（2021/6/30 16:00以降に削除されます）",
+    "description_en": "A Scouting Ticket for Infini8 Future Ticket Scouting of any Season for μ’s and Aqours.(Disappears after 4:00 pm on 6/30/2021 JST)",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_256_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_256_m.png",
+    "image_asset_en": "en/assets/image/item/item_256_m.png",
+    "item_category_id": 256,
+    "item_id": 256,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "未来∞勧誘チケット",
+    "name_en": "Infini8 Future Ticket Scouting",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

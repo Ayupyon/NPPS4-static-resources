@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "感謝祭プレミアム11連チケット勧誘〜Aqours〜を行える",
+    "description_en": "Scouting ticket for Fan Festival Premium Scout 11 Ticket Scouting: Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_307_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_307_m.png",
+    "image_asset_en": "en/assets/image/item/item_307_m.png",
+    "item_category_id": 307,
+    "item_id": 307,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 180,
+    "name": "感謝祭プレミアム11連勧誘チケット〜Aqours〜",
+    "name_en": "Fan Festival Premium Scout 11 Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

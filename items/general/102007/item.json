@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "An SR+ Scout 11 Scouting Ticket for Kanan only that guarantees one UR.",
+    "description_en": "An SR+ Scout 11 Scouting Ticket for Kanan only that guarantees one UR.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_2007_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_2007_s.png",
+    "image_asset": "assets/image/item/item_2007_m.png",
+    "image_asset_en": "en/assets/image/item/item_2007_m.png",
+    "item_category_id": 2007,
+    "item_id": 102007,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 2007,
+    "name": "One UR Guaranteed SR+ Scout 11 Ticket: Kanan",
+    "name_en": "One UR Guaranteed SR+ Scout 11 Ticket: Kanan",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

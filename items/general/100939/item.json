@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2023/3/31 0:00:00",
+    "item_id": 100939
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SR or above member from the sub-group of your choice.",
+    "description_en": "Scout one SR or above member from the sub-group of your choice.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_939_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_939_s.png",
+    "image_asset": "assets/image/item/item_939_m.png",
+    "image_asset_en": "en/assets/image/item/item_939_m.png",
+    "item_category_id": 939,
+    "item_id": 100939,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Team Scouting Ticket",
+    "name_en": "Team Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

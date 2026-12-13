@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2022/11/1 0:00:00",
+    "item_id": 389
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "μ'sまたはAqoursの「ハロウィン2022勧誘」を1枚につき1回行えます",
+    "description_en": "Allows you to scout Halloween 2022 Scouting μ's or Aqours once per ticket.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_389_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_389_m.png",
+    "image_asset_en": "en/assets/image/item/item_389_m.png",
+    "item_category_id": 389,
+    "item_id": 389,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "ハロウィン2022勧誘チケット",
+    "name_en": "Halloween 2022 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

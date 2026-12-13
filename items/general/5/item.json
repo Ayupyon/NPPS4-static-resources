@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特定数揃えると勧誘を行える",
+    "description_en": "Gather the necessary amount to use Coupon Scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/ui/common/com_icon_37.png",
+    "icon_image_asset_en": "en/assets/image/ui/common/com_icon_37.png",
+    "image_asset": "assets/image/ui/item/item_icon_16.png",
+    "image_asset_en": "en/assets/image/ui/item/item_icon_16.png",
+    "item_category_id": 5,
+    "item_id": 5,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "補助チケット",
+    "name_en": "Scouting Coupon",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

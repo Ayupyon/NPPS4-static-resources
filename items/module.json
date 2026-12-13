@@ -1,0 +1,12 @@
+{
+  "base_client_version": "59.4",
+  "general_item_id_min": 1000001,
+  "module": "items",
+  "protected_general_item_ids": [
+    2,
+    3,
+    4
+  ],
+  "recovery_item_id_min": 1000001,
+  "schema_version": 1
+}

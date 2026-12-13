@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2022/2/15 15:00:00",
+    "item_id": 25
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを1回復します",
+    "description_en": "Recovers 1 LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_25_m.png",
+    "middle_asset_en": null,
+    "name": "チョコレート[LP1]",
+    "name_en": "Chocolate [LP1]",
+    "recovery_item_id": 25,
+    "recovery_type": 2,
+    "recovery_value": 1,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_25_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

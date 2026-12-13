@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SSR or above third-year member from Aqours.",
+    "description_en": "Scout one SSR or above third-year member from Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_979_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_979_s.png",
+    "image_asset": "assets/image/item/item_979_m.png",
+    "image_asset_en": "en/assets/image/item/item_979_m.png",
+    "item_category_id": 979,
+    "item_id": 100979,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 979,
+    "name": "3rd Years SSR+ Scouting Ticket Aqours",
+    "name_en": "3rd Years SSR+ Scouting Ticket Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

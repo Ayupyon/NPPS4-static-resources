@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2023/3/31 0:00:00",
+    "item_id": 100956
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Operation Pumpkin Hunt reward for a Scout 11 scouting.",
+    "description_en": "Operation Pumpkin Hunt reward for a Scout 11 scouting.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_956_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_956_s.png",
+    "image_asset": "assets/image/item/item_956_m.png",
+    "image_asset_en": "en/assets/image/item/item_956_m.png",
+    "item_category_id": 956,
+    "item_id": 100956,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Pumpkin Hunt Scout 11 Scouting Ticket",
+    "name_en": "Pumpkin Hunt Scout 11 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

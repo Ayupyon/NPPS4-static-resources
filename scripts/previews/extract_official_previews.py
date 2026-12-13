@@ -26,6 +26,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 if __package__ in (None, ""):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from items import common as item_common
 from previews import klab_images, validate_previews
 from songs import common
 
@@ -277,6 +278,16 @@ def collect_targets(repo: Path) -> dict[str, set[str]]:
                         targets[kind].add(
                             common.relative_path(virtual.removeprefix("external/"))
                         )
+    for kind in item_common.TABLES:
+        for path in sorted((repo / "items" / kind).glob("*/item.json")):
+            document = common.read_json(path)
+            if document["origin"] != "official":
+                continue
+            for field in item_common.ICON_FIELDS:
+                if virtual := document["item"].get(field):
+                    targets["covers"].add(
+                        common.relative_path(virtual.removeprefix("external/"))
+                    )
     return targets
 
 

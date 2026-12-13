@@ -100,3 +100,39 @@ The GitHub Actions workflow runs `unittest` and `scripts/validate.py` on pull re
   - `client/live_packages/<track_id>.zip`: Per-track client asset override archives (when `asset_overrides` are defined).
   - `official_audio_index.json` (when present): Verified ZIP byte-range index for official song audio.
 - `previews-bundle.zip`: Deterministic ZIP archive containing `module.json`, `manifest.json`, and content-addressed `images/*.webp` files for official song covers and titles.
+
+### Item master data
+
+`items/` contains the complete 59.4 item master: `general/<id>/item.json`
+(582 official general items), `recovery/<id>/item.json` (47 recovery items),
+`global/schema.sql`, and lossless auxiliary tables in `global/static_tables.json`.
+Each document contains `origin`, `archived`, the complete SQLite `item` row,
+optional named sub-table rows, and `asset_overrides` mapping client PNG paths to
+filenames relative to that item's `assets/` directory. Reinforcement targets are
+an array; other sub-table fields are single rows. Archived items remain in the
+master database and carry their archive flag in catalog metadata.
+
+Custom IDs start at 1000001 in each kind. General currencies 2, 3, and 4 must
+remain official, active, and keep their original item category. PNG overrides
+must reference an icon field, have valid PNG chunks, and stay inside `assets/`.
+
+```sh
+python3 -B scripts/items/extract_from_server.py --server-dir ../server --out-dir /tmp/item-extraction
+python3 -B scripts/validate.py
+python3 -B scripts/build.py --out-dir dist --revision local --verify-items-db ../server/data/db/59.4/item.db_
+python3 -B -m unittest discover -s tests -v
+```
+
+The stdlib-only build publishes `items-bundle.zip` with `item.db_`,
+`catalog_meta.json` (including source documents for archive/edit inspection),
+content-addressed PNGs and `assets_manifest.json`, and
+`client/update/item_db_<sha8>.zip` containing `db/item/item.db_`.
+When overrides exist it also publishes `item_assets_<sha8>.zip` with the PNGs at
+their virtual client paths. The repository build accepts `--verify-against-db`
+with `item.db_` as a convenience; `--verify-items-db` allows independent item and
+song reference comparisons in one build.
+
+The offline official preview extractor also scans general/recovery icon fields,
+including localized paths. Re-run the existing preview extraction command to
+populate their content-addressed WebPs; extraction needs the configured official
+asset provider and image encoder as described above.

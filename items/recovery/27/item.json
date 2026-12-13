@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2022/6/22 0:00:00",
+    "item_id": 27
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを5回復します",
+    "description_en": "Recovers 5 LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_27_m.png",
+    "middle_asset_en": null,
+    "name": "プリズムスター[LP5]",
+    "name_en": "Prism Star [LP5]",
+    "recovery_item_id": 27,
+    "recovery_type": 2,
+    "recovery_value": 5,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_27_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

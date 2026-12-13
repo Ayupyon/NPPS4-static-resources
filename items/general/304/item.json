@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2021/9/30 15:00:00",
+    "item_id": 304
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "感謝祭2021開催記念チケット勧誘をμ's・Aqours問わず、1枚につき1回行えます（2021/9/30 15:00以降に削除されます）",
+    "description_en": "Scouting ticket for Fan Festival 2021 Ticket Scouting.(Disappears after 15:00 on 2021/9/30 JST)",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_304_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_304_m.png",
+    "image_asset_en": "en/assets/image/item/item_304_m.png",
+    "item_category_id": 304,
+    "item_id": 304,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "感謝祭2021開催記念勧誘チケット",
+    "name_en": "Fan Festival 2021 Scouting Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

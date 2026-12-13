@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout the UR μ's member of your choice.",
+    "description_en": "Scout the UR μ's member of your choice.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_102010_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_102010_s.png",
+    "image_asset": "assets/image/item/item_102010_m.png",
+    "image_asset_en": "en/assets/image/item/item_102010_m.png",
+    "item_category_id": 2010,
+    "item_id": 102010,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 2010,
+    "name": "Choose a Member! SIF Starter UR Scouting Ticket μ's",
+    "name_en": "Choose a Member! SIF Starter UR Scouting Ticket μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "You can choose to proceed one\t two\t or three tiles on the map by using a Miracle Note.",
+    "description_en": "You can choose to proceed one\t two\t or three tiles on the map by using a Miracle Note.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_1015_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_1015_s.png",
+    "image_asset": "assets/image/item/item_1015_m.png",
+    "image_asset_en": "en/assets/image/item/item_1015_m.png",
+    "item_category_id": 1015,
+    "item_id": 101015,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "Miracle Note",
+    "name_en": "Miracle Note",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

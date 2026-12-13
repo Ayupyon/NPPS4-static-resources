@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "μ'sのBOX勧誘で11連勧誘を行える",
+    "description_en": "Scout 11 members.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_176_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_176_s.png",
+    "image_asset": "assets/image/item/item_176_m.png",
+    "image_asset_en": "en/assets/image/item/item_176_m.png",
+    "item_category_id": 176,
+    "item_id": 176,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 125,
+    "name": "11連BOX勧誘チケット〜μ's〜",
+    "name_en": "Scout 11 Box Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

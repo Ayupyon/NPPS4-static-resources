@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "【専用チケット】9.5th！UR確定3連勧誘〜μ's〜を1枚につき1回行えます",
+    "description_en": "Allows you to scout \"[Ticket Exclusive] 9.5th! UR Scout 3 Scouting: μ's\" once per ticket.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_394_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_394_m.png",
+    "image_asset_en": "en/assets/image/item/item_394_m.png",
+    "item_category_id": 394,
+    "item_id": 394,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 218,
+    "name": "9.5th！UR確定3連勧誘チケット〜μ's〜",
+    "name_en": "9.5th! UR Scout 3 Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

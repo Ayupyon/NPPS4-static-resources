@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout one SR or above of Maki Nishikino.",
+    "description_en": "Scout one SR or above of Maki Nishikino.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_907_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_907_s.png",
+    "image_asset": "assets/image/item/item_907_m.png",
+    "image_asset_en": "en/assets/image/item/item_907_m.png",
+    "item_category_id": 907,
+    "item_id": 100907,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 907,
+    "name": "SR+ Scouting Ticket: Maki",
+    "name_en": "SR+ Scouting Ticket: Maki",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

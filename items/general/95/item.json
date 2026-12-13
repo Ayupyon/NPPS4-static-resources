@@ -1,0 +1,71 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "特定の部員の特技経験値をアップする",
+    "description_en": "Give a specific member Skill EXP.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_95_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_95_m.png",
+    "image_asset_en": null,
+    "item_category_id": 95,
+    "item_id": 95,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "異界キャンディ[ピーチ]",
+    "name_en": "Fantasy Candy [Peach]",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_reinforce": {
+    "addition_value": 100,
+    "event_id": 154,
+    "item_id": 95,
+    "reinforce_type": 2
+  },
+  "unit_reinforce_target_units": [
+    {
+      "item_id": 95,
+      "unit_id": 2172
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2173
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2174
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2175
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2176
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2177
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2178
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2179
+    },
+    {
+      "item_id": 95,
+      "unit_id": 2180
+    }
+  ]
+}

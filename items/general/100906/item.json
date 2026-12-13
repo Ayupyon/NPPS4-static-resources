@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 members from 4th Anniv. Scouting Aqours.",
+    "description_en": "Scout 11 members from 4th Anniv. Scouting Aqours.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/ui/common/com_icon_906.png",
+    "icon_image_asset_en": "en/assets/image/ui/common/com_icon_906.png",
+    "image_asset": "assets/image/ui/item/item_icon_906.png",
+    "image_asset_en": "en/assets/image/ui/item/item_icon_906.png",
+    "item_category_id": 906,
+    "item_id": 100906,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "4th Anniv. Scout 11 Ticket: Aqours",
+    "name_en": "4th Anniv. Scout 11 Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

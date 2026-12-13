@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "ラブカストーン",
+    "description_en": "<_blank_><_space_>",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/icon/item_icon_09.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/icon/item_icon_09.png",
+    "image_asset_en": null,
+    "item_category_id": 4,
+    "item_id": 4,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "ラブカストーン",
+    "name_en": "Love Gems",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

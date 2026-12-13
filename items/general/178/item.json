@@ -1,0 +1,31 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "夏休みジャンボの抽選用アイテム\r\n抽選期間：2020/08/31 16:00から2020/09/20 14:59まで",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_178_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_178_m.png",
+    "image_asset_en": null,
+    "item_category_id": 178,
+    "item_id": 178,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "夏休みジャンボ抽選券",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "lottery_ticket": {
+    "item_id": 178,
+    "lottery_ticket_id": 4
+  },
+  "origin": "official"
+}

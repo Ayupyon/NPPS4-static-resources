@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2019/5/5 14:59:59",
+    "item_id": 6
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "［重要］6周年記念大抽選会の応募用アイテム\\n※19/05/05 15時に削除",
+    "description_en": null,
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_06_m.png",
+    "middle_asset_en": null,
+    "name": "スクフェス6周年応募券B",
+    "name_en": null,
+    "recovery_item_id": 6,
+    "recovery_type": 2,
+    "recovery_value": 1,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_06_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

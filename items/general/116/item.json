@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "SR以上確定！クリスマス3連勧誘2019〜μ's〜を行える",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_116_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_116_m.png",
+    "image_asset_en": null,
+    "item_category_id": 116,
+    "item_id": 116,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 77,
+    "name": "冬の3連勧誘チケット2019〜μ's〜",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

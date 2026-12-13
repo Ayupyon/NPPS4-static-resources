@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 8000,
+    "expire_date": "2022/5/1 0:00:00",
+    "item_id": 26
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "LPを5回復します",
+    "description_en": "Recovers 5 LP.",
+    "large_asset": null,
+    "large_asset_en": null,
+    "middle_asset": "assets/image/recovery_item/recovery_26_m.png",
+    "middle_asset_en": null,
+    "name": "ピザ[LP5]",
+    "name_en": "Pizza [LP5]",
+    "recovery_item_id": 26,
+    "recovery_type": 2,
+    "recovery_value": 5,
+    "release_tag": null,
+    "small_asset": "assets/image/recovery_item/recovery_26_s.png",
+    "small_asset_en": null
+  },
+  "origin": "official"
+}

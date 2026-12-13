@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Liella!のBOX勧誘で11連勧誘を行える",
+    "description_en": "A ticket for Scout 11 Box Scouting Liella!.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_296_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_296_s.png",
+    "image_asset": "assets/image/item/item_296_m.png",
+    "image_asset_en": "en/assets/image/item/item_296_m.png",
+    "item_category_id": 296,
+    "item_id": 296,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 178,
+    "name": "11連BOX勧誘チケット〜Liella!〜",
+    "name_en": "Scout 11 Box Scouting Ticket: Liella!",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

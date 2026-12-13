@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "Scout 11 members including one random UR of the μ's member of your choice.",
+    "description_en": "Scout 11 members including one random UR of the μ's member of your choice.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_1010_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_1010_s.png",
+    "image_asset": "assets/image/item/item_1010_m.png",
+    "image_asset_en": "en/assets/image/item/item_1010_m.png",
+    "item_category_id": 1010,
+    "item_id": 101010,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 1010,
+    "name": "6th Anniv. One UR Guaranteed Scout 11 Scouting Ticket: μ's",
+    "name_en": "6th Anniv. One UR Guaranteed Scout 11 Scouting Ticket: μ's",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

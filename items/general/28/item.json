@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "津島善子SSR以上確定勧誘を行える",
+    "description_en": "Scout one SSR or above of Yoshiko Tsushima.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_28_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_28_s.png",
+    "image_asset": "assets/image/item/item_28_m.png",
+    "image_asset_en": "en/assets/image/item/item_28_m.png",
+    "item_category_id": 28,
+    "item_id": 28,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 19,
+    "name": "津島善子SSR以上確定勧誘チケット",
+    "name_en": "SSR+ Scouting Ticket: Yoshiko",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

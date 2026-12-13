@@ -1,0 +1,41 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "buff": {
+    "buff_amount": 1000,
+    "buff_logic": 1,
+    "buff_type": 1,
+    "event_id": null,
+    "item_id": 183,
+    "limit_amount": 3600,
+    "limit_logic": 2
+  },
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2020/08/31 23:59:59",
+    "item_id": 183
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "使用してから【60分】の間だけ獲得EXPを900%アップさせる\\n[2020/08/31 23:59まで]",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_183_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_183_m.png",
+    "image_asset_en": null,
+    "item_category_id": 183,
+    "item_id": 183,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "【期間限定】EXPアップのお守り",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

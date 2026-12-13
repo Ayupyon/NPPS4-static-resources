@@ -5,10 +5,15 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from items import build_items, validate_items
 from previews import build_previews, validate_previews
 from songs import build_songs, common, validate_songs
 
-MODULES = {"songs": validate_songs.validate, "previews": validate_previews.validate}
+MODULES = {
+    "items": validate_items.validate,
+    "songs": validate_songs.validate,
+    "previews": validate_previews.validate,
+}
 
 
 def main() -> int:
@@ -16,7 +21,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-dir", type=Path, default=common.ROOT)
     build_songs.add_build_options(parser)
+    parser.add_argument("--verify-items-db", type=Path)
     args = parser.parse_args()
+    item_reference = args.verify_items_db
+    song_reference = args.verify_against_db
+    if song_reference is not None and song_reference.name == "item.db_":
+        item_reference, song_reference = song_reference, None
     try:
         modules = common.read_repo(args.repo_dir)
         report = validate_songs.Report()
@@ -42,7 +52,11 @@ def main() -> int:
                 catalog = catalogs[module]
                 if isinstance(catalog, validate_songs.Catalog):
                     modules_info = build_songs.build(
-                        stage, catalog, info, args.verify_against_db
+                        stage, catalog, info, song_reference
+                    )
+                elif isinstance(catalog, validate_items.Catalog):
+                    modules_info = build_items.build(
+                        stage, catalog, info, item_reference
                     )
                 else:
                     modules_info = build_previews.build(stage, catalog)

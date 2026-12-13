@@ -3,10 +3,15 @@
 import argparse
 from pathlib import Path
 
+from items import validate_items
 from previews import validate_previews
 from songs import common, validate_songs
 
-VALIDATORS = {"songs": validate_songs.validate, "previews": validate_previews.validate}
+VALIDATORS = {
+    "items": validate_items.validate,
+    "songs": validate_songs.validate,
+    "previews": validate_previews.validate,
+}
 
 
 def main() -> int:

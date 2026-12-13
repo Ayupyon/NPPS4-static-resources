@@ -1,0 +1,39 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "[闇からの呼び声]を覚醒することができます",
+    "description_en": "Idolization Sticker: \"A Voice from the Dark\"",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_283_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_283_m.png",
+    "image_asset_en": "en/assets/image/item/item_283_m.png",
+    "item_category_id": 283,
+    "item_id": 283,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "[闇からの呼び声]専用覚醒シール",
+    "name_en": "Idolize \"A Voice from the Dark\" with this item.",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official",
+  "unit_reinforce": {
+    "addition_value": 1,
+    "event_id": null,
+    "item_id": 283,
+    "reinforce_type": 5
+  },
+  "unit_reinforce_target_units": [
+    {
+      "item_id": 283,
+      "unit_id": 2939
+    }
+  ]
+}

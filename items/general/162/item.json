@@ -1,0 +1,31 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "スクフェス7周年どきどきジャンボの抽選券\r\n抽選期間：2020/04/15 16:00から2020/05/15 14:59まで",
+    "description_en": null,
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_162_s.png",
+    "icon_image_asset_en": null,
+    "image_asset": "assets/image/item/item_162_m.png",
+    "image_asset_en": null,
+    "item_category_id": 162,
+    "item_id": 162,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "スクフェス7周年どきどきジャンボ抽選券",
+    "name_en": null,
+    "rank": null,
+    "release_tag": null
+  },
+  "lottery_ticket": {
+    "item_id": 162,
+    "lottery_ticket_id": 3
+  },
+  "origin": "official"
+}

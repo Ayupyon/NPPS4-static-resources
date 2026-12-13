@@ -1,0 +1,27 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "item": {
+    "_encryption_release_id": null,
+    "description": "6周年!選べるメンバーUR1枚確定11連勧誘〜Aqours〜を行える",
+    "description_en": "Scout one UR of the Aqours member of your choice.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_57_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_57_s.png",
+    "image_asset": "assets/image/item/item_57_m.png",
+    "image_asset_en": "en/assets/image/item/item_57_m.png",
+    "item_category_id": 57,
+    "item_id": 57,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 1,
+    "merchandise_group_id": 44,
+    "name": "6周年!スペシャル勧誘チケット〜Aqours〜",
+    "name_en": "5th Anniv. Exclusive Scouting Ticket: Aqours",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}

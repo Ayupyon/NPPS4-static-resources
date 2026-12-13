@@ -1,0 +1,32 @@
+{
+  "archived": false,
+  "asset_overrides": {},
+  "expire": {
+    "add_type": 1000,
+    "expire_date": "2022/6/11 0:00:00",
+    "item_id": 380
+  },
+  "item": {
+    "_encryption_release_id": null,
+    "description": "スクフェス9周年記念大抽選会への応募を、1枚につき1口行えます",
+    "description_en": "One ticket allows one entry to the 9th Anniversary Big Lottery.",
+    "effect_value": 1,
+    "enhancement_exp_id": null,
+    "enhancement_pattern_id": null,
+    "icon_image_asset": "assets/image/item/item_380_s.png",
+    "icon_image_asset_en": "en/assets/image/item/item_380_s.png",
+    "image_asset": "assets/image/item/item_380_m.png",
+    "image_asset_en": "en/assets/image/item/item_380_m.png",
+    "item_category_id": 380,
+    "item_id": 380,
+    "item_sub_category_id": 1,
+    "item_tab_id": 1,
+    "merchandise_flag": 0,
+    "merchandise_group_id": null,
+    "name": "スクフェス9周年記念大抽選会応募券",
+    "name_en": "9th Anniversary Big Lottery Ticket",
+    "rank": null,
+    "release_tag": null
+  },
+  "origin": "official"
+}
