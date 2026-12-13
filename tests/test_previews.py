@@ -149,7 +149,9 @@ class PreviewsTest(unittest.TestCase):
         self.fixture = fixture
         self.repo = fixture.repo
         common.write_json(
-            self.repo / "repo.json", common.read_json(common.ROOT / "repo.json")
+            self.repo / "repo.json",
+            common.read_json(common.ROOT / "repo.json")
+            | {"modules": ["songs", "previews"]},
         )
         self.previews = self.repo / "previews"
         self.previews.mkdir(exist_ok=True)
@@ -162,7 +164,9 @@ class PreviewsTest(unittest.TestCase):
             {"schema_version": 1, "items": {}},
         )
 
-    def local_provider(self) -> tuple[str, list[tuple[int, int]]]:
+    def local_provider(
+        self, extra_images: tuple[str, ...] = ()
+    ) -> tuple[str, list[tuple[int, int]]]:
         """Serve a real ZIP and the n4dlapi discovery endpoints."""
         content = io.BytesIO()
         with zipfile.ZipFile(content, "w") as archive:
@@ -171,6 +175,8 @@ class PreviewsTest(unittest.TestCase):
                 "external/" + COVER, PNG, compress_type=zipfile.ZIP_DEFLATED
             )
             archive.writestr(TITLE, PNG, compress_type=zipfile.ZIP_STORED)
+            for name in extra_images:
+                archive.writestr(name, PNG)
             archive.writestr("assets/sound/music/tombstone.mp3", b"")
             archive.writestr(COVER + ".imag", b"")
             archive.comment = b"fixture PK\x05\x06 with misleading signature"
@@ -335,3 +341,28 @@ class PreviewsTest(unittest.TestCase):
                     )
                     for item in images.values():
                         self.assertEqual(archive.read(item["file"])[8:12], b"WEBP")
+
+    def test_official_item_icons_extract_to_preview_manifest_offline(self):
+        general = "assets/image/item/icon/fixture.png"
+        localized = "en/assets/image/item/icon/fixture.png"
+        recovery = "assets/image/recovery_item/fixture.png"
+        common.write_json(
+            self.repo / "items/general/1/item.json",
+            {
+                "origin": "official",
+                "item": {"image_asset": general, "image_asset_en": localized},
+            },
+        )
+        common.write_json(
+            self.repo / "items/recovery/1/item.json",
+            {"origin": "official", "item": {"small_asset": recovery}},
+        )
+        base_url, _ = self.local_provider((general, localized, recovery))
+        extractor.extract(
+            self.repo, base_url, "", 2, 128, 800, 80, mock.Mock(return_value=WEBP)
+        )
+        manifest = common.read_json(self.previews / "manifest.json")["items"]
+        for name in (general, localized, recovery):
+            self.assertEqual(
+                (self.previews / manifest[name]["file"]).read_bytes(), WEBP
+            )

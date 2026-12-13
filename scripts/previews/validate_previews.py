@@ -40,7 +40,9 @@ def validate(directory: Path, report: validate_songs.Report) -> dict[str, Path] 
         files = {"manifest.json": manifest_path, "module.json": module_path}
         for virtual, value in common.as_object(manifest.get("items"), "items").items():
             common.require(
-                common.relative_path(virtual).startswith("assets/image/live/"),
+                common.relative_path(virtual).startswith(
+                    ("assets/image/", "en/assets/image/")
+                ),
                 f"Invalid preview virtual path: {virtual}",
             )
             item = common.as_object(value, virtual)
