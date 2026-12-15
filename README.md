@@ -8,7 +8,9 @@ The Admin API reads `units/overrides.json` and `units/editor-rules.json` at the 
 
 Custom members have their own IDs starting at 1000001 in `units/custom.json`. The server commits each record together with its plain PNG files in `units/custom/<id>/`. The required `main.png` serves both states by default. Optional `awakened.png` supplies the second image for cards supporting both states. The record holds SHA-256 digests in `art`. The preview renders the stars and attribute separately.
 
-The same export script generates `units/custom-rules.json` with the first normal two-state growth base for each rarity and attribute, available leader types and valid bonus tags. The record stores the growth base as `baseId`, independently selects a skill template in `sid` (0 for none), and uses the same numeric field keys as overrides. Leader and bonus rates default to zero. Custom skills never participate in catalog skill synchronization.
+The same export script generates `units/custom-rules.json` with growth bases, leader types and bonus tags. The 67 base keys cover the kind, rarity and attribute combinations in 59.4. Regular cards retain keys such as `UR.Smile` and the first two-state template. Other kinds use the first matching card and a kind prefix, for example `5.UR.Smile` for BOX. Older records without `kind` default to regular cards (1).
+
+Each record stores the growth base as `baseId`, selects a skill template in `sid` (0 for none), and uses the same numeric field keys as overrides. The editor initializes leader and bonus rates from the template, storing them in `changes`. Missing rates are zero. Custom skills never participate in catalog skill synchronization. BOX and costume records must have `awakenedOnly` enabled. Practice and LIVE ARENA records have one image and no awakening stage.
 
 Each override is keyed by the decimal internal unit ID. For example, card No.127 has unit ID 132. Its entry may look like this.
 

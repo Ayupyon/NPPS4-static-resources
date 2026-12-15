@@ -92,6 +92,39 @@ class MemberOverrides(unittest.TestCase):
                 validate_custom.validate(directory, self.rules)
 
             check()
+            box = row | {"kind": 5, "baseId": 1336, "awakenedOnly": True}
+            practice = row | {
+                "kind": 4,
+                "baseId": 390,
+                "color": "All",
+                "sid": 500,
+                "lead": 0,
+                "bonusTag": 0,
+                "changes": {},
+                "growth": {"mode": "original", "curve": 1, "levels": [1], "edits": {}},
+            }
+            costume = practice | {
+                "kind": 6,
+                "baseId": 2972,
+                "color": "Smile",
+                "awakenedOnly": True,
+                "sid": 0,
+            }
+            arena = costume | {"kind": 7, "baseId": 3095, "awakenedOnly": False}
+            for valid in (box, practice, costume, arena):
+                doc["members"]["1000001"] = valid
+                check()
+            for invalid in (
+                box | {"awakenedOnly": False},
+                box | {"kind": 1},
+                practice | {"sid": 29},
+                costume | {"lead": 1},
+                arena | {"sid": 500},
+                arena | {"awakenedOnly": True},
+            ):
+                doc["members"]["1000001"] = invalid
+                with self.assertRaises(ValueError):
+                    check()
             for bad in (
                 {"baseId": 69},
                 {"changes": {"skill.8.1": 101}},

@@ -52,9 +52,13 @@ def extract(data: dict) -> dict:
 def custom_rules(data: dict) -> dict:
     bases = {}
     for card in data["cards"]:
-        if card["kind"] == 1 and card["rank"] == 1:
-            key = card["rarity"] + "." + card["color"]
-            bases.setdefault(key, card["id"])
+        kind = card["kind"]
+        if kind == 1 and card["rank"] != 1:
+            continue
+        # Preserve existing keys for regular cards, then namespace the other kinds.
+        prefix = "" if kind == 1 else f"{kind}."
+        key = prefix + card["rarity"] + "." + card["color"]
+        bases.setdefault(key, card["id"])
     return {
         "schema_version": 1,
         "base_client_version": "59.4",

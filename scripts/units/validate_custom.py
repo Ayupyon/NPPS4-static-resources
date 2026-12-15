@@ -45,7 +45,7 @@ def validate(directory: Path, rules: dict) -> None:
         common.require(
             re.fullmatch("[1-9][0-9]{6,9}", key)
             and 1000001 <= int(key) <= editor.MAX_VALUE
-            and set(member) == FIELDS,
+            and set(member) - {"kind"} == FIELDS,
             f"Invalid custom member {key}",
         )
         common.require(
@@ -64,18 +64,35 @@ def validate(directory: Path, rules: dict) -> None:
             ),
             "Expected integer IDs",
         )
-        combination = f"{member['rarity']}.{member['color']}"
+        kind = member.get("kind", 1)
+        common.require(type(kind) is int and 1 <= kind <= 7, "Invalid card kind")
+        prefix = "" if kind == 1 else f"{kind}."
+        combination = f"{prefix}{member['rarity']}.{member['color']}"
         common.require(
             options["bases"].get(combination) == member["baseId"], "Invalid base"
         )
-        _, _, _, cap, mins, _ = rules["units"][str(member["baseId"])]
+        _, rarity, base_kind, cap, mins, _ = rules["units"][str(member["baseId"])]
+        common.require((rarity, base_kind) == (member["rarity"], kind), "Base mismatch")
+        common.require(
+            kind not in (5, 6) or member["awakenedOnly"], "Expected awakened card"
+        )
+        common.require(
+            kind not in (4, 7) or not member["awakenedOnly"], "No awakening stage"
+        )
         growth = common.as_object(member["growth"], "growth")
         editor.validate_growth(growth, cap)
         sid, lead, bonus = member["sid"], member["lead"], member["bonusTag"]
         skill = rules["skills"].get(str(sid))
         common.require(
-            (not sid and not member["skillName"])
-            or (sid and skill and skill[0] > 0 and skill[1]),
+            kind not in (4, 6, 7) or (cap == 1 and not lead), "Invalid special card"
+        )
+        valid_skill = skill and (
+            skill[:2] == [0, 0]
+            if kind == 4
+            else kind not in (6, 7) and skill[0] > 0 and skill[1]
+        )
+        common.require(
+            (not sid and not member["skillName"]) or (sid and valid_skill),
             "Invalid skill",
         )
         common.require(
@@ -90,7 +107,11 @@ def validate(directory: Path, rules: dict) -> None:
         art = common.as_object(member["art"], "art")
         common.require(
             set(art) == {"main"}
-            or (not member["awakenedOnly"] and set(art) == {"main", "awakened"}),
+            or (
+                kind not in (4, 7)
+                and not member["awakenedOnly"]
+                and set(art) == {"main", "awakened"}
+            ),
             "Invalid artwork slots",
         )
         for slot, digest in art.items():
