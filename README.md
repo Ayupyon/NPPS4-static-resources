@@ -2,6 +2,25 @@
 
 Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It manages the `songs` and `previews` modules and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
 
+## Member editor configuration
+
+The Admin API reads `units/overrides.json` and `units/editor-rules.json` at the same commit. Both use schema 1 and client 59.4. The editor writes only the overrides file. These files are validated during builds and stay outside the game release bundles.
+
+Each override is keyed by the decimal internal unit ID. For example, card No.127 has unit ID 132. Its entry may look like this.
+
+```json
+{
+  "unitId": 132,
+  "changes": {"stat.2": 5350, "skill.1.2": 6, "rate": 13},
+  "skillTemplate": {"sid": 29, "effect": 9, "trigger": 3},
+  "growth": {"mode": "manual", "curve": 1, "levels": [1, 80, 100, 500], "edits": {"manual.26.2": "4600"}}
+}
+```
+
+The template borrows its level table without changing the source skill. Stat columns 0–3 are HP, Smile, Pure and Cool. Skill keys use one-based levels and columns 0–4 for threshold, chance, amount, duration and activation limit. Leader edits use `rate` or `extra.N`. Growth modes are `original`, `custom` and `manual`. Removing a unit entry restores the baseline.
+
+Regenerate the constraints with `python scripts/units/export_rules.py ../web-management/src/members/catalog-59.4.json` from this repository. Unit tuples contain original skill ID, rarity, kind, level cap, minimum base stats and extra leader count (−1 for no leader). Skill tuples contain effect, trigger, level count and allowed column digits. Keep the overrides file when regenerating.
+
 ## Directory Structure
 
 ```text

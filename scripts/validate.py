@@ -6,6 +6,7 @@ from pathlib import Path
 from items import validate_items
 from previews import validate_previews
 from songs import common, validate_songs
+from units import validate_overrides
 
 VALIDATORS = {
     "items": validate_items.validate,
@@ -22,6 +23,7 @@ def main() -> int:
     args = parser.parse_args()
     report = validate_songs.Report()
     try:
+        validate_overrides.validate(args.repo_dir)
         for module in common.read_repo(args.repo_dir):
             VALIDATORS[module](common.contained_path(args.repo_dir, module), report)
     except validate_songs.INPUT_ERRORS as error:

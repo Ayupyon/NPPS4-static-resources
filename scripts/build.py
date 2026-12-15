@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from items import build_items, validate_items
 from previews import build_previews, validate_previews
 from songs import build_songs, common, validate_songs
+from units import validate_overrides
 
 MODULES = {
     "items": validate_items.validate,
@@ -28,6 +29,7 @@ def main() -> int:
     if song_reference is not None and song_reference.name == "item.db_":
         item_reference, song_reference = song_reference, None
     try:
+        validate_overrides.validate(args.repo_dir)
         modules = common.read_repo(args.repo_dir)
         report = validate_songs.Report()
         catalogs = {}
