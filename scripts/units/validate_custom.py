@@ -27,12 +27,14 @@ FIELDS = {
 }
 
 
-def validate_image(path: Path, digest: str, fixed: bool) -> None:
+def validate_image(
+    path: Path, digest: str, fixed: bool, *, crop_source: bool = False
+) -> None:
     content = path.read_bytes()
     common.require(
         hashlib.sha256(content).hexdigest() == digest, f"Artwork mismatch {path}"
     )
-    validate_items.validate_png(content)
+    validate_items.validate_png(content, crop_source=crop_source)
     if fixed:
         common.require(
             content[16:24] == struct.pack(">II", 512, 720),
@@ -134,7 +136,12 @@ def validate(directory: Path, rules: dict) -> None:
             path = common.contained_path(directory, f"custom/{key}/{slot}.png")
             frame = common.as_object(frames[slot], slot) if slot in frames else None
             fixed = frame == {"mode": "fixed"}
-            validate_image(path, digest, fixed)
+            validate_image(
+                path,
+                digest,
+                fixed,
+                crop_source=frame is not None and frame.get("mode") == "crop",
+            )
             if fixed or frame is None:
                 continue
             common.require(

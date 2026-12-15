@@ -11,6 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
+import item_png_fixtures
+from items import validate_items
 from units import validate_custom, validate_overrides
 
 
@@ -48,6 +50,17 @@ class MemberOverrides(unittest.TestCase):
                 "edits": {"manual.500.2": "2"},
             },
         )
+
+    def test_free_crop_streaming_validation(self):
+        for width, height in ((10000, 11), (11, 10000), (4096, 4096)):
+            source = item_png_fixtures.rgba_png(width, height)
+            validate_items.validate_png(source, crop_source=True)
+            with self.assertRaises(ValueError):
+                validate_items.validate_png(source)
+        with self.assertRaisesRegex(ValueError, "scanline filter"):
+            validate_items.validate_png(
+                item_png_fixtures.rgba_png(9000, 33, last_filter=5), crop_source=True
+            )
 
     def test_custom_art_and_parameters(self):
         image = base64.b64decode(
@@ -105,6 +118,14 @@ class MemberOverrides(unittest.TestCase):
                 "rendered": hashlib.sha256(card).hexdigest(),
             }
             path.with_name("main-crop.png").write_bytes(card)
+            large = item_png_fixtures.rgba_png(9000, 2000)
+            path.write_bytes(large)
+            doc["members"]["1000001"] = row | {
+                "art": {"main": hashlib.sha256(large).hexdigest()},
+                "frames": {"main": frame},
+            }
+            check()
+            path.write_bytes(image)
             doc["members"]["1000001"] = row | {"frames": {"main": frame}}
             check()
             for invalid_frames in (
