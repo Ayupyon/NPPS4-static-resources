@@ -54,6 +54,11 @@ class MemberOverrides(unittest.TestCase):
             "iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAIAAADwyuo0AAAAC0lEQVR4nGNgwAUAABoAAbw84EEAAAAASUVORK5CYII="
         )
         doc = json.loads((ROOT / "units/custom.json").read_text(encoding="utf-8"))
+        card = base64.b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAgAAAALQAQAAAADOPfV4AAAARElEQVR4nO3BMQEAA"
+            "ADCoPVPbQsvoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+            "AAAAAAAHgYttAAAdHeXWsAAAAASUVORK5CYII="
+        )
         row = {
             "name": "Custom",
             "title": "",
@@ -92,6 +97,34 @@ class MemberOverrides(unittest.TestCase):
                 validate_custom.validate(directory, self.rules)
 
             check()
+            frame = {
+                "mode": "crop",
+                "zoom": 150,
+                "x": 1,
+                "y": 0.25,
+                "rendered": hashlib.sha256(card).hexdigest(),
+            }
+            path.with_name("main-crop.png").write_bytes(card)
+            doc["members"]["1000001"] = row | {"frames": {"main": frame}}
+            check()
+            for invalid_frames in (
+                {"main": {"mode": "fixed"}},
+                {"awakened": frame},
+                {"main": frame | {"x": -0.5}},
+                {"main": frame | {"zoom": 501}},
+                {"main": frame | {"rendered": "x"}},
+                {"main": frame | {"y": True}},
+            ):
+                doc["members"]["1000001"] = row | {"frames": invalid_frames}
+                with self.assertRaises(ValueError):
+                    check()
+            path.with_name("main-crop.png").write_bytes(image)
+            doc["members"]["1000001"] = row | {
+                "frames": {"main": frame | {"rendered": row["art"]["main"]}}
+            }
+            with self.assertRaises(ValueError):
+                check()
+            path.with_name("main-crop.png").unlink()
             box = row | {"kind": 5, "baseId": 1336, "awakenedOnly": True}
             practice = row | {
                 "kind": 4,

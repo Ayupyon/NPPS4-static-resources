@@ -2,6 +2,7 @@
 
 import hashlib
 import re
+import struct
 from pathlib import Path
 
 from items import validate_items
@@ -26,6 +27,19 @@ FIELDS = {
 }
 
 
+def validate_image(path: Path, digest: str, fixed: bool) -> None:
+    content = path.read_bytes()
+    common.require(
+        hashlib.sha256(content).hexdigest() == digest, f"Artwork mismatch {path}"
+    )
+    validate_items.validate_png(content)
+    if fixed:
+        common.require(
+            content[16:24] == struct.pack(">II", 512, 720),
+            f"Expected 512 x 720 PNG {path}",
+        )
+
+
 def validate(directory: Path, rules: dict) -> None:
     def read(name: str) -> dict:
         obj = common.as_object(
@@ -45,7 +59,7 @@ def validate(directory: Path, rules: dict) -> None:
         common.require(
             re.fullmatch("[1-9][0-9]{6,9}", key)
             and 1000001 <= int(key) <= editor.MAX_VALUE
-            and set(member) - {"kind"} == FIELDS,
+            and set(member) - {"kind", "frames"} == FIELDS,
             f"Invalid custom member {key}",
         )
         common.require(
@@ -114,11 +128,25 @@ def validate(directory: Path, rules: dict) -> None:
             ),
             "Invalid artwork slots",
         )
+        frames = common.as_object(member.get("frames", {}), "frames")
+        common.require(frames.keys() <= art.keys(), "Missing artwork for frame")
         for slot, digest in art.items():
             path = common.contained_path(directory, f"custom/{key}/{slot}.png")
-            content = path.read_bytes()
+            frame = common.as_object(frames[slot], slot) if slot in frames else None
+            fixed = frame == {"mode": "fixed"}
+            validate_image(path, digest, fixed)
+            if fixed or frame is None:
+                continue
             common.require(
-                hashlib.sha256(content).hexdigest() == digest,
-                f"Artwork mismatch {path}",
+                set(frame) == {"mode", "zoom", "x", "y", "rendered"}
+                and frame["mode"] == "crop"
+                and type(frame["zoom"]) is int
+                and 100 <= frame["zoom"] <= 500
+                and all(
+                    type(frame[k]) in (int, float) and 0 <= frame[k] <= 1
+                    for k in ("x", "y")
+                ),
+                "Invalid crop",
             )
-            validate_items.validate_png(content)
+            crop = common.contained_path(directory, f"custom/{key}/{slot}-crop.png")
+            validate_image(crop, frame["rendered"], True)
