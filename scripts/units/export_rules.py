@@ -49,12 +49,31 @@ def extract(data: dict) -> dict:
     }
 
 
+def custom_rules(data: dict) -> dict:
+    bases = {}
+    for card in data["cards"]:
+        if card["kind"] == 1 and card["rank"] == 1:
+            key = card["rarity"] + "." + card["color"]
+            bases.setdefault(key, card["id"])
+    return {
+        "schema_version": 1,
+        "base_client_version": "59.4",
+        "bases": bases,
+        "tags": sorted(map(int, data["tags"])),
+        "leaders": sorted(map(int, data["centers"]["ja"]["description"])),
+    }
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("catalog", type=Path)
     args = parser.parse_args()
     target = Path(__file__).resolve().parents[2] / "units/editor-rules.json"
-    rules = extract(json.loads(args.catalog.read_text(encoding="utf-8")))
+    data = json.loads(args.catalog.read_text(encoding="utf-8"))
+    rules = extract(data)
+    target.with_name("custom-rules.json").write_text(
+        json.dumps(custom_rules(data), indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
     target.write_text(
         json.dumps(rules, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n"
     )

@@ -79,49 +79,59 @@ def validate_document(doc: dict, rules: dict) -> None:
                 and (not sid or (kind == 4) == (expected[0] == 0)),
                 "Incompatible skill",
             )
-        for field, number in common.as_object(record["changes"], "changes").items():
-            lower, upper, decimal = 0, MAX_VALUE, False
-            if stat := re.fullmatch(r"stat\.([0-3])", field):
-                lower = mins[int(stat[1])]
-            elif field == "rate" and extras >= 0:
-                pass
-            elif (extra := re.fullmatch(r"extra\.(0|[1-9][0-9]?)", field)) and int(
-                extra[1]
-            ) < extras:
-                pass
-            elif sid and (
-                skill := re.fullmatch(r"skill\.([1-9][0-9]?)\.([0-4])", field)
-            ):
-                effect, _, count, columns = skills[str(sid)]
-                col = skill[2]
-                common.require(
-                    int(skill[1]) <= count and col in columns, f"Invalid field {field}"
-                )
-                lower = int(col in "04")
-                upper = 100 if col == "1" else MAX_VALUE
-                decimal = col == "3" or col == "2" and effect in (2000, 2600)
-            else:
-                raise ValueError(f"Unknown field {field}")
+        validate_fields(key, record, skills, sid, mins, extras)
+
+
+def validate_fields(
+    key: str, record: dict, skills: dict, sid: int, mins: list, extras: int
+) -> None:
+    for field, number in common.as_object(record["changes"], "changes").items():
+        lower, upper, decimal = 0, MAX_VALUE, False
+        if stat := re.fullmatch(r"stat\.([0-3])", field):
+            lower = mins[int(stat[1])]
+        elif field == "rate" and extras >= 0:
+            pass
+        elif (extra := re.fullmatch(r"extra\.(0|[1-9][0-9]?)", field)) and int(
+            extra[1]
+        ) < extras:
+            pass
+        elif sid and (skill := re.fullmatch(r"skill\.([1-9][0-9]?)\.([0-4])", field)):
+            effect, _, count, columns = skills[str(sid)]
+            col = skill[2]
             common.require(
-                (type(number) is int or decimal and type(number) is float)
-                and lower <= number <= upper
-                and round(number, 3) == number,
-                f"Invalid {key}/{field}",
+                int(skill[1]) <= count and col in columns, f"Invalid field {field}"
             )
+            lower = int(col in "04")
+            upper = 100 if col == "1" else MAX_VALUE
+            decimal = col == "3" or col == "2" and effect in (2000, 2600)
+        else:
+            raise ValueError(f"Unknown field {field}")
+        common.require(
+            (type(number) is int or decimal and type(number) is float)
+            and lower <= number <= upper
+            and round(number, 3) == number,
+            f"Invalid {key}/{field}",
+        )
 
 
 def validate(root: Path) -> None:
     directory = common.contained_path(root, "units")
     config = directory / "overrides.json"
     index = directory / "editor-rules.json"
-    if config.exists() or index.exists():
+    custom = common.contained_path(directory, "custom.json")
+    if config.exists() or index.exists() or custom.exists():
+        rules = common.as_object(
+            common.read_json(common.contained_path(directory, "editor-rules.json")),
+            "rules",
+        )
         validate_document(
             common.as_object(
                 common.read_json(common.contained_path(directory, "overrides.json")),
                 "overrides",
             ),
-            common.as_object(
-                common.read_json(common.contained_path(directory, "editor-rules.json")),
-                "rules",
-            ),
+            rules,
         )
+        if custom.exists() or (directory / "custom-rules.json").exists():
+            from units import validate_custom
+
+            validate_custom.validate(directory, rules)

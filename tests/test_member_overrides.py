@@ -1,6 +1,9 @@
 """Check the published editor constraints and representative admin changes."""
 
+import base64
+import hashlib
 import json
+import tempfile
 import sys
 import unittest
 from pathlib import Path
@@ -8,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from units import validate_overrides
+from units import validate_custom, validate_overrides
 
 
 class MemberOverrides(unittest.TestCase):
@@ -45,6 +48,63 @@ class MemberOverrides(unittest.TestCase):
                 "edits": {"manual.500.2": "2"},
             },
         )
+
+    def test_custom_art_and_parameters(self):
+        image = base64.b64decode(
+            "iVBORw0KGgoAAAANSUhEUgAAAAQAAAACCAIAAADwyuo0AAAAC0lEQVR4nGNgwAUAABoAAbw84EEAAAAASUVORK5CYII="
+        )
+        doc = json.loads((ROOT / "units/custom.json").read_text(encoding="utf-8"))
+        row = {
+            "name": "Custom",
+            "title": "",
+            "baseId": 72,
+            "rarity": "UR",
+            "color": "Smile",
+            "awakenedOnly": False,
+            "sid": 29,
+            "skillName": "",
+            "lead": 1,
+            "bonusTag": 4,
+            "bonusColor": 1,
+            "growth": {
+                "mode": "manual",
+                "curve": 2,
+                "levels": [1, 500],
+                "edits": {"manual.9.2": "7"},
+            },
+            "changes": {"skill.8.2": 6, "extra.0": 4},
+            "art": {"main": hashlib.sha256(image).hexdigest()},
+        }
+        doc["members"] = {"1000001": row}
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            (directory / "custom-rules.json").write_bytes(
+                (ROOT / "units/custom-rules.json").read_bytes()
+            )
+            path = directory / "custom/1000001/main.png"
+            path.parent.mkdir(parents=True)
+            path.write_bytes(image)
+
+            def check():
+                (directory / "custom.json").write_text(
+                    json.dumps(doc), encoding="utf-8"
+                )
+                validate_custom.validate(directory, self.rules)
+
+            check()
+            for bad in (
+                {"baseId": 69},
+                {"changes": {"skill.8.1": 101}},
+                {"art": {"other": "x"}},
+                {"bonusTag": 59},
+            ):
+                doc["members"]["1000001"] = row | bad
+                with self.assertRaises(ValueError):
+                    check()
+            doc["members"]["1000001"] = row
+            path.write_bytes(b"corrupt")
+            with self.assertRaises(ValueError):
+                check()
 
     def test_invalid(self):
         for key in ("skill.1.5", "skill.1.2", "skill.17.0", "skill.1.1", "unknown"):
