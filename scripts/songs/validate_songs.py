@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import math
 import re
 import sqlite3
 import sys
@@ -69,6 +70,7 @@ class Catalog:
     track_assets: dict[int, dict[str, Path]] = field(default_factory=dict)
     track_origins: dict[int, str] = field(default_factory=dict)
     archived_tracks: set[int] = field(default_factory=set)
+    random_charts: dict[str, common.JsonObject] = field(default_factory=dict)
     disabled_tracks: set[int] = field(default_factory=set)
     disabled_difficulties: set[int] = field(default_factory=set)
     official_audio_index: Path | None = None
@@ -159,6 +161,26 @@ def read_ddl(path: Path) -> list[str]:
     return statements
 
 
+def supports_random_v2(notes: list[Any]) -> bool:
+    """Check hand capacity at each millisecond, including fractional hold ends."""
+    releases: list[int] = []
+    previous_time = -1
+    previous_start = -1
+    for note in notes:
+        timing = note["timing_sec"]
+        if timing < previous_time or note["effect"] not in (1, 2, 3, 4):
+            return False
+        start = math.floor(timing * 1000) * 1000
+        if start != previous_start:
+            releases = [end for end in releases if end > start]
+        if len(releases) >= 2:
+            return False
+        duration = round(note["effect_value"] * 1_000_000) if note["effect"] == 3 else 0
+        releases.append(start + duration)
+        previous_time, previous_start = timing, start
+    return bool(notes)
+
+
 @dataclass(frozen=True)
 class ChartSummary:
     """Note counts and speed information used by setting validation."""
@@ -166,6 +188,7 @@ class ChartSummary:
     note_count: int
     plain_tap_count: int
     variable_speed: bool
+    random_v2: bool
 
 
 def validate_note_chart(path: Path) -> ChartSummary:
@@ -198,7 +221,7 @@ def validate_note_chart(path: Path) -> ChartSummary:
         )
         variable_speed |= speed != 1
         plain_tap_count += note["effect"] == 1
-    return ChartSummary(len(notes), plain_tap_count, variable_speed)
+    return ChartSummary(len(notes), plain_tap_count, variable_speed, supports_random_v2(notes))
 
 
 def asset_format(path: Path) -> str:
@@ -491,6 +514,27 @@ class Validator:
             setting["s_rank_combo"] >= 0, f"Setting {setting_id}: negative s_rank_combo"
         )
         referenced_charts = self.check_chart_references(setting, charts, custom)
+        if "random_chart" in setting:
+            variant = common.as_object(setting["random_chart"], "random_chart")
+            common.require(
+                setting["difficulty"] != 5
+                and set(variant) == {"enabled", "stage_level", "algorithm"}
+                and type(variant["enabled"]) is bool
+                and type(variant["stage_level"]) is int
+                and 1 <= variant["stage_level"] <= 12
+                and variant["algorithm"] == "sm-new-random-v2",
+                f"Setting {setting_id}: invalid random_chart",
+            )
+            if variant["enabled"]:
+                common.require(
+                    setting["lane_count"] == 9
+                    and not setting["swing_flag"]
+                    and not setting.get("missing_beatmaps")
+                    and bool(referenced_charts)
+                    and all(chart.random_v2 for chart in referenced_charts.values()),
+                    f"Setting {setting_id}: incompatible random chart",
+                )
+            self.catalog.random_charts[str(setting_id)] = variant
         is_ac = bool(setting["ac_flag"])
         if is_ac:
             self.report.warnings.append(

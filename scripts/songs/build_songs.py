@@ -156,6 +156,8 @@ def build(
             len(catalog.rows[table]) for table in common.ENTRY_TABLES.values()
         ),
     }
+    if catalog.random_charts:
+        stable_metadata["random_charts"] = catalog.random_charts
     common.write_json(
         directory / "catalog_meta.json",
         stable_metadata
