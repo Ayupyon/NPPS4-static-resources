@@ -1,4 +1,4 @@
-"""Validate the Japanese event schedules before embedding them in the editor."""
+"""Validate the Japanese event schedules and their item references."""
 
 from datetime import date
 import json
