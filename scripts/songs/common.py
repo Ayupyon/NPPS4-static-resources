@@ -58,7 +58,7 @@ TRACK_METADATA = {
     "asset_overrides",
     "settings",
 }
-SETTING_METADATA = {"entries", "missing_beatmaps"}
+SETTING_METADATA = {"entries", "missing_beatmaps", "random_chart"}
 ENTRY_METADATA = {"mode", "enabled", "goal_rewards"}
 CHART_COLUMNS = ("notes_setting_asset", "notes_setting_asset_en")
 MAX_ASSET_SIZE = 64 * 1024 * 1024

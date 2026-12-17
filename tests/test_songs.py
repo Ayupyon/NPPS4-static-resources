@@ -1,6 +1,7 @@
 """Unit and CLI smoke tests using a small, self-contained server fixture."""
 
 import hashlib
+import json
 import os
 import sqlite3
 import subprocess
@@ -27,7 +28,8 @@ CREATE TABLE live_time_m (live_track_id INTEGER PRIMARY KEY, live_time REAL NOT 
 CREATE TABLE live_setting_m (
     live_setting_id INTEGER PRIMARY KEY, live_track_id INTEGER NOT NULL,
     notes_setting_asset TEXT NOT NULL, notes_setting_asset_en TEXT,
-    s_rank_combo INTEGER NOT NULL, ac_flag INTEGER NOT NULL
+    s_rank_combo INTEGER NOT NULL, ac_flag INTEGER NOT NULL,
+    difficulty INTEGER NOT NULL, lane_count INTEGER NOT NULL, swing_flag INTEGER NOT NULL
 );
 CREATE TABLE normal_live_m (
     live_difficulty_id INTEGER PRIMARY KEY, live_setting_id INTEGER NOT NULL,
@@ -57,7 +59,7 @@ INSERT INTO live_track_m VALUES (
     'assets/sound/music/song.ogg', 'release', 17
 );
 INSERT INTO live_time_m VALUES (1, 12.5);
-INSERT INTO live_setting_m VALUES (2, 1, 'ja.json', 'en.json', 1, 0);
+INSERT INTO live_setting_m VALUES (2, 1, 'ja.json', 'en.json', 1, 0, 4, 9, 0);
 INSERT INTO normal_live_m VALUES (3, 2, 1, 5);
 INSERT INTO special_live_m VALUES (4, 2, 1, 10);
 INSERT INTO free_live_m VALUES (5, 2, 0);
@@ -185,6 +187,24 @@ class SongsTest(unittest.TestCase):
         self.assertIsNone(validate_songs.validate(self.songs, report))
         self.assertTrue(any(message in error for error in report.errors), report.errors)
         return report
+
+    def test_publish_random_variant_and_reject_incompatible_source(self):
+        self.extract()
+        track = common.read_json(self.track)
+        variant = {"enabled": True, "stage_level": 11, "algorithm": "sm-new-random-v2"}
+        track["settings"][0]["random_chart"] = variant
+        common.write_json(self.track, track)
+        result = self.cli("build.py", "--repo-dir", self.repo)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        out = self.repo / "dist"
+        manifest = common.read_json(out / "manifest.json")["modules"]["songs"]
+        with zipfile.ZipFile(out / manifest["bundle"]) as archive:
+            data = json.loads(archive.read("catalog_meta.json"))
+            self.assertEqual(data["random_charts"], {"2": variant})
+        common.write_json(self.track.parent / "charts/en.json", [NOTE] * 3)
+        report = validate_songs.Report()
+        validate_songs.validate(self.songs, report)
+        self.assertIn("incompatible random chart", str(report.errors))
 
     def test_cli_round_trip(self):
         original = self.db.read_bytes()
