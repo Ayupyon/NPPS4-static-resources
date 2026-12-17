@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install event image tools
+        run: python3 -m pip install -r scripts/events/requirements.txt
+
       - name: Run tests
         run: python3 -m unittest discover -s tests
 

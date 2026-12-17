@@ -3,12 +3,14 @@
 import argparse
 from pathlib import Path
 
+from events import release
 from items import validate_items
 from previews import validate_previews
 from songs import common, validate_songs
 from units import validate_overrides
 
 VALIDATORS = {
+    "events": release.validate,
     "items": validate_items.validate,
     "songs": validate_songs.validate,
     "previews": validate_previews.validate,
