@@ -1,6 +1,10 @@
 # NPPS4 Static Resources
 
-Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It manages the `songs` and `previews` modules and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
+Unified static resources for NPPS4, based on client version `59.4`. The release modules are `songs`, `previews` and `items`. Member configuration and the local event editor are maintained alongside them.
+
+## Event deployment editor
+
+Run `python3 -B scripts/events/build_editor.py` and open `dist/event-editor.html` to configure an event or edit a reward template. The [editor guide](events/README.md) covers the six game modes, Japanese reward schedules, optional portrait cache and tests. Drafts stay in the browser and deployment is simulated. The editor is excluded from client release bundles.
 
 ## Member editor configuration
 
