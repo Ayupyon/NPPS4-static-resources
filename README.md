@@ -2,6 +2,33 @@
 
 Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It manages the `songs` and `previews` modules and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
 
+## Member editor configuration
+
+The Admin API reads `units/overrides.json` and `units/editor-rules.json` at the same commit. Both use schema 1 and client 59.4. Catalog edits write only the overrides file. Member files are validated during builds and stay outside the game release bundles.
+
+Custom members have their own IDs starting at 1000001 in `units/custom.json`. The server commits each record together with its plain PNG files in `units/custom/<id>/`. The required `main.png` serves both states by default. Optional `awakened.png` supplies the second image for cards supporting both states. The record holds SHA-256 digests in `art`. The preview renders the stars and attribute separately.
+
+The optional `frames` object maps each artwork slot to its framing settings. Mode `fixed` requires a 512 × 720 original. Mode `crop` retains the original and adds a plain 512 × 720 `<slot>-crop.png` with SHA-256 digest `rendered`. Integer `zoom` runs from 100 to 500 percent of the minimum scale to cover the card. Coordinates `x` and `y` run from 0 to 1 as fractions of the horizontal and vertical overflow, with 0.5 centered. Older entries without framing keep their original files and centered preview.
+
+The same export script generates `units/custom-rules.json` with growth bases, leader types and bonus tags. The 67 base keys cover the kind, rarity and attribute combinations in 59.4. Regular cards retain keys such as `UR.Smile` and the first two-state template. Other kinds use the first matching card and a kind prefix, for example `5.UR.Smile` for BOX. Older records without `kind` default to regular cards (1).
+
+Each record stores the growth base as `baseId`, selects a skill template in `sid` (0 for none), and uses the same numeric field keys as overrides. The editor initializes leader and bonus rates from the template, storing them in `changes`. Missing rates are zero. Custom skills never participate in catalog skill synchronization. BOX and costume records must have `awakenedOnly` enabled. Practice and LIVE ARENA records have one image and no awakening stage.
+
+Each override is keyed by the decimal internal unit ID. For example, card No.127 has unit ID 132. Its entry may look like this.
+
+```json
+{
+  "unitId": 132,
+  "changes": {"stat.2": 5350, "skill.1.2": 6, "rate": 13},
+  "skillTemplate": {"sid": 29, "effect": 9, "trigger": 3},
+  "growth": {"mode": "manual", "curve": 1, "levels": [1, 80, 100, 500], "edits": {"manual.26.2": "4600"}}
+}
+```
+
+The template borrows its level table without changing the source skill. Stat columns 0–3 are HP, Smile, Pure and Cool. Skill keys use one-based levels and columns 0–4 for threshold, chance, amount, duration and activation limit. Leader edits use `rate` or `extra.N`. Growth modes are `original`, `custom` and `manual`. Removing a unit entry restores the baseline.
+
+Regenerate the constraints with `python scripts/units/export_rules.py ../web-management/src/members/catalog-59.4.json` from this repository. Unit tuples contain original skill ID, rarity, kind, level cap, minimum base stats and extra leader count (−1 for no leader). Skill tuples contain effect, trigger, level count and allowed column digits. Keep the overrides file when regenerating.
+
 ## Directory Structure
 
 ```text
