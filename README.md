@@ -1,6 +1,10 @@
 # NPPS4 Static Resources
 
-Unified, multi-module static resource repository for NPPS4, built on base client version `59.4`. It manages the `songs` and `previews` modules and is structured to support future modules such as `scouting/`, `events/`, and `units/`.
+Unified static resources for NPPS4, based on client version `59.4`. The release modules are `songs`, `previews` and `items`. Event data is maintained separately from client release bundles.
+
+## Event configuration
+
+The management application reads the six sets of Japanese reference schedules in `events/rewards/` through the Admin API. The API saves shared templates and event records to `events/config.json` and confirmed PNGs to `events/assets/<id>/`. Preserve existing records when editing this file. These settings do not activate the game scheduler.
 
 ## Member editor configuration
 
