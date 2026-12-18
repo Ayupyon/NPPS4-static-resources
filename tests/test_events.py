@@ -21,7 +21,7 @@ class EventData(unittest.TestCase):
         for key, event in doc["events"].items():
             self.assertRegex(key, r"^[a-f0-9]{32}$")
             for i, name in enumerate(("banner", "background")):
-                path = f"events/assets/{key}/{name}.png"
+                path = f"events/definitions/{key}/assets/{name}.png"
                 self.assertEqual(event["art"][i], path)
                 self.assertTrue((ROOT / path).is_file())
 

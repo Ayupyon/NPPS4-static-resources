@@ -4,6 +4,7 @@
   "modules": [
     "songs",
     "previews",
-    "items"
+    "items",
+    "events"
   ]
 }

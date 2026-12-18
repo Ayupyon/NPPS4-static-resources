@@ -5,12 +5,14 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from events import release
 from items import build_items, validate_items
 from previews import build_previews, validate_previews
 from songs import build_songs, common, validate_songs
 from units import validate_overrides
 
 MODULES = {
+    "events": release.validate,
     "items": validate_items.validate,
     "songs": validate_songs.validate,
     "previews": validate_previews.validate,
@@ -52,7 +54,9 @@ def main() -> int:
             names = []
             for module in modules:
                 catalog = catalogs[module]
-                if isinstance(catalog, validate_songs.Catalog):
+                if module == "events":
+                    modules_info = release.build(stage, catalog)
+                elif isinstance(catalog, validate_songs.Catalog):
                     modules_info = build_songs.build(
                         stage, catalog, info, song_reference
                     )

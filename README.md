@@ -167,3 +167,11 @@ The offline official preview extractor also scans general/recovery icon fields,
 including localized paths. Re-run the existing preview extraction command to
 populate their content-addressed WebPs; extraction needs the configured official
 asset provider and image encoder as described above.
+
+## Event releases
+
+Install the image build dependencies with `python3 -m pip install -r scripts/events/requirements.txt` in the build environment. Run `python3 scripts/validate.py` before building. Inspect the events entry in the release manifest and the generated `events-bundle.zip`.
+
+The editor indexes UUIDs in `events/config.json`. A definition contains UTC dates, a rules snapshot with overrides, songs, resolved reward rows and two PNGs. Reward presets remain under `rewards/` and shared template exports under `templates/`. The initial `schedule.json` has no published events. Never reset its ID counter when withdrawing or archiving.
+
+The authenticated publisher resolves the installed live catalog and checks engine constraints before atomically writing `published/<uuid>/<revision>/` and the schedule. Challenge Festival uses an explicit five-round V1 definition. Four other modes use V2. Only pinned revisions enter the module. The build checks identity, timing and file hashes, generates localized native textures and ZIPs and emits a runtime schedule and installed version index. A broken snapshot blocks the release. Publish a corrected revision rather than editing history.
